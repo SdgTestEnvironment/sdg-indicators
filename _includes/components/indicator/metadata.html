@@ -83,3 +83,6 @@
   {% endfor %}
   </tbody>
 </table>
+{% if include.scope == 'national' and page.indicator.national_metadata_series %}
+  {% include components/indicator/national-metadata.html %}
+{% endif %}
