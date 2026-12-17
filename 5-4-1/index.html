@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1216,6 +1216,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Zeitaufwand für unbezahlte Haus- und Pflegearbeit</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 11. September 2024</li>
+      <li>Definition: Die Zeitreihe misst die Stunden pro Woche und den Anteil der verfügbaren Gesamtzeit einer Person, der für unbezahlte Haus- und Pflegearbeit aufgewendet wird.</li>
+      <li>Disaggregation: Art der unbezahlten Arbeit, Verstädterungsgrad, Altersklasse, Geschlecht</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: März 2026</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-05-04-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-05-04-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten basieren auf einer Sonderauswertung der Zeitverwendungserhebung (ZVE), einer freiwilligen Erhebung des Statistischen Bundesamtes in Kooperation mit den Statistischen Landesämtern. Bei der Erhebung handelt es sich um eine Clusterstichprobe bei der alle Haushaltsmitglieder ab 10 Jahren befragt werden. Der Stichprobenumfang betrug für die ZVE 2012/2013 rund 5 000 Teilnehmende und für die ZVE 2022 bis zu 15 000 Teilnehmende. Die Teilnehmenden führen an drei festgelegten Tagen (zwei Tagen in der Woche und an einem Tag am Wochenende) ein Tagebuch mit den Haupt- und Nebenaktivitäten des jeweiligen Tages. Die Erhebung wird jeweils über einen Zeitraum von 12 Monaten durchgeführt, für die ZVE 2012/2013 vom 1. August 2012 bis 31. Juli 2013 und für die ZVE 2022 vom 1. Januar 2022 bis 31. Dezember 2022. Die gewonnenen Daten werden anhand des Mikrozensus auf alle Privathaushalt hochgerechnet.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/zeitverwendungserhebung-2012-2013.pdf" target="_blank">Qualitätsbericht: Zeitverwendungserhebung 2012/2013 <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: Nicht verfügbar.</li>
+      <li>Periodizität: Ungefähr zehnjährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Stunden pro Tag, Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1288,8 +1342,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier II</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier II <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1566,6 +1620,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1956,6 +2011,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2057,12 +2113,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

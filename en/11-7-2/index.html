@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1300,6 +1300,62 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Victims of non-sexual or sexual harassment</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 6 February 2026</li>
+      <li>Definition: The time series shows the victims of non-sexual or sexual harassment in absolute terms, per 100,000 inhabitants (=V/100,000), as well as the percentage.<br><br>The following offence codes are taken into account according to the national catalogue of criminal offences:<br><br>(1) Non-sexual harassment:<br>• 232400: stalking (sect. 238 PC)<br><br>(2) Sexual harassment:<br>Until the reporting year 2020:<br>• 132010: exhibitionist acts (sects.183 PC)<br><br>From the reporting year 2021:<br>• 132010: exhibitionist acts (sects.183 PC)<br>• 145000: violation of intimate privacy by taking photographs or other images pursuant to section 184k of the PC<br><br>Both completed and attempted criminal offences are taken into account.</li>
+      <li>Disaggregation: Type of harassment, Age group, Sex</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: March 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata. It only includes cases recorded by the police (so-called known cases statistics) and is not based on surveys such as victimisation surveys.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data on the number of victims is based on the Police Crime Statistics (PCS) of the Federal Criminal Police Office (BKA). The PKS records known crimes, victims and suspects and includes both attempted and completed crimes per year. As only reported cases are recorded, the statistics may not fully reflect the actual crime rate. If a person is the victim of several crimes or of the same crime repeatedly, they are counted multiple times.<br><br>The population data comes from the Federal Statistical Office. The victim risk figure (per 100,000 inhabitants) is calculated on the basis of the population on 31 December of the previous year. Up to and including 2012, the data is based on the 1987 census (Federal Republic of Germany) and the population register of 3 October 1990 (German Democratic Republic); for the years 2013 to 2023, it is based on the 2011 census, and from 2024 onwards, it will be based on the 2022 census.<br><br>The retroactively calculated average population is used as the basis for the percentage representation. For 2010, it was determined on the basis of the 2011 census and migration, birth and death statistics; for the years 2012 to 2021, the calculation was made on the basis of the 2022 census.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2019/Jahrbuch/pks2019Jahrbuch2Opfer.pdf" target="_blank">PKS 2019: Yearbook volume 2 – Victims (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Population/einfuehrung.html" target="_blank">Quality Report: Intercensal population updates <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 4 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage, Per 100,000 inhabitants, Number</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1372,7 +1428,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier II <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1424,7 +1480,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1650,6 +1706,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2121,6 +2178,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
     
@@ -2571,6 +2629,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2674,12 +2733,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

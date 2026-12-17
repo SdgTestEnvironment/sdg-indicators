@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1272,6 +1272,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Stunting among children</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 7 June 2023</li>
+      <li>Definition: The time series measures the age-standardised prevalence of stunting among children aged 3-4 years (population status: 31.12.2015). Stunting is defined as height-for-age (body height in relation to age) below minus two standard deviation from the median of the World Health Organization (WHO) Child Growth Standards.</li>
+      <li>Disaggregation: Sex</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: March 2025</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is partly compliant with the UN metadata. It covers only the range of 3- and 4-year-old children instead of 0- to 4- year olds.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived on the “German Health Interview and Examination Survey for Children and Adolescents” (KiGGS). KiGGS is part of the health monitoring system at the Robert Koch Institute (RKI) and includes cross-sectional surveys of children and adolescents. KiGGS repeatedly supplies data, representative of the country as a whole, on the health of under 18-year-olds. <br><br>The first KiGGS baseline study took place between 2003 and 2006 in the form of an interview and examination survey. The first follow-up study called KiGGS Wave 1 began in 2009 and ended in 2012. In this wave, the data was obtained by telephone interviews. KiGGS Wave 2 started in September 2014 and ended in August 2017. In addition to the interviews, the study program also included physical examinations, laboratory analysis of blood and urine samples as well as physical tests.<br><br>The data of the first KiGGS baseline study (2003-2006) is based on a special evaluation.<br>In the examination part of KiGGS Wave 2 (2014-2017) children aged 3-17 years were included. Therefore, data on height and weight for the age group under 5 years is only available for 3- and 4-year-old children (n=215 girls and n=221 boys).</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.rki.de/EN/Topics/Noncommunicable-diseases/Health-surveys/Studies/KiGGS/kiggs_english_start.html" target="_blank">German Health Interview and Examination Survey for Children and Adolescents (KiGGS) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 12 months</li>
+      <li>Frequency: Irregular</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1344,7 +1398,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1396,7 +1450,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1622,6 +1676,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2039,6 +2094,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2140,12 +2196,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

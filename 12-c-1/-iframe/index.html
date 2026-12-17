@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1256,6 +1256,62 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Steuervergünstigungen und direkte finanzielle Beihilfen</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 23. Januar 2026</li>
+      <li>Definition: Gemäß den globalen Metadaten werden als Subventionen auf fossile Brennstoffe folgende Kategorien berücksichtigt: direkte finanzielle Beihilfen, induzierte Transfers und Steueraufwände mit Bezug auf fossile Brennstoffe. Da in Deutschland keine induzierten Transfers auf fossile Brennstoffe existieren, werden diese nicht ausgewiesen und in die Berechnung des Indikators gehen nur direkte finanzielle Beihilfen und Steueraufwände in Bezug auf fossile Brennstoffe ein.<br>Die hier verwendete Definition von Subventionen schließt auch Steuervergünstigungen mit ein. Gemäß der Definition für Subventionen der Volkswirtschaftlichen Gesamtrechnungen gelten Steuervergünstigungen dagegen nicht als Subventionen.<br>Für die verschiedenen Arten von entgangenen Staatseinnahmen, die in die Kategorie Steueraufwände fallen, existieren in Deutschland lediglich Steuervergünstigungen. Aus diesem Grund werden nur Daten in dieser spezifischen Kategorie ausgewiesen.</li>
+      <li>Disaggregation: Art des fiskalpolitischen Instruments</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: Januar 2024</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-0c-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-12-0c-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten zu Steuervergünstigungen stammen aus der Energiesteuerstatistik und der Statistik der umweltbezogenen Steuern der Umweltökonomischen Gesamtrechnungen. Um als Steuervergünstigung auf fossile Brennstoffe gewertet zu werden, müssen zwei Bedingungen erfüllt sein. Erstens muss eine Ausnahmeregelung bei der Besteuerung im Vergleich zu einem Regelsteuersatz bestehen, die unter bestimmten Bedingungen gewährt wird. Zweitens muss der Steuersatz, auf den die Ausnahmeregelung gewährt wird als Bezugsgröße einen fossilen Brennstoff haben. <br><br>Die Daten zu direkten finanziellen Beihilfen werden direkt bei den jeweiligen Bundes- und Landesbehörden erfasst, die für die Verwaltung der Auszahlungen der Beihilfen verantwortlich sind. Um als direkte finanzielle Beihilfe auf fossile Brennstoffe gewertet zu werden muss eine direkte Zahlung des Staates an eine andere juristische Person erfolgen. Diese Zahlung muss in Bezug zum Konsum oder der Produktion eines spezifischen fossilen Brennstoffes stehen.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Steuern/energiesteuerstatistik.pdf?__blob=publicationFile" target="_blank">Qualitätsbericht: Energiesteuerstatistik <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr-umweltbezogene-steuern-abgaben.pdf" target="_blank">Qualitätsbericht: Umweltökonomische Gesamtrechnungen: Umweltbezogene Steuern und Abgaben <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 20 Monate</li>
+      <li>Periodizität: Jährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Millionen EUR, Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1328,8 +1384,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier I</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier I <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1606,6 +1662,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2050,6 +2107,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2093,12 +2151,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1561,6 +1561,108 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Attributable deaths due to long-term exposure to fine particulate matter (PM₂.₅) in the population aged 25 years and older</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 21 June 2024</li>
+      <li>Definition: The time series presents the number of deaths as a result of a disease classified with the following ICD-10-codes, which are attributable to fine particulate matter (PM₂.₅):<br><br>- J40-J44.9; J47-J47.9: Chronic obstructive pulmonary disease (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lung cancer<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Stroke<br>- I20-I25: Ischemic heart diseases<br>- E11; Proportions of E13-E14: Diabetes mellitus type 2<br><br>ICD-10 is the International Statistical Classification of Diseases and Related Health Problems 10th Revision (German Modification).</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: December 2023</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information. It represents<br><br>1) the number of attributable deaths and not the mortality rate as required in the UN metadata and<br>2) the time series refers to ambient air pollution and here to urban and rural background pollution and not, as required in the UN metadata, to household and ambient air pollution.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived from the German Environment Agency (UBA). Attributable deaths are the deaths that can be statistically attributed to exposure to a risk factor. In calculations of the environmental burden of disease, the number of attributable deaths is determined by multiplying the population attributable fraction estimated for a specific risk factor by the number of deaths from a particular disease, stratified by sex and age-groups. It is assumed that these deaths are due to the exposure to the risk factor. This means, in turn, that if the exposure to a risk factor was completely reduced, it would not lead to any disease burden. Thus, if the risk factor was no longer present, these persons would live longer.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.umweltbundesamt.de/daten/umwelt-gesundheit/gesundheitsrisiken-durch-feinstaub" target="_blank">Health relevance of fine particulate matter (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: May vary.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Attributable deaths</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>DALYs due to long-term exposure to fine particulate matter (PM₂.₅) in the population aged 25 years and older</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 21 June 2024</li>
+      <li>Definition: The time series presents the total sum of healthy life years lost which are attributable to fine particulate matter. The following diseases are taken into account according to the health studies:<br><br>- J40-J44.9; J47-J47.9: Chronic obstructive pulmonary disease (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lung cancer<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Stroke<br>- I20-I25: Ischemic heart diseases<br>- E11; Proportions of E13-E14: Diabetes mellitus type 2</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: December 2023</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived from the German Environment Agency (UBA). Disability-adjusted life years (DALYs) are the healthy life years lost due to death and morbidity that can be statistically attributed to exposure to a risk factor. In calculations of the environmental burden of disease, the number of DALYs is determined by multiplying the population attributable fraction for a specific risk factor by the number of deaths from a particular disease, stratified by sex and age-groups. It is assumed that all these DALYs are attributable to exposure to the risk factor. This means, in turn, that if the exposure to a risk factor was completely reduced, it would not lead to any disease burden and thus no DALYs. Thus, if the risk factor was no longer present, the population’s life expectancy would rise.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.umweltbundesamt.de/daten/umwelt-gesundheit/gesundheitsrisiken-durch-feinstaub" target="_blank">Health relevance of fine particulate matter (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: May vary.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: DALYs</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1633,7 +1735,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1685,7 +1787,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1911,6 +2013,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2327,6 +2430,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -2778,6 +2882,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
     
@@ -3194,6 +3299,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -3297,12 +3403,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

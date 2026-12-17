@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1330,6 +1330,108 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Population with access to public transport (within 500 meters)</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 3 January 2022</li>
+      <li>Definition: The time series measures the share of the population that has convenient access to public transport. The access to public transport is considered convenient when a public transport stop is accessible within 0.5 km linear distance from home.</li>
+      <li>Disaggregation: Land</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: April 2025</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information. It provides information on the proportion of population that has convenient access to public transport for the entire country and not only for urban areas.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived from a special evaluation of the Federal Institute for Research on Building, Urban Affairs and Spatial Development (BBSR). In a first step, all public transport stops with at least 28 departures on workdays are identified. For these stops, it is assumed that there is at least one departure in each direction hourly between 6am and 8pm. Based on these public transport stops, a layer with a 0.5 km buffer around each stop is produced. <br><br>Population data stems from an extrapolation of the population census from 2011 and is available with a resolution of 100*100 meter grid cells. In case the centroid of a population grid cell falls within a buffer zone of a public transport stop, the entire population of the grid cell is added to the share of the population that has a public transport stop within 0.5 km distance.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li>Not available.</li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 6 months</li>
+      <li>Frequency: Every 2 years</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>Population with access to public transport (within 10 minutes walking distance)</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 7 December 2022</li>
+      <li>Definition: The time series measures the share of the population that has convenient access to public transport. The access to public transport is considered convenient when a public transport stop is accessible within 10 minute walking distance from home.</li>
+      <li>Disaggregation: Disability status, Age group, Sex</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: April 2025</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived from the German Mobility Panel (Deutsches Mobilitätspanel). It is based on a voluntary annual household survey, which is carried out since 1993. In the first decades the annual sample size was about 1,000 households. Since 2013, it consists of observations from more than 1,500 households with a total of more than 2,700 persons. The time series calculates the share of individuals that lives within 10 minutes walking distance to the next public transport stop. Means of public transport include busses, tramways and all kinds of trains.<br><br>To calculate the share of the population that lives within 10 minutes walking distance to a stop, the personal answers to the survey are used and weighted such that the probability of taking part in the survey can be projected on the entire population of the country, based on socio-economic characteristics. Socio-economic characteristics included to calculate the weights are the accessibility probability for the survey (whether an individual is accessible via a landline and/or a mobile phone), size of the locality, sex and age of the person.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="http://daten.clearingstelle-verkehr.de/192/" target="_blank">Mobility Panel Germany (Deutsches Mobilitätspanel, MOP): Final report (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 14 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1402,7 +1504,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1454,7 +1556,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1680,6 +1782,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2069,6 +2172,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -2493,6 +2597,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
     
@@ -2828,6 +2933,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2938,12 +3044,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

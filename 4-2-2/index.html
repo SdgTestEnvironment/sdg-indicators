@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1329,6 +1329,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Kinder in Kindertagesbetreuung im Alter von 5 Jahren</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 19. Mai 2022</li>
+      <li>Definition: Die Zeitreihe misst den Anteil der Kinder im Alter von 5 Jahren, die in einer vorschulischen Tagesbetreuung oder nach der Schule in einer Nachmittagsbetreuung sind, an allen Kindern der gleichen Altersgruppe (Kinder in Kindertagesstätten am 1. März des Berichtsjahres und Bevölkerung am 31. Dezember des Vorjahres). Die Tages-/Nachmittagsbetreuung umfasst öffentliche, kirchliche und private Kindertageseinrichtungen sowie zertifizierte und staatlich geförderte Kindertagespflege.</li>
+      <li>Disaggregation: Geschlecht</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: Juli 2024</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-02-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-04-02-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten. Sie umfasst eine vorschulische Tagesbetreuung für fünfjährige Kinder und eine Nachmittagsbetreuung für gleichaltrige Schüler, die bereits die Schule besuchen. Sie umfasst nicht explizit organisierte Lernprogramme, obwohl organisiertes Lernen während der Tages- oder Nachmittagsbetreuung stattfinden kann was eine geringfügige Abweichung zu den UN-Metadaten darstellt.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten zu Kindern im Alter von fünf Jahren in Vor- oder Nachmittagsbetreuung im ersten Schuljahr stammen aus der Statistik „Kinder und tätige Personen in Tageseinrichtungen“ der Statistischen Landesämter. Die Erhebung wurde im Jahr 2012 methodisch aktualisiert. Daten vor und nach diesem Jahr sind daher nicht vergleichbar. <br><br>Die Bevölkerungsdaten stammen aus der Bevölkerungsfortschreibung, deren Grundlage die letzte im Jahr 2011 durchgeführte Volkszählung ist. Die Bevölkerungsdaten werden anhand statistischer Ergebnisse zur natürlichen Bevölkerungsveränderung (Geburten, Sterbefälle) sowie zur Migration fortgeschrieben. Für die Jahre 2010 bis 2013 basieren die Daten für die aktuelle Fortschreibung der Bevölkerungszahlen auf der Volkszählung 1987 (Bundesrepublik Deutschland) und dem Einwohnermelderegister vom 3. Oktober 1990 (Deutsche Demokratische Republik).</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li>Nicht verfügbar.</li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 10 Monate</li>
+      <li>Periodizität: Jährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1401,8 +1455,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier I</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier I <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1679,6 +1733,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2150,6 +2205,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2253,12 +2309,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1216,6 +1216,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Personal remittances received from abroad as a percentage of GDP</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 27 April 2026</li>
+      <li>Definition: The time series shows remittances received from private individuals. It consists of the items “personal remittances” and “compensation of employees” as defined in the sixth edition of the IMF's Balance of Payments Manual. Private remittances consist of all current transfers in the form of cash or in-kind payments made by resident households to non-resident households or received from them. Compensation of employees refers to the income of cross-border workers, seasonal workers, and other short-term workers employed in an economy where they are not residents, as well as that of residents employed by non-resident enterprises.</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: September 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-03-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-03-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived from an estimate by the World Bank. The Balance of Payments (BOP) from the International Monetary Fund (IMF) serves as the primary source of information for personal transfers, which are categorized under secondary income, and for the compensation of employees, classified as primary income of the current account. <br>Information from government agencies such as central banks and national statistical offices further complements the BOP data. When countries have missing data for certain years, this is addressed using methods like Last Observation Carried Forward (LOCF) and Next Observation Carried Backward (NOCB). If disaggregated data is unavailable, estimates are created based on historical ratios and trends.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://databank.worldbank.org/reports.aspx?source=2&type=metadata&series=BX.TRF.PWKR.DT.GD.ZS" target="_blank">Personal remittances from abroad: Metadata <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Not applicable.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1288,7 +1342,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1340,7 +1394,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-03-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-03-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1566,6 +1620,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1983,6 +2038,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2084,12 +2140,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

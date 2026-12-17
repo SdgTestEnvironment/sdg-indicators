@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1216,6 +1216,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Erwachsene mit festgelegtem Mindestniveau in funktionalem Lesen</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 21. Januar 2026</li>
+      <li>Definition: Die Zeitreihe zeigt den Anteil der erwachsenen Bevölkerung, der über ein Mindestniveau an Lesefähigkeiten verfügt. Die Leistung wird vom "Programm zur Internationalen Bewertung der Kompetenzen Erwachsener" (Programme for the International Assessment of Adult Competencies - PIAAC) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) bewertet. Als Mindestniveau ist Level 2 der PIAAC-Skala definiert.<br>Funktionales Lesen: Fähigkeit, geschriebene Texte zu verstehen, zu bewerten, zu nutzen und anzuwenden, um eigene Ziele zu erreichen, Wissen zu entwickeln und aktiv am gesellschaftlichen Leben teilzunehmen.</li>
+      <li>Disaggregation: Altersklasse</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: März 2025</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-06-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-04-06-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht teilweise den UN-Metadaten. Die Altersklassen stimmen nicht genau überein. 15 Jährige sind nicht in der PIAAC Umfrage enthalten.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>PIAAC ist eine international vergleichende Studie zu den Kompetenzen der erwachsenen Bevölkerung. Die Studie findet zeitgleich in mehreren Ländern statt und wird in regelmäßigen Abständen wiederholt. PIAAC wird von der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) initiiert.<br><br>Die Studie untersucht Schlüsselkompetenzen, die notwendig sind, um alltägliche und berufliche Herausforderungen erfolgreich zu meistern. Dazu gehören Lesekompetenz, alltäglichsmathematische Fähigkeiten und technologiebasierte Problemlösekompetenz.<br><br>Die PIAAC-Studie wird in 10-Jahres-Intervallen durchgeführt. Etwa 40 Länder weltweit nahmen am PIAAC Zyklus 1 teil. Die Datenerhebung fand 2011/12 für die Mehrheit der teilnehmenden Länder statt. Der zweite Zyklus von PIAAC begannen 2018 mit 33 teilnehmenden Ländern. Die achtmonatige Hauptstudie mit etwa 5 000 zufällig ausgewählten Erwachsenen im Alter von 16 bis 65 Jahren pro Teilnehmerland im Alter von 16 bis 65 Jahren wurde 2022/23 durchgeführt. In den Jahren 2025 bis 2029 soll der zweite Zyklus für weitere Länder durchgeführt werden.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.oecd.org/skills/piaac/publications/" target="_blank">Technischer Bericht der Erhebung über die Kompetenzen Erwachsener (PIAAC) (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 24 Monate</li>
+      <li>Periodizität: Zehnjährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1288,8 +1342,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier II</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier II <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1566,6 +1620,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2010,6 +2065,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2111,12 +2167,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

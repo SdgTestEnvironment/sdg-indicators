@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1216,6 +1216,210 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>DTP vaccination coverage at school entry</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 23 May 2023</li>
+      <li>Definition: The time series measures the diphtheria, tetanus, pertussis (DTP) vaccination coverage at school entry.</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: March 2026</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The vaccination data of children is documented during the school entry health examinations according to the German Protection against Infection Act (§ 34 (11) IfSG) by the public health offices or authorised private doctors. According to IfSG the aggregated and anonymised data has to be reported to Robert Koch Institute (RKI) since 2001. The final data is centrally recorded and evaluated by the RKI. Because the survey in the federal Länder takes place with different methods, the RKI and the Länder have developed a common data collection sheet.<br><br>The coverage of DTP are separately collected in school entrance examinations. Generally, these three estimates vary slightly. The DTP coverage estimate is the arithmetic mean of the percentage values of the three diphtheria, tetanus, and pertussis coverage estimates. Each coverage estimate is calculated as the share of children with documented complete vaccination in relation to all children presenting their vaccination card at the school entry health examination (92-93 % of all checked children). The age at school entry and time of school entry examination vary in the 16 federal Länder. Four vaccinations are defined as completed primary immunisation.<br><br>As no nationwide school entry health examinations took place in 2021 and 2022 due to the pandemic, there is no data for these years.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.rki.de/EN/Topics/Infectious-diseases/Immunisation/immunisation-coverage/school-entry/school-entry-health-examinations-node.html" target="_blank">Immunisation coverage in school entry health examinations <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://www.gbe-bund.de/gbe/isgbe.fundstellen?p_uid=gast&p_aid=99629820&p_sprache=E&p_thema_id=15160&p_action=TRT" target="_blank">GBE – Table: Vaccination coverage of children starting school <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 20 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>HPV vaccination coverages among 15 years old girls and boys</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 23 May 2023</li>
+      <li>Definition: The time series measures the humane papillomavirus (HPV) vaccination coverages among 15 years old girls and boys.</li>
+      <li>Disaggregation: Sex</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: March 2026</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>Nationwide and continuous surveillance of vaccination coverage according to the German Protection against Infection Act (IfSG) are only available for children at the age of school entry through school entry health examinations. This limits the knowledge of vaccination for younger children (in particular timeliness of vaccination), adolescents and adults.<br><br>To fill these data gaps, Germany started in 2004 a nationwide immunisation information system (IIS) for the monitoring of vaccination coverage and selected vaccine-preventable diseases. The IIS is a joint project of the Robert Koch Institute (RKI) with all 17 Associations of Statutory Health Insurance Physicians (ASHIPs). ASHIPs regularly receive insurance refund claims from all ASHIP-associated physicians for outpatient medical services provided to those covered by statutory health insurance. These claims data include all recommended vaccinations and diagnosed diseases. Approximately 85 % of the population in Germany is covered by statutory health insurance. The remainder is mainly privately insured. Data relevant for the project is extracted from the ASHIPs’ databases and anonymised. Data is quarterly transferred to the RKI, and imported into a central database. Since 2006, the database contains patient information, data on vaccinations and diagnoses of selected vaccine-preventable diseases, and since 2008, dates of individuals’ physician consultations. <br><br>Since 2007, Standing Committee on Immunisation (STIKO) recommends HPV vaccination for all girls with the aim of reducing the burden of cervical cancer. By 2014, three vaccine doses were scheduled for the immunisation of girls aged 12-17 years. In August 2014, STIKO lowered the recommended vaccination age to 9-14 years and recommended – according to the updated approval of vaccines – only two instead of three vaccine doses for complete immunisation. Since its recommendation, HPV vaccination is fully reimbursed by the statutory health insurances. In June 2018 the HPV vaccination was additionally introduced for boys.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.rki.de/EN/Topics/Infectious-diseases/Immunisation/immunisation-coverage/school-entry/school-entry-health-examinations-node.html" target="_blank">Immunisation coverage in school entry health examinations <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 20 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>Measles vaccination coverage at school entry</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 23 May 2023</li>
+      <li>Definition: The time series measures the measles vaccination coverage at school entry.</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: March 2026</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The vaccination data of children is documented within the school entry health examinations according to the German Protection against Infection Act (§ 34 (11) IfSG) by the public health offices or authorised private doctors. According to IfSG the aggregated and anonymised data has to be reported to Robert Koch Institute (RKI) since 2001. The final data is centrally recorded and evaluated by the RKI. Because the survey in the federal Länder takes place with different methods, the RKI and the Länder have developed a common data collection sheet.<br><br>The data shows the measles vaccination coverage at school entry the share of children with documented complete vaccination (two doses) in relation to all children presenting their vaccination card at the school entry health examination (92-93 % of all checked children). The age at school entry and time of school entry examination vary in the 16 federal Länder.<br><br>As no nationwide school entry health examinations took place in 2021 and 2022 due to the pandemic, there is no data for these years.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.rki.de/EN/Topics/Infectious-diseases/Immunisation/immunisation-coverage/school-entry/school-entry-health-examinations-node.html" target="_blank">Immunisation coverage in school entry health examinations <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://www.gbe-bund.de/gbe/isgbe.fundstellen?p_uid=gast&p_aid=99629820&p_sprache=E&p_thema_id=15160&p_action=TRT" target="_blank">GBE – Table: Vaccination coverage of children starting school <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 20 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>Pneumococcal vaccination coverage at school entry</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 23 May 2023</li>
+      <li>Definition: The time series measures the pneumococcal vaccination coverage at school entry.</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: March 2026</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The vaccination data of children is documented within the school entry health examinations according to the German Protection against Infection Act (§ 34 (11) IfSG) by the public health offices or authorised private doctors. According to IfSG the aggregated and anonymised data has to be reported to Robert Koch Institute (RKI) since 2001. The final data is centrally recorded and evaluated by the RKI. Because the survey in the federal Länder takes place with different methods, the RKI and the Länder have developed a common data collection sheet.<br><br>The data shows the pneumococcal vaccination coverage at school entry the share of children with documented complete vaccination in relation to all children presenting their vaccination card at the school entry health examination (92-93 % of all checked children). The age at school entry and time of school entry examination vary amongst the 16 federal Länder.<br><br>The pneumococcal vaccination is recommended by the Standing Committee on Immunisation (STIKO) only until the end of the second year of life. For a complete pneumococci vaccination series, depending on the age at first dose, one to four vaccinations are necessary. Age at first vaccination:<br><br>- 2-6 months: at least four vaccinations<br>- 7-11 months: at least three vaccinations<br>- 12-23 months: at least two vaccinations<br>- 24 months and older: at least one vaccination<br>- alternatively the application of at least two vaccine doses will be considered as complete series of vaccination regardless of the age.<br><br>In September 2015 the vaccination schedule of the standard pneumococcal vaccination for mature infants was reduces from 4 (3+1 schedule) to 3 vaccine doses (2+1 schedule). As no nationwide school entry health examinations took place in 2021 and 2022 due to the pandemic, there is no data for these years.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.rki.de/EN/Topics/Infectious-diseases/Immunisation/immunisation-coverage/school-entry/school-entry-health-examinations-node.html" target="_blank">Immunisation coverage in school entry health examinations <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://www.gbe-bund.de/gbe/isgbe.fundstellen?p_uid=gast&p_aid=99629820&p_sprache=E&p_thema_id=15160&p_action=TRT" target="_blank">GBE – Table: Vaccination coverage of children starting school <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 16 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1288,7 +1492,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1340,7 +1544,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-0b-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1566,6 +1770,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1982,6 +2187,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -2433,6 +2639,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2534,12 +2741,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

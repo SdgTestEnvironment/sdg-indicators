@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1014,6 +1014,112 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Population weighted annual mean levels of fine particulate matter</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 25 October 2023</li>
+      <li>Definition: The time series shows the average PM₂.₅ and PM₁₀ concentration per year in Germany, weighted by population.</li>
+      <li>Disaggregation: Level of fine particulate matter</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: December 2023</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-06-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-06-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information. It covers data on PM₁₀ and PM₂.₅ concentrations. The time series is population weighted across urban and rural areas in Germany with the exclusion of highly polluted traffic and industrial sites and not only across urban areas.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived from the German Environment Agency (UBA). The dataset for the time series is calculated by combining modelled data from the REM-CALGRID chemical transport model with PM₁₀ respectively PM₂,₅ data provided by the Federal States of Germany and the UBA. The data are combined with the spatial distribution of population density and are finally distributed among the different PM₁₀ respectively PM₂.₅ concentration classes as an annual mean.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.umweltbundesamt.de/en/indicator-population-weighted-particulate-matter#assessing-the-development" target="_blank">Population-weighted particulate matter exposure (PM₂,₅) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://www.umweltbundesamt.de/en/indicator-population-weighted-particulate-matter-0" target="_blank">Population-weighted particulate matter exposure (PM₁₀) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Not available.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Micrograms per m³</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>Population with excessive exposure to fine particulate matter</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 6 July 2023</li>
+      <li>Definition: The time series shows the population exposed to a concentration of fine particulate matter higher than the 2021 guideline values defined by WHO.</li>
+      <li>Disaggregation: Level of fine particulate matter</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: December 2023</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-06-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-06-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information. It covers data on PM₁₀ andPM₂.₅ concentrations. The time series represents data across urban and rural areas in Germany and not only across urban areas. Instead of the mean levels of fine particulate matter, it shows the population number exposed to fine particulate matter higher than the 2021 guideline values defined by the WHO.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is provided by the German Environment Agency (UBA). The dataset for the time series is calculated by combining modelled data from the REM-CALGRID chemical transport model with PM₁₀ measurement data provided by the Federal States of Germany and the UBA and additional spatial interpolation procedures. The PM₁₀ data are first converted into PM₂.₅ concentrations and are then combined with the spatial distribution of population density.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.umweltbundesamt.de/en/data/environmental-indicators/indicator-population-exposure-to-particulate-matter" target="_blank">Population exposed to PM₂.₅-concentrations exceeding the WHO 2021 annual mean guideline value <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://www.umweltbundesamt.de/en/indicator-population-exposure-to-particulate-matter" target="_blank">Population exposed to PM₁₀-concentrations exceeding the WHO 2021 annual mean guideline value <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Not available.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Million inhabitants</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1086,7 +1192,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1138,7 +1244,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-06-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-06-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1364,6 +1470,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1862,6 +1969,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -1905,12 +2013,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1014,6 +1014,54 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Gender Parity Index</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 28 September 2023</li>
+      <li>Definition: The time series measures the overall level of gender inequality within the SDG 4 indicators. The parity index provides information on gender inequality. The further a parity index is from 1, the greater the inequality between the two groups of interest.</li>
+      <li>Disaggregation: SDG indicator</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: March 2026</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-05-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-04-05-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata. At present, only the gender parity index is provided and only for the SDG indicators 4.2.2 and 4.3.1.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is derived from the microcensus conducted by the Federal Statistical Office. The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.<br><br>The microcensus was re-designed in 2020. In addition to the already integrated European labour force survey (EU-LFS), the European Union Statistics on Income and Living Conditions (EU-SILC) have also been integrated in the survey since 2020. This entails several changes. These changes concern adjustments in survey design, the order of questions as well as the introduction of an online questionnaire as an additional mode of data collection. Furthermore, the corresponding IT infrastructure was entirely changed, which lead to further issues during the implementation of the survey. This situation was exacerbated due to the pandemic in 2020 and the social restrictions going along. During the Corona crisis computer-assisted personal interviews, which thus far constituted the main way of collecting data in the microcensus, became almost impossible. Moreover, dunning letters were widely suspended. Overall, these factors lead to considerably lower response rates. These issues have been addressed by statistical model calculations. As a consequence, the comparability with previous years is limited and the usual level of detail for further analyses or detailed data processing is restricted.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li>Please see the corresponding SDG indicators.</li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Please see the corresponding SDG indicators.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1086,7 +1134,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I/II <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1138,7 +1186,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-05-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-05-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1365,6 +1413,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
         </article>
     </div>
 </div>
@@ -1415,12 +1464,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

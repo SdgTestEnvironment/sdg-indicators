@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1270,6 +1270,178 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Terrestrial and freshwater Key Biodiversity Areas (KBAs) covered by protected areas</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 31 August 2022</li>
+      <li>Definition: The time series measures the proportion of terrestrial and freshwater Key Biodiversity Areas (KBAs) that is covered by protected areas.</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: July 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is partly compliant with the UN metadata. It is calculated as the percentage of Key Biodiversity Areas covered by protected areas and not the mean percentage of each Key Biodiversity Area that is covered by protected areas.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is based on a special evaluation. For the calculation of the terrestrial and freshwater area under protection, all protected areas except for nature parks and UNESCO-MAB Biosphere reserves are considered. Data on protected areas was downloaded from the Protected Planet webpage. Data on Key Biodiversity Areas was provided by the Nature And Biodiversity Conservation Union (NABU) for Germany. To distinguish marine from terrestrial and freshwater areas, definitions of the Digital Land Cover Model (LBM-DE) and the Water Framework Directive (2000/60/EC) were taken into account. To be as precise as possible, the time series is calculated as the percentage of Key Biodiversity Areas covered by protected areas and not the mean percentage of each Key Biodiversity Area that is covered by protected areas as described in the UN metadata.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.protectedplanet.net/en/thematic-areas/wdpa?tab=Methodology" target="_blank">Metadata on protected areas <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2015-wms-lbm-2015.html" target="_blank">Digital Land Cover Model for Germany, state 2015 (LBM-DE2015) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2018-wms-lbm-2018.html" target="_blank">Digital Land Cover Model for Germany, state 2018 (LBM-DE2018) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/digitales-landbedeckungsmodell-deutschland-stand-2021-lbm-de.html" target="_blank">Digital Land Cover Model for Germany, state 2021 (LBM-DE2021) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://bergenhusen.nabu.de/forschung/ibas/index.html" target="_blank">Data on Key Biodiversity Areas (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Not applicable.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage, Hectare</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>Terrestrial and freshwater areas covered by protected areas</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 31 August 2022</li>
+      <li>Definition: The time series measures the protected terrestrial and freshwater area in relation to the total terrestrial and freshwater area.</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: July 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is based on a special evaluation. For the calculation of the terrestrial and freshwater area under protection, all protected areas except for nature parks and UNESCO-MAB Biosphere reserves are considered. Data on protected areas was downloaded from the Protected Planet webpage. To distinguish marine from terrestrial and freshwater areas, definitions of the Digital Land Cover Model (LBM-DE) and the Water Framework Directive (2000/60/EC) were taken into account.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.protectedplanet.net/en/thematic-areas/wdpa?tab=Methodology" target="_blank">Metadata on protected areas <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2015-wms-lbm-2015.html" target="_blank">Digital Land Cover Model for Germany, state 2015 (LBM-DE2015) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2018-wms-lbm-2018.html" target="_blank">Digital Land Cover Model for Germany, state 2018 (LBM-DE2018) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/digitales-landbedeckungsmodell-deutschland-stand-2021-lbm-de.html" target="_blank">Digital Land Cover Model for Germany, state 2021 (LBM-DE2021) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Not applicable.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Hectare, Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>Terrestrial and freshwater areas covered by effective protected areas</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 20 April 2023</li>
+      <li>Definition: The time series measures the effective protected terrestrial and freshwater area in relation to the total terrestrial and freshwater area.</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: July 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data is based on a special evaluation. For the calculation of the terrestrial and freshwater area under protection, all effective protected areas (Core zones of UNESCO-MAB Biosphere Reserve, National Parks, Nature Reserve, Special Protection Area (Birds Directive)) are considered. Data on protected areas was downloaded from the Protected Planet webpage and data on Core zones of UNESCO-MAB Biosphere Reserve have been delivered by the Federal Agency for Nature Conservation (BfN). To distinguish marine from terrestrial and freshwater areas, definitions of the Digital Land Cover Model (LBM-DE) and the Water Framework Directive (2000/60/EC) were taken into account.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.protectedplanet.net/en/thematic-areas/wdpa?tab=Methodology" target="_blank">Metadata on protected areas <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2015-wms-lbm-2015.html" target="_blank">Digital Land Cover Model for Germany, state 2015 (LBM-DE2015) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2018-wms-lbm-2018.html" target="_blank">Digital Land Cover Model for Germany, state 2018 (LBM-DE2018) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://gdz.bkg.bund.de/index.php/default/digitales-landbedeckungsmodell-deutschland-stand-2021-lbm-de.html" target="_blank">Digital Land Cover Model for Germany, state 2021 (LBM-DE2021) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://geodienste.bfn.de/schutzgebiete?lang=en" target="_blank">Metadata on core zones of UNESCO-MAB Biosphere Reserve and Flora Fauna Habitats <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Not applicable.</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Hectare, Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1342,7 +1514,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1394,7 +1566,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1620,6 +1792,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2036,6 +2209,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -2460,6 +2634,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
     
@@ -2767,6 +2942,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -3103,6 +3279,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -3204,12 +3381,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

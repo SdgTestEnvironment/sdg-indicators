@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -2022,6 +2022,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Opfer von Kinderarbeit</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 6. Februar 2026</li>
+      <li>Definition: Die Zeitreihe stellt die Opfer von Kinderarbeit absolut, je 100&nbsp;000 Einwohner/-innen (=Opfergefährdungszahl), sowie in Prozent dar.<br><br>Folgende Straftatenschlüssel werden gemäß dem nationalen Straftatenkatalog berücksichtigt:<br><br>Bis zum Berichtsjahr 2016:<br>• 231300: Kinderhandel § 236 StGB<br>• 236000: Menschenhandel zum Zweck der sexuellen Ausbeutung gemäß § 232 StGB<br>• 237000: Menschenhandel zum Zweck der Ausbeutung der Arbeitskraft gemäß § 233 StGB<br><br>Ab dem Berichtsjahr 2017:<br>• 231300: Kinderhandel § 236 StGB<br>• 239100: Menschenhandel § 232 StGB<br>• 239210: Veranlassen zur Aufnahme oder Fortsetzung der Prostitution oder zu sexuellen Handlungen, durch die eine Person ausgebeutet wird § 232a Abs. 1 bis 5 StGB<br>• 239300: Zwangsarbeit § 232b StGB<br>• 239400: Ausbeutung der Arbeitskraft § 233 StGB<br>• 239500: Ausbeutung unter Ausnutzung einer Freiheitsberaubung § 233a StGB<br><br>Es werden sowohl vollendete als auch versuchte Straftaten erfasst.</li>
+      <li>Disaggregation: Altersklasse, Geschlecht</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: Juli 2024</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-07-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-07-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie fasst die Daten der Polizeilichen Kriminalstatistik (PKS) zum Straftatbestand des Menschenhandels sowie der Ausbeutung ihrer Arbeitskraft auf verschiedene Weise zusammen. Sie umfasst ausschließlich polizeilich erfasste Fälle (sogenannte Hellfeldstatistik) und beruht nicht auf Erhebungen wie etwa Viktimisierungsbefragungen.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten zur Anzahl der Opfer basieren auf der Polizeilichen Kriminalstatistik (PKS) des Bundeskriminalamtes (BKA). Die PKS erfasst bekannt gewordene Straftaten, Opfer und Tatverdächtige und umfasst sowohl versuchte als auch vollendete Straftaten pro Jahr. Da nur angezeigte Fälle erfasst werden, bildet die Statistik das tatsächliche Kriminalitätsgeschehen möglicherweise nicht vollständig ab. Wird eine Person Opfer mehrerer Straftaten oder wiederholt derselben Straftat, wird sie entsprechend mehrfach gezählt.<br><br>Die Bevölkerungsdaten stammen vom Statistischen Bundesamt. Die Opfergefährdungszahl (je 100&nbsp;000 Einwohnerinnen und Einwohner) wird auf Basis der Stichtagsbevölkerung zum 31. Dezember des jeweiligen Vorjahres berechnet. Bis einschließlich 2012 basieren die Daten auf der Volkszählung 1987 (Bundesrepublik Deutschland) sowie dem Bevölkerungsregister vom 3. Oktober 1990 (Deutsche Demokratische Republik), für die Jahre 2013 bis 2023 auf dem Zensus 2011 und ab 2024 auf dem Zensus 2022.<br><br>Für die Darstellung in Prozent wird die zurückgerechnete Durchschnittsbevölkerung zugrunde gelegt. Für das Jahr 2010 wurde sie auf Basis des Zensus 2011 sowie der Wanderungs-, Geburten- und Sterbestatistiken ermittelt; für die Jahre 2012 bis 2021 erfolgte die Berechnung entsprechend auf Grundlage des Zensus 2022.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="hhttps://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/pks_node.html" target="_blank">Polizeiliche Kriminalstatistik, Version 1.0, Dokumente "Richtlinien für die Führung der Polizeilichen Kriminalstatistik", "Änderungsnachweis" und "Wichtige Hinweise zur Interpretation der Daten" <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 4 Monate</li>
+      <li>Periodizität: Jährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Je 100&nbsp;000 Einwohner/-innen, Prozent, Anzahl</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -2094,8 +2148,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier II</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier II <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -2372,6 +2426,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2843,6 +2898,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
     
@@ -3293,6 +3349,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -3396,12 +3453,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

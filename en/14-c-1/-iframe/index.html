@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1024,6 +1024,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Status of ratification, accession to and national implementation of the United Nations Convention on the Law of the Sea (UNCLOS) and its implementing agreements</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 26 January 2022</li>
+      <li>Definition: The time series measures the value of a combined score of the answers to several questions in the questionnaire on indicator 14.c.1 of the custodian agency.</li>
+      <li>Disaggregation: Ratification/accession and national implementation</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: December 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-0c-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-14-0c-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The score is based on the responses to the questions 1.2, 2.2 and 3.2 in the questionnaire on indicator 14.c.1. These questions evaluate the national implementation and assign a score of between 1 and 9 – with “1” being “not at all” and “9” being “fully” – or indicating that the question of implementation is not applicable (“N/A”). In addition, questions 1.3, 2.3 and 3.3 of the questionnaire are taken into account for the calculation of the score.<br><br>These questions indicate whether a country has a national policy with responsibility for ensuring that the problems of ocean space (UNCLOS), matters related to the deep seabed (Part XI Agreement) and matters related to fisheries (UNFSA) are considered through an integrated, interdisciplinary and inter-sectoral approach.<br><br>These questions are coded with simple “Yes”, “No” and “N/A” answers, with a score of “1” for “Yes” and “0” for “No”. The scoring methodology is the total of the scores of the answers to questions 1.2, 2.2 and 3.2, added to the relevant scores of the questions 1.3, 2.3 and 3.3. Pursuant to this scoring methodology, each country could achieve a maximum score of 30 points for implementation. These scores which will be reported as a percentage (with 100 representing an average score of 30, 80 representing an average score of 24, and so on). “N/A” responses will not be included as part of the overall score calculation.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li>Not available.</li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: Not available.</li>
+      <li>Frequency: Every 2 or 3 years</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1096,7 +1150,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier II <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1148,7 +1202,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-0c-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-0c-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1374,6 +1428,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1763,6 +1818,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -2160,6 +2216,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
     
@@ -2522,6 +2579,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2567,12 +2625,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

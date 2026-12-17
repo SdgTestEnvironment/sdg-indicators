@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1216,6 +1216,68 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Gross value added of medium- and high-tech industries to total manufacturing value added</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 31 August 2023</li>
+      <li>Definition: Gross value added (GVA) of medium-tech (MHT) and high-tech industries (HIT) to total manufacturing value added is defined as GVA (at factor costs) of enterprises with their main economic activity in MHT or HIT in proportion to total GVA of manufacturing. Following the Commission Regulation (EU) 2020/1197 of 30 July 2020 MHT are: <br> - 20 Manufacture of chemicals and chemical products<br> - 25.4 Manufacture of weapons and ammunition<br> - 27 Manufacture of electrical equipment<br> - 28 Manufacture of machinery and equipment n.e.c.<br> - 29 Manufacture of motor vehicles, trailers and semi-trailers<br> - 30 Manufacture of other transport equipment (excluding 30.1 Building of ships and boats and 30.3)<br>     - 30.2 Manufacture of railway locomotives and rolling stock<br>     - 30.4 Manufacture of militaryfighting vehicles<br>     - 30.9 Manufacture of transport equipment n.e.c.<br>  - 32.5 Manufacture of medical and dental instruments and supplies and HIT are:<br>  - 21 Manufacture of basic pharmaceutical products and pharmaceutical preparations<br>  - 26 Manufacture of computer, electronicand optical products<br>  - 30.3 Manufacture of air and spacecraft and related machinery<br>according to the national classification of economic activities, version 2008 (WZ 2008). Manufacturing is classified as section C of WZ 2008. The WZ 2008 is compliant with the European classification (NACE Rev. 2) and similar to the international classification (ISIC Rev. 4).</li>
+      <li>Disaggregation: Enterprise definition, Technology sector</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: March 2024</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-0B-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-0B-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>The time series is compliant with the UN metadata. The definition of GVA (basic prices or factor costs) is not clearly determined in the UN metadata. Additionally, the UN metadata description of the SDG indicator 9.b.1 does not foreseen a separate publication of MHT and HIT.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>The data is based on a special evaluation of the business structure statistics of the Federal Statistical Office. Until the reporting year 2021, the results were published on the basis of the enterprise definition "legal units". As of the 2018 reporting year, the EU enterprise definition has been newly introduced in the business structure statistics in order to comply with the EU Units Regulation. Preparation, publication and presentation of the business structure statistics have changed as a result. To enable a comparison of the results according to the different definitions, the results for both enterprise definitions are presented in parallel for the reporting years 2018 to 2021. For more information on the change in enterprise definition, see the links provided under 5. Metadata on source data.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Industrie-Verarbeitendes-Gewerbe/struktur-verarbeitendes-gewerbe.pdf" target="_blank">Quality Report: Structure Statistics in Manufacturing, Mining and Quarrying (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Industrie-Verarbeitendes-Gewerbe/kostenstruktur-verarbeitendes-gewerbe.pdf" target="_blank">Quality Report: Cost Structure Statistics in Manufacturing, Mining and Quarrying (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:High-tech_classification_of_manufacturing_industries" target="_blank">Eurostat-Glossary: High-tech classification of manufacturing industries <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/WISTA-Wirtschaft-und-Statistik/2020/06/unternehmensstrukturstatistiken-062020.pdf?__blob=publicationFile" target="_blank">Structural business statistics and statistics for small and medium-sized enterprises according to the EU enterprise definition (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile" target="_blank">Quality Report: Cross-divisional business statistics (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 18 months</li>
+      <li>Periodizität: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1288,8 +1350,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier I</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier I <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1566,6 +1628,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1983,6 +2046,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2084,12 +2148,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

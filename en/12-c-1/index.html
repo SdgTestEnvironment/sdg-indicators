@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1448,6 +1448,62 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Tax reliefs and direct transfers of funds</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 23 January 2026</li>
+      <li>Definition: Following the UN metadata, fossil fuel subsidies that are taken into account are direct transfers of funds, induced transfers and tax expenditures. Since induced transfers on fossil fuels do not exist in Germany, these are not reported and only data on direct transfers and tax expenditure is used for the calculation of the indicator. <br>The definition of subsidies applied here also comprises tax breaks as subsidies. Following the definition of subsidies of the System of National Accounts, tax breaks are instead not counted as subsidies.<br>For the different types of government revenue foregone that fall in the category tax expenditure, only tax breaks exist in Germany and therefore only this specific category is reported.</li>
+      <li>Disaggregation: Type of fiscal policy tool</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: January 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-0c-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-12-0c-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is compliant with the UN metadata.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>Data on tax breaks is gathered from the Taxed Energy Products Statistics and the Environmental Tax Revenues Statistics that are part of the Environmental Economic Accounting. To qualify as a tax break on fossil fuels, two conditions have to be fulfilled. First, there has to be an exemption from a benchmark tax rate that is granted under certain circumstances. Second, the tax rate that on which the exemption is made has to be based on a fossil fuel. <br><br>Data on direct transfers of funds is gathered directly from the respective national and sub-national authorities that administer the payments of the funds. To qualify as a direct transfer of funds on fossil fuels, a direct government spending to another entity has to be made and this payment has to be related to the consumption or production of a specific fossil fuel.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Steuern/energiesteuerstatistik.pdf?__blob=publicationFile" target="_blank">Quality report: Taxed Energy Products Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr-umweltbezogene-steuern-abgaben.pdf" target="_blank">Quality Report: Environmental economic accounts: Environmental taxes and duties (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 20 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Million EUR, Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1520,7 +1576,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier I <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1572,7 +1628,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-0c-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-0c-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1798,6 +1854,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2242,6 +2299,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2343,12 +2401,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

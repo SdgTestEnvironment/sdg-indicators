@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1216,6 +1216,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>GKV-Haushalte mit hohen Ausgaben für Gesundheit im Verhältnis zu den gesamten Haushaltsausgaben</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 18. August 2023</li>
+      <li>Definition: Die Zeitreihe misst den Anteil der GKV-Haushalte (GKV: Gesetzliche Krankenversicherung) deren Ausgaben für Gesundheit größer als 10 bzw. größer als 25 % der gesamten Haushaltsausgaben sind.</li>
+      <li>Disaggregation: Anteil der Haushaltsausgaben für Gesundheit</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: März 2026</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten. In Deutschland werden rund 90 % der Bevölkerung von einer gesetzlichen Krankenversicherung (GKV) und rund 10 % von einer privaten Krankenversicherung (PKV) versorgt. In den nachfolgenden Berechnungen werden ausschließlich Aussagen zu GKV-Haushalten getroffen. Alle Haushalte mit Personen mit privater Krankenvollversicherung wurden ausgeschlossen.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten stammen aus der Einkommens- und Verbrauchsstichprobe (EVS) des Statistischen Bundesamtes, die alle fünf Jahre in rund 40.000 Privathaushalten erhoben wird. Die Berechnung der Daten erfolgt durch die Technische Universität Berlin (Fachgebiet Empirische Gesundheitsökonomie).<br><br>GKV-Haushalte mit hohen Ausgaben für Gesundheit sind definiert als Haushalte, deren Ausgaben für Gesundheit größer als 10 bzw. größer als 25 % ihrer finanziellen Ressourcen (gemessen als Gesamtkonsumausgaben) abzüglich eines standardisierten Betrages zur Deckung der Grundbedürfnisse sind. Der standardisierte Betrag zur Deckung der Grundbedürfnisse enthält Ausgaben für Lebensmittel, Miete und Energie und ist an die jeweilige Haushaltsgröße angepasst. Ebenfalls eingeschlossen sind jene Haushalte mit Gesundheitsausgaben, deren finanzielle Ressourcen nicht ausreichen, um dieses Existenzminimum zu erreichen. Es werden nur privat getätigte Selbstzahlungen („Out-of-pocket“) berücksichtigt, das heißt Zahlungen zum Zeitpunkt der Inanspruchnahme der Leistung, die nicht von der gesetzlichen Krankenkasse übernommen werden (z. B. Zuzahlungen). Ebenfalls ausgeschlossen ist die langzeitpflegerische Versorgung. Daneben bezieht sich die EVS lediglich auf Privathaushalte, sodass in Gemeinschaftseinrichtungen lebende oder wohnungslose Menschen nicht berücksichtigt werden. Dadurch entsteht vermutlich eine Unterschätzung der Gesundheitsausgaben in den hohen Altersgruppen.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li>Nicht verfügbar.</li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: Nicht zutreffend.</li>
+      <li>Periodizität: Fünfjährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1288,8 +1342,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier I</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier I <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1566,6 +1620,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1955,6 +2010,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -2352,6 +2408,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2453,12 +2510,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

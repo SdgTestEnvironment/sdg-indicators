@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -2043,6 +2043,66 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Raw material consumption (RMC)</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 7 October 2022</li>
+      <li>Definition: The time series measures the amount of raw material used globally for the production of goods for domestic consumption, gross fixed capital formation, changes in inventories and acquisitions less disposals of valuables. The time series is also available in relation to the domestic population and real gross domestic product (GDP).</li>
+      <li>Disaggregation: Not available.</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: March 2025</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-04-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-04-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information. <br>The RMC calculation is based on a hybrid model using domestic input-output-tables, life cycle information and other data sources. In the UN metadata, a multi-regional input-output (MRIO) framework is mentioned. Further methodological differences may exist e.g. due to deviations in the treatment of secondary raw materials.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>The data on raw material consumption is generated based on a hybrid estimation model combining physical and monetary information from official and other data sources. These calculations are project work run by the Environmental-Economic Accounts unit of the Federal Statistical Office.<br><br>The data on GDP is calculated by the Federal Statistical Office’s National Accounts as a secondary statistic. GDP is adjusted based on a price base changing every year (previous year's price base). After several revisions due to new data input, final results are available four years after thefirst preliminary release.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.umweltbundesamt.de/publikationen/rohstoffe-fuer-deutschland" target="_blank">Raw materials for Germany: Analysis of consumption, investment and export at the macro and meso levels (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Quality Report: Microcensus (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr.pdf?" target="_blank">Quality report: Economic Accounts (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/rohstoffe-materialfluesse-wasser/Publikationen/Downloads/improving-raw-material-equivalents-2025-1_2025028.pdf" target="_blank">Project report: Improving Raw Material<br>Equivalent Estimation in Environmental-<br>Economic Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: Irregular</li>
+      <li>Periodizität: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Million tonnes, Tonnes per capita</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -2115,8 +2175,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier II</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier II <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -2393,6 +2453,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2837,6 +2898,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2938,12 +3000,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

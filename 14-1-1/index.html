@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1757,6 +1757,108 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Plastikmüll an Stränden der deutschen Nordsee-Küste</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 7. August 2024</li>
+      <li>Definition: Funde von Plastikmüll an ausgewählten Stränden der deutschen Nordseeküste.</li>
+      <li>Disaggregation: Nicht verfügbar.</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: März 2025</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-01-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-14-01-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Verschmutzung durch Meeresmüll stellt eines der größten Umweltprobleme dar. Langlebige Kunststoffe bilden mit einem Anteil von >75 % das am häufigsten gefunden Material. Durch Fragmentierung tragen sie auch zur Belastung durch sogenanntes sekundäres Mikroplastik bei.<br><br>Sowohl landbasierte Quellen als auch seeseitige Aktivitäten wie Schifffahrt und Fischerei tragen signifikant zur Verschmutzung bei. Meeresmüll stellt eine Gefahr für die marine Biodiversität dar. Verstrickungen und Strangulieren führen zu direkten Verletzungen und Ersticken, das Verschlucken von Müllteilen zieht mittelfristige Gesundheit der Tiere in Mitleidenschaft. Chemische Substanzen in Kunststoffen können auf diese Weise in die Nahrungskette eintreten. Meeresmüll hat durch seine negative Auswirkung auf Fischerei und Aquakultur sowie Einschränkungen in Tourismus und Schifffahrt auch direkte wirtschaftliche Folgen.<br><br>Weiter Informationen zum Thema Meeresmüll: https://www.muell-im-meer.de/de/hintergrund-problemdarstellung. <br><br>Im Rahmen des Spülsaummonitorings der OSPAR Convention for the Protection of the Marine Environment of the North-East Atlantic werden Müllteile auf ausgewählten Zählstrecken (Stränden) erfasst und kategorisiert. An diesen Stränden wird der Strandmüll (Makromüll > 2.5 cm) mindestens drei Mal pro Jahr auf 100m langen Strecken erfasst (Breite: Wasserkante bis Düne/Deich).<br><br>Die EU hat in der Meeresstrategierahmenrichtlinie einen Zielwert von 20 Müllteilen/100m Strandlänge (Median ohne Teile <2.5cm) festgelegt (https://mcc.jrc.ec.europa.eu/main/dev.py?N=41&O=454). Dieses Ziel bezieht sich auf Müllteile aller Art, kann also als ein Minimalziel für die Unterkategorie Plastikmüll dienen. OSPAR hat in der North-East Atlantic Environment Strategy 2030 zum Ziel gesetzt, Einwegplastik und Plastik der maritimen Industrie an Stränden um mindestens 50 % bis 2025 und mindestens 75 % bis 2030 zu reduzieren (operational objective S4.03).<br><br>Innerhalb der Erfassungszone werden alle sichtbaren Müllteile und -fragmente erfasst und einer der OSPAR-Müllkategorien zugeordnet. Diese werden in einem standardisierten Format an OPSAR berichtet. Sie sind öffentlich zugänglich und können über ein ebenfalls zur Verfügung stehendes Analysetool analysiert werden. Zur Berechnung des Indikators wird für die Unterkategorie Plastikmüll der Median der gefundenen Müllteile aller untersuchten Strände in einem rollenden 3-Jahres-Fenster berechnet (aufgrund signifikanter jährlicher Schwankungen).<br><br>OSPAR Guidelines zur Kategorisierung von Müllteilen: https://www.ospar.org/documents?v=7260<br>R-Package: https://cran.r-project.org/web/packages/litteR/vignettes/litteR-manual.html</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://oap.ospar.org/en/ospar-assessments/quality-status-reports/qsr-2023/indicator-assessments/beach-litter/" target="_blank">Vorkommen, Zusammensetzung und Trends von Strandabfällen (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: Nicht zutreffend.</li>
+      <li>Periodizität: Jährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Anzahl der Müllteile aus Plastik pro 100 m Küstenlinie</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>Plastikmüll in Mägen von Eissturmvögeln</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 7. August 2024</li>
+      <li>Definition: Anteil der Eissturmvogel-Totfunde an der deutschen Nordsee-Küste mit mehr als 0,1 Gramm Kunststoff im Magen (5-Jahres-Durchschnitt).</li>
+      <li>Disaggregation: Nicht verfügbar.</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: März 2025</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-01-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-14-01-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Müllteile im Meer werden von Tieren für Nahrung gehalten und können nach dem Verzehr deren Verdauungsorgane verletzen und verstopfen, was zum Tod der Tiere führen kann. Für das ⁠Monitoring⁠ in der Nordsee kommt der Eissturmvogel in Frage, da er weit verbreitet ist und seine Nahrung ausschließlich an der Meeresoberfläche auf der offenen See aufnimmt. Dabei verwechselt er treibende Müllteile mit Nahrungspartikeln und sammelt diese über mehrere Wochen in seinem Magen an. Für die Ostsee konnte bislang noch keine Tierart identifiziert werden, mit der ähnliche Untersuchungen möglich sind. Deshalb sind für die Ostsee bis auf weiteres keine vergleichbaren Aussagen möglich.<br><br>Basis des Indikators sind Untersuchungen von toten Eissturmvögeln, die an der deutschen Nordseeküste gefunden werden. Im Labor werden verschiedene Parameter zum Gesundheitszustand und zur möglichen Todesursache ermittelt. Anschließend wird der Mageninhalt untersucht. Dann wird der prozentuale Anteil der Eissturmvögel berechnet, der mehr als 0,1 g Kunststoffe im Magen hat. Da die Werte zwischen den Jahren teilweise stark schwanken, werden für den ⁠Indikator⁠ immer die Durchschnittwerte der letzten fünf Jahre betrachtet. <br><br>Im Jahr 2008 entschieden die OSPAR-Vertragsstaaten, dass bei maximal 10 % aller tot gefundenen Eissturmvögel mehr als 0,1 Gramm Kunststoffe im Magen gefunden werden darf. Dieser Zielwert wurde von Eissturmvögeln in der relativ unbelasteten kanadischen Arktis abgeleitet.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.umweltbundesamt.de/daten/umweltindikatoren/indikator-kunststoffmuell-in-der-nordsee#wie-wird-der-indikator-berechnet" target="_blank">Methodische Informationen zum Indikator "Kunststoffmüll in der Nordsee" <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: Nicht zutreffend.</li>
+      <li>Periodizität: Jährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1829,8 +1931,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier II</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier II <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -2107,6 +2209,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2523,6 +2626,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
     </div>
     
@@ -2947,6 +3051,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -3048,12 +3153,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

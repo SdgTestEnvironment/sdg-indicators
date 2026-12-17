@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1386,6 +1386,112 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>a) Index der Grünbedeckung in Gebirgen</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 30. Januar 2026</li>
+      <li>Definition: Die Zeitreihe stellt den Anteil der Gebirgsfläche, die nach für den Indikator angepassten SEEA-Landbedeckungsklassifikation als grün klassifiziert worden ist an der gesamten Bergfläche.</li>
+      <li>Disaggregation: Landbedeckungsklasse, Bioklimatische Zone</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: April 2025</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-04-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-04-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten. Die Berechnung basiert auf national verfügbaren Fernerkundungs- und Geodaten.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten der Gebirgsklassifikation basieren auf einer Sonderauswertung des Bundesamtes für Kartographie und Geodäsie (BKG). Zur Identifizierung von Gebirgen werden Daten des digitalen Geländemodells (DGM) verwendet. Es gibt Auskunft über die Höhenlage des gesamten Landes mit einer Auflösung von 10 Metern. Die hinterlegten Daten der Landnutzungsklassifikation stammen aus der Flächenbilanz der Ökosystemgesamtrechnungen für Deutschland. Als Grünflächen gelten Flächen, die Ökosystemklassifikation der Flächenbilanzierung in folgende Ökosystemklassen eingeteilt werden können: Freizeit- und urbane Grünflächen, Agrarland, Wälder und Gehölz, natürliche und extensiv genutzte Grünflächen, Feuchtgebiete sowie montane und subalpine Heiden und Rasen.<br><br>Nival: Oberste Höhenstufe im Gebirge, praktisch vegetationslos.<br>Alpin: Höhenstufe oberhalb der Baumgrenze aber unterhalb der nivalen Höhenstufe mit krautiger Vegetation.<br>Montan: Höhenstufe unterhalb der Baumgrenze.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/_inhalt.html#sprg491502" target="_blank">Umweltökonomische Gesamtrechnungen: Flächenbilanz der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 24 Monate</li>
+      <li>Periodizität: Dreijährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+  <section class="national-metadata-series">
+    <h3>b) Degradierte Gebirgsfläche</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 13. April 2023</li>
+      <li>Definition: Die Zeitserie misst den Anteil der degradierten Fläche in Gebirgen an der gesamten Gebirgsfläche. Flächen gelten als degradiert wenn diese nach der für den Indikator angepassten SEEA-Klassifikation von grün zu nicht grün wechseln.</li>
+      <li>Disaggregation: Nicht verfügbar.</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: April 2025</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-04-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-04-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten der Gebirgsklassifikation basieren auf einer Sonderauswertung des Bundesamtes für Kartographie und Geodäsie (BKG). Zur Identifizierung von Gebirgen werden Daten des digitalen Geländemodells (DGM) verwendet. Es gibt Auskunft über die Höhenlage des gesamten Landes mit einer Auflösung von 10 Metern. Die hinterlegten Daten der Landnutzungsklassifikation stammen aus der Flächenbilanz der Ökosystemgesamtrechnungen für Deutschland. Als Grünflächen gelten Flächen, die Ökosystemklassifikation der Flächenbilanzierung in folgende Ökosystemklassen eingeteilt werden können: Freizeit- und urbane Grünflächen, Agrarland, Wälder und Gehölz, natürliche und extensiv genutzte Grünflächen, Feuchtgebiete sowie montane und subalpine Heiden und Rasen.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/_inhalt.html#sprg491502" target="_blank">Umweltökonomische Gesamtrechnungen: Flächenbilanz der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+      <li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 6 Monate</li>
+      <li>Periodizität: Dreijährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1458,8 +1564,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier I</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier I <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1736,6 +1842,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -2153,6 +2260,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
     
@@ -2549,6 +2657,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -2650,12 +2759,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

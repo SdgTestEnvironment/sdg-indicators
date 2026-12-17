@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1024,6 +1024,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Children at acute risk of harm with signs of abuse</h3>
+
+    <h4>1. General information on the time series</h4>
+    <ul>
+      <li>Date of national metadata: 20 May 2022</li>
+      <li>Definition: The time series measures the proportion of children aged 1-18 years, relative to the average population of the same age, who were at acute risk of harm with signs of abuse in the previous 12 months.</li>
+      <li>Disaggregation: Form of abuse, Age group, Sex</li>
+    </ul>
+
+    <h4>2. Comparability with the UN metadata</h4>
+    <ul>
+      <li>Date of UN metadata: September 2024</li>
+      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
+      <li>The time series is not compliant with the UN metadata, but provides additional information. It measures the number of interventions due to acute physical and/or psychological abuse against children in the previous 12 months and not in the past month, as defined in the UN metadata. The time series also does not explicitly capture if the violator was the caregiver.</li>
+    </ul>
+
+    
+    <h4>3. Data description</h4>
+    <p>The data on children at acute risk of harm with signs of abuse is derived from the statistics of child and youth welfare conducted by the Federal Statistical Office. The statistics gather data from the youth welfare offices about the incidences of acute risk of harm of the child (complete survey). Acute risk of harm of a child is defined in § 8a passage 1, Code of Social Law VIII. It is the case when the situation for a child/adolescent is such that a considerable damage of the physical or psychological health of the individual has occurred or is to be expected to happen with a high certainty and the caregiver does not or cannot prevent this damage to happen.<br><br>The assessment is done in cooperation by employees of the youth welfare offices in situ with qualified experts. The statistics include all cases of acute risk of harm reported in the country and distinguishes between neglect, physical, psychological and/or sexual abuse. For the time series it is possible to focus on physical and/or psychological abuse. Data is available for 1-year-age-groups up to 18.<br><br>The population data comes from the intercensal population updates, the basis of which is the last census conducted in 2011. The population data is rolled forward using statistical results on natural population change (births, deaths) and migrations.</p>
+    
+
+    
+    <h4>4. Metadata on the data source</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Soziales/schutzauftrag-kindeswohlgefaehrdung.pdf" target="_blank">Quality Report: Statistics on the Protection Mandate in the Event of a Risk to the Well-being of a Child (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Timeliness and frequency</h4>
+    <ul>
+      <li>Timeliness: t + 10 months</li>
+      <li>Frequency: Annual</li>
+    </ul>
+    
+
+    
+    <h4>6. Calculation method</h4>
+    <ul>
+      <li>Unit of measurement: Percentage</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1096,7 +1150,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','En');">
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('the United Nations Statistics Division','En');">
                   Tier II <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1148,7 +1202,7 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Devision of the UN','En');">
+                <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">
                   Metadata on this indicator <span class="visuallyhidden">opens in a new window</span>
                 </a>
               
@@ -1374,6 +1428,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1845,6 +1900,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -1888,12 +1944,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

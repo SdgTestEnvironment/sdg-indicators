@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217090344">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217122959">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1024,6 +1024,60 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+  <div class="national-metadata">
+
+  <section class="national-metadata-series">
+    <h3>Akute Kindeswohlgefährdung mit Anzeichen für Misshandlung</h3>
+
+    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+    <ul>
+      <li>Stand der nationalen Metadaten: 20. Mai 2022</li>
+      <li>Definition: Die Zeitreihe misst den Anteil der Kinder im Alter von 1-18 Jahren im Verhältnis zur durchschnittlichen gleichaltrigen Bevölkerung, die in den letzten 12 Monaten akut gefährdet waren mit Anzeichen von Missbrauch.</li>
+      <li>Disaggregation: Form der Misshandlung, Altersklasse, Geschlecht</li>
+    </ul>
+
+    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+    <ul>
+      <li>Stand der UN-Metadaten: September 2024</li>
+      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      <li>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie misst die Anzahl der Interventionen aufgrund akuten körperlichen und/oder psychischen Missbrauchs von Kindern in den letzten 12 Monaten und nicht im letzten Monat, wie in den UN-Metadaten definiert. Die Zeitreihe erfasst auch nicht explizit, ob der Verletzer die Pflegeperson war.</li>
+    </ul>
+
+    
+    <h4>3. Beschreibung der Daten</h4>
+    <p>Die Daten zu akut gefährdeten Kindern mit Anzeichen von Missbrauch stammen aus der Statistik der Kinder- und Jugendhilfe des Statistischen Bundesamtes. Die Statistik erhebt Daten der Jugendämter über die Fälle akuter Gefährdung des Kindes (Vollerhebung). Die akute Gefährdung eines Kindes ist in § 8a Abs. 1 SGB VIII definiert. Dies ist der Fall, wenn die Situation eines Kindes/Jugendlichen so ist, dass ein erheblicher Schaden für die körperliche oder psychische Gesundheit der Person eingetreten oder mit hoher Sicherheit zu erwarten ist und die Betreuungsperson diesen Schaden nicht oder nicht verhindern kann passieren. <br><br>Die Begutachtung erfolgt in Zusammenarbeit von Mitarbeitern der Jugendämter vor Ort mit qualifizierten Experten. Die Statistik umfasst alle im Land gemeldeten Fälle von akutem Schadensrisiko und unterscheidet zwischen Vernachlässigung, physischem, psychischem und/oder sexuellem Missbrauch. Für die Zeitreihen ist ein Fokus auf körperlichen und/oder psychischen Missbrauch möglich. Die Daten sind für 1-Jahres-Altersgruppen bis 18 Jahre verfügbar. <br><br>Die Bevölkerungsdaten stammen aus der Bevölkerungsfortschreibung, deren Grundlage die letzte Volkszählung im Jahr 2011 ist. Die Bevölkerungsdaten werden anhand statistischer Ergebnisse zur natürlichen Bevölkerungsveränderung fortgeschrieben (Geburten, Sterbefälle) und Migrationen.</p>
+    
+
+    
+    <h4>4. Metadaten zur Datenquelle</h4>
+    <ul>
+      
+      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Soziales/schutzauftrag-kindeswohlgefaehrdung.pdf" target="_blank">Qualitätsbericht: Statistik über den Schutzauftrag bei Kindeswohlgefährdung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
+      
+    </ul>
+    
+
+    
+    <h4>5. Aktualität und Periodizität</h4>
+    <ul>
+      <li>Aktualität: t + 10 Monate</li>
+      <li>Periodizität: Jährlich</li>
+    </ul>
+    
+
+    
+    <h4>6. Berechnungsmethode</h4>
+    <ul>
+      <li>Maßeinheit: Prozent</li>
+      
+    </ul>
+    
+  </section>
+
+</div>
+
+
+
         </article>
     </div>
 </div>
@@ -1096,8 +1150,8 @@ data-event-label="Change to Sources tab"
 
             
               
-                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/'" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
-                  Tier II</a> <span class="visuallyhidden">in neuem Fenster öffnen</span>
+                <a href="https://unstats.un.org/sdgs/iaeg-sdgs/tier-classification/" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">
+                  Tier II <span class="visuallyhidden">in neuem Fenster öffnen</span>
                 </a>
               
             
@@ -1374,6 +1428,7 @@ data-event-label="Change to Sources tab"
   
   </tbody>
 </table>
+
 
         </article>
     </div>
@@ -1845,6 +1900,7 @@ data-event-label="Change to Sources tab"
   </tbody>
 </table>
 
+
     </div>
     
   </div>
@@ -1888,12 +1944,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217090344'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261217122959'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217090344"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261217122959"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
