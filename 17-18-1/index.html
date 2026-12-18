@@ -142,14 +142,12 @@ var translations = {
 <link rel="icon" type="image/x-icon" href="/sdg-indicators/assets/img/favicons/favicon.ico" />
 
         
-        <link rel="manifest" href="/sdg-indicators/manifest.json">
-        
 
         
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218091745">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -915,7 +913,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Disaggregation</th>
-            <td>Vollständigkeit der Disaggregation, Ziel</td>
+            <td>Vollständigkeit der Disaggregation; Ziel</td>
           </tr>
         </tbody>
       </table>
@@ -1022,7 +1020,7 @@ data-event-label="Change to Sources tab"
           <td>
             <div class="print-header">
               <img src="/sdg-indicators/assets/img/de/SDG_logo.png" alt="Zum Hauptinhalt springen" />
-              <div>SDG Indikator 17.18.1<br>sdg-indicators@destatis.de</div>
+              <div>SDG Indikator 17.18.1<br><a href="mailto:sdg-indicators@destatis.de">sdg-indicators@destatis.de</a></div>
             </div>
           </td>
         </tr>
@@ -1039,7 +1037,7 @@ data-event-label="Change to Sources tab"
               </tbody>
             </table>
             <div class="national-metadata"></div>
-            <p class="print-source"></p>
+            <p class="print-source"><a></a>, <span></span></p>
           </td>
         </tr>
       </tbody>
@@ -1081,7 +1079,21 @@ data-event-label="Change to Sources tab"
       page.querySelectorAll('.metadata-block').forEach(function (block) {
         block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
       });
-      page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
+      // Links: Text, Doppelpunkt, neue Zeile, anklickbare Adresse (Links, die nur aus der Adresse bestehen, bleiben)
+      page.querySelectorAll('.metadata-content a').forEach(function (link) {
+        link.querySelectorAll('.visuallyhidden').forEach(function (hidden) { hidden.remove(); });
+        var label = link.textContent.trim();
+        var url = link.getAttribute('href');
+        link.textContent = url;
+        if (label !== url) {
+          link.before(label.replace(/:$/, '') + ':', document.createElement('br'));
+        }
+      });
+      var address = window.location.href.split('#')[0];
+      var source = page.querySelector('.print-source a');
+      source.href = address;
+      source.textContent = address;
+      page.querySelector('.print-source span').textContent = date;
       print.appendChild(page);
     });
     document.body.appendChild(print);
@@ -1979,12 +1991,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218091745'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218091745"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

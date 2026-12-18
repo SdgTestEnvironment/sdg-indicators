@@ -3427,11 +3427,8 @@ h3.h3bold {
       color: black !important;
       background: transparent !important; }
     html.print-national-metadata #national-metadata-print a {
+      color: #0563c1 !important;
       text-decoration: underline; }
-    html.print-national-metadata #national-metadata-print td p a:after {
-      content: " (" attr(href) ")"; }
-    html.print-national-metadata #national-metadata-print .visuallyhidden {
-      display: none; }
     html.print-national-metadata #national-metadata-print .print-series + .print-series {
       break-before: page; }
     html.print-national-metadata #national-metadata-print .print-page {
@@ -3466,7 +3463,7 @@ h3.h3bold {
         font-size: 13pt; }
     html.print-national-metadata #national-metadata-print h4 {
       font-size: 12pt;
-      margin-top: 15pt;
+      margin-top: 26pt;
       margin-bottom: 5pt;
       break-after: avoid;
       break-inside: avoid; }
@@ -3480,11 +3477,23 @@ h3.h3bold {
     html.print-national-metadata #national-metadata-print .metadata-block-long {
       break-inside: auto; }
     html.print-national-metadata #national-metadata-print .metadata-content {
+      display: block;
       width: 100%;
-      margin-bottom: 0; }
+      margin-bottom: 0;
+      border-top: 1px solid #dee2e6; }
+      html.print-national-metadata #national-metadata-print .metadata-content tbody {
+        display: block; }
+      html.print-national-metadata #national-metadata-print .metadata-content tr {
+        display: flow-root;
+        border-bottom: 1px solid #dee2e6; }
+      html.print-national-metadata #national-metadata-print .metadata-content th, html.print-national-metadata #national-metadata-print .metadata-content td {
+        display: block;
+        border: none !important; }
       html.print-national-metadata #national-metadata-print .metadata-content th {
+        float: left;
         width: 28%; }
       html.print-national-metadata #national-metadata-print .metadata-content td {
+        margin-left: 28%;
         orphans: 3;
         widows: 3; }
     html.print-national-metadata #national-metadata-print .print-source {
