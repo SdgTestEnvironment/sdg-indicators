@@ -13,6 +13,11 @@
 {%- assign series_count = page.indicator.national_metadata_series | size -%}
 
 {%- capture opens_new -%}<span class="visuallyhidden">{{ page.t.general.opens_new_window }}</span>{%- endcapture -%}
+{% if series_count > 0 %}
+<p class="national-metadata-print-button">
+  <button type="button" class="btn btn-primary btn-download" id="print-national-metadata">{{ labels.print }}</button>
+</p>
+{% endif %}
 <div class="national-metadata">
 {% for item in page.indicator.national_metadata_series %}
   {% if series_count > 1 %}
@@ -131,3 +136,95 @@
   <p>{{ na }}</p>
 {% endfor %}
 </div>
+
+{% if series_count > 0 %}
+{%- comment -%}
+  Druckfassung: Diese Vorlage gilt für jede Zeitreihe aller Indikatoren.
+  Inhalte (Logo, Kontakt, Titelblock, Fußzeile) stehen hier, die Gestaltung in _sass/custom.scss.
+{%- endcomment -%}
+<template id="national-metadata-print-page">
+  <section class="print-series">
+    <table class="print-page">
+      <thead>
+        <tr>
+          <td>
+            <div class="print-header">
+              <img src="{{ page.logo.src }}" alt="{{ page.logo.alt | escape }}" />
+              <div>SDG {{ page.t.general.indicator }} {{ page.indicator.number }}<br>{{ site.email_contacts.questions }}</div>
+            </div>
+          </td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <table class="print-title">
+              <tbody>
+                <tr><th scope="row">SDG {{ page.t.general.goal }} {{ page.goal.number }}</th><td>{{ page.goal.short }}</td></tr>
+                <tr><th scope="row">SDG {{ page.t.general.target }} {{ page.indicator.target_number }}</th><td>{{ page.indicator.target_name }}</td></tr>
+                <tr><th scope="row">SDG {{ page.t.general.indicator }} {{ page.indicator.number }}</th><td>{{ page.indicator.name }}</td></tr>
+                <tr><th scope="row">{{ labels.series }}</th><td class="print-series-name"></td></tr>
+              </tbody>
+            </table>
+            <div class="national-metadata"></div>
+            <p class="print-source"></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</template>
+<style>
+  @page national-metadata {
+    size: A4;
+    margin: 12mm 18mm 20mm 18mm;
+    @bottom-left {
+      content: '{% if page.language == 'de' %}Statistisches Bundesamt{% else %}Federal Statistical Office{% endif %}';
+      font: 9pt sans-serif;
+    }
+    @bottom-right {
+      content: '{% if page.language == 'de' %}Seite{% else %}Page{% endif %} ' counter(page) ' {% if page.language == 'de' %}von{% else %}of{% endif %} ' counter(pages);
+      font: 9pt sans-serif;
+    }
+  }
+</style>
+<script>
+  // Druckt nur die nationalen Metadaten: je Zeitreihe eine Kopie der Druckvorlage füllen, danach aufräumen
+  document.getElementById('print-national-metadata').addEventListener('click', function () {
+    var old = document.getElementById('national-metadata-print');
+    if (old) { old.remove(); }
+
+    var template = document.getElementById('national-metadata-print-page');
+    var date = new Date().toLocaleDateString('{% if page.language == 'de' %}de-DE{% else %}en-GB{% endif %}',
+      { day: 'numeric', month: 'long', year: 'numeric' });
+    var print = document.createElement('div');
+    print.id = 'national-metadata-print';
+    document.querySelectorAll('.national-metadata-series').forEach(function (series) {
+      var page = template.content.cloneNode(true);
+      var copy = series.cloneNode(true);
+      page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
+      (copy.querySelector('summary') || copy.querySelector('h3')).remove();
+      while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
+      print.appendChild(page);
+    });
+    document.body.appendChild(print);
+
+    function openDialog() {
+      // Der Seitentitel wird als Dateiname des PDFs vorgeschlagen
+      var title = document.title;
+      document.title = '{{ page.t.indicator.national_metadata }} {{ page.indicator.number }}';
+      document.documentElement.classList.add('print-national-metadata');
+      window.addEventListener('afterprint', function () {
+        document.documentElement.classList.remove('print-national-metadata');
+        document.title = title;
+        print.remove();
+      }, { once: true });
+      window.print();
+    }
+    // Erst drucken, wenn das Logo geladen ist (oder nicht geladen werden kann)
+    var logo = print.querySelector('img');
+    logo.decode().then(openDialog, openDialog);
+  });
+</script>
+{% endif %}

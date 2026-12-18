@@ -413,3 +413,117 @@ h3.h3bold {
     }
   }
 }
+
+// print function of the national metadata tab: only the copy #national-metadata-print is printed
+.national-metadata-print-button {
+  text-align: right;
+}
+#national-metadata-print {
+  display: none;
+}
+@media print {
+  html.print-national-metadata body {
+    padding: 0;
+    background: white !important;
+
+    > *:not(#national-metadata-print) {
+      display: none !important;
+    }
+  }
+  html.print-national-metadata #national-metadata-print {
+    display: block;
+    page: national-metadata;
+    font-size: 10.5pt;
+
+    // readable on paper in high contrast mode as well
+    * {
+      color: black !important;
+      background: transparent !important;
+    }
+    a {
+      text-decoration: underline;
+    }
+    // the address of a link is lost on paper
+    td p a:after {
+      content: ' (' attr(href) ')';
+    }
+    .visuallyhidden {
+      display: none;
+    }
+
+    // every time series starts on a new page
+    .print-series + .print-series {
+      break-before: page;
+    }
+
+    // header, repeated on every page because it is a table head
+    .print-page {
+      width: 100%;
+
+      > thead {
+        display: table-header-group;
+      }
+      > thead > tr > td, > tbody > tr > td {
+        padding: 0;
+      }
+    }
+    .print-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid black;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      text-align: right;
+      font-size: 9.5pt;
+
+      img {
+        height: 42px;
+        width: auto;
+      }
+    }
+
+    // goal, target, indicator and time series
+    .print-title {
+      width: 100%;
+      margin-bottom: 10px;
+      font-weight: bold;
+
+      th, td {
+        padding: 0 0 8px 0;
+        vertical-align: top;
+        text-align: left;
+      }
+      th {
+        width: 28%;
+      }
+      tr:first-child {
+        font-size: 13pt;
+      }
+    }
+
+    h4 {
+      font-size: 12pt;
+      margin-top: 15pt;
+      margin-bottom: 5pt;
+      break-after: avoid;
+    }
+    .metadata-content {
+      width: 100%;
+      margin-bottom: 0;
+
+      th {
+        width: 28%;
+      }
+      // long texts may continue on the next page, but not with single lines
+      td {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+    .print-source {
+      margin-top: 20pt;
+      font-size: 9pt;
+    }
+  }
+}
