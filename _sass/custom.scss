@@ -373,7 +373,7 @@ h3.h3bold {
   details {
     margin-bottom: 3px;
 
-    > h4, > table {
+    > .metadata-block {
       margin-left: 18px;
       width: calc(100% - 36px);
     }
@@ -507,6 +507,24 @@ h3.h3bold {
       margin-top: 15pt;
       margin-bottom: 5pt;
       break-after: avoid;
+      break-inside: avoid;
+
+      // invisible space: a heading needs this much room below it, otherwise it moves to the next page
+      &:after {
+        content: '';
+        display: block;
+        height: 80px;
+        margin-bottom: -80px;
+      }
+    }
+
+    // keep heading and table together on one page ...
+    .metadata-block {
+      break-inside: avoid;
+    }
+    // ... except for blocks with long texts (class is set in national-metadata.html)
+    .metadata-block-long {
+      break-inside: auto;
     }
     .metadata-content {
       width: 100%;

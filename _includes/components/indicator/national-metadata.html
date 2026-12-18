@@ -28,105 +28,117 @@
     <h3>{{ item.series }}</h3>
   {% endif %}
 
-    <h4>1. {{ labels.title_1 }}</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">{{ labels.title_1_2 }}</th>
-          <td>{{ item.definition | default: na }}</td>
-        </tr>
-        <tr>
-          <th scope="row">{{ labels.title_1_1 }}</th>
-          <td>{{ item.national_metadata_date | default: na }}</td>
-        </tr>
-        <tr>
-          <th scope="row">{{ labels.title_1_3 }}</th>
-          <td>{{ item.disaggregation | default: na }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. {{ labels.title_1 }}</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">{{ labels.title_1_2 }}</th>
+            <td>{{ item.definition | default: na }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ labels.title_1_1 }}</th>
+            <td>{{ item.national_metadata_date | default: na }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ labels.title_1_3 }}</th>
+            <td>{{ item.disaggregation | default: na }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. {{ labels.title_2 }}</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">{{ labels.title_2_2 }}</th>
-          <td>
-            {% if item.un_metadata_url %}
-            <a href="{{ item.un_metadata_url }}" target="_blank"{% if page.indicator.goal_meta_link_alert %} onclick="return confirm_alert('{{ page.indicator.goal_meta_link_alert }}','{{ alert_language }}');"{% endif %}>{{ item.un_metadata_url }} {{ opens_new }}</a>
-            {% else %}
-            {{ na }}
-            {% endif %}
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">{{ labels.title_2_3 }}</th>
-          <td>{{ item.comparability | default: na }}</td>
-        </tr>
-        <tr>
-          <th scope="row">{{ labels.title_2_1 }}</th>
-          <td>{{ item.un_metadata_date | default: na }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. {{ labels.title_2 }}</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">{{ labels.title_2_2 }}</th>
+            <td>
+              {% if item.un_metadata_url %}
+              <a href="{{ item.un_metadata_url }}" target="_blank"{% if page.indicator.goal_meta_link_alert %} onclick="return confirm_alert('{{ page.indicator.goal_meta_link_alert }}','{{ alert_language }}');"{% endif %}>{{ item.un_metadata_url }} {{ opens_new }}</a>
+              {% else %}
+              {{ na }}
+              {% endif %}
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">{{ labels.title_2_3 }}</th>
+            <td>{{ item.comparability | default: na }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ labels.title_2_1 }}</th>
+            <td>{{ item.un_metadata_date | default: na }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. {{ labels.title_3 }}</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">{{ labels.title_3_1 }}</th>
-          <td>{{ item.data_description | default: na }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. {{ labels.title_3 }}</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">{{ labels.title_3_1 }}</th>
+            <td>{{ item.data_description | default: na }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. {{ labels.title_4 }}</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">{{ labels.title_4_1 }}</th>
-          <td>
-            {% for source in item.source_metadata %}
-            <p>{% if source.url and source.url != '' %}<a href="{{ source.url }}" target="_blank">{{ source.text | default: source.url }} {{ opens_new }}</a>{% else %}{{ source.text | default: na }}{% endif %}</p>
-            {% else %}
-            {{ na }}
-            {% endfor %}
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. {{ labels.title_4 }}</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">{{ labels.title_4_1 }}</th>
+            <td>
+              {% for source in item.source_metadata %}
+              <p>{% if source.url and source.url != '' %}<a href="{{ source.url }}" target="_blank">{{ source.text | default: source.url }} {{ opens_new }}</a>{% else %}{{ source.text | default: na }}{% endif %}</p>
+              {% else %}
+              {{ na }}
+              {% endfor %}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. {{ labels.title_5 }}</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">{{ labels.title_5_1 }}</th>
-          <td>{{ item.timeliness | default: na }}</td>
-        </tr>
-        <tr>
-          <th scope="row">{{ labels.title_5_2 }}</th>
-          <td>{{ item.frequency | default: na }}</td>
-        </tr>
-        <tr>
-          <th scope="row">{{ labels.title_5_3 }}</th>
-          <td>{{ item.data_last_update | default: na }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. {{ labels.title_5 }}</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">{{ labels.title_5_1 }}</th>
+            <td>{{ item.timeliness | default: na }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ labels.title_5_2 }}</th>
+            <td>{{ item.frequency | default: na }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ labels.title_5_3 }}</th>
+            <td>{{ item.data_last_update | default: na }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. {{ labels.title_6 }}</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">{{ labels.title_6_1 }}</th>
-          <td>{{ item.unit | default: na }}</td>
-        </tr>
-        <tr>
-          <th scope="row">{{ labels.title_6_2 }}</th>
-          <td>{{ item.calculation_method | default: na }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. {{ labels.title_6 }}</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">{{ labels.title_6_1 }}</th>
+            <td>{{ item.unit | default: na }}</td>
+          </tr>
+          <tr>
+            <th scope="row">{{ labels.title_6_2 }}</th>
+            <td>{{ item.calculation_method | default: na }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   {% if series_count > 1 %}
   </details>
   {% else %}
@@ -205,6 +217,10 @@
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
