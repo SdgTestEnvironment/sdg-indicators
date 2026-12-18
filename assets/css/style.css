@@ -3405,3 +3405,78 @@ h3.h3bold {
   background-color: #999; }
   .national-metadata details[open] > summary:after {
     content: '\2212'; }
+
+.national-metadata-print-button {
+  text-align: right; }
+
+#national-metadata-print {
+  display: none; }
+
+@media print {
+  html.print-national-metadata body {
+    padding: 0;
+    background: white !important; }
+    html.print-national-metadata body > *:not(#national-metadata-print) {
+      display: none !important; }
+
+  html.print-national-metadata #national-metadata-print {
+    display: block;
+    page: national-metadata;
+    font-size: 10.5pt; }
+    html.print-national-metadata #national-metadata-print * {
+      color: black !important;
+      background: transparent !important; }
+    html.print-national-metadata #national-metadata-print a {
+      text-decoration: underline; }
+    html.print-national-metadata #national-metadata-print td p a:after {
+      content: " (" attr(href) ")"; }
+    html.print-national-metadata #national-metadata-print .visuallyhidden {
+      display: none; }
+    html.print-national-metadata #national-metadata-print .print-series + .print-series {
+      break-before: page; }
+    html.print-national-metadata #national-metadata-print .print-page {
+      width: 100%; }
+      html.print-national-metadata #national-metadata-print .print-page > thead {
+        display: table-header-group; }
+      html.print-national-metadata #national-metadata-print .print-page > thead > tr > td, html.print-national-metadata #national-metadata-print .print-page > tbody > tr > td {
+        padding: 0; }
+    html.print-national-metadata #national-metadata-print .print-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid black;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      text-align: right;
+      font-size: 9.5pt; }
+      html.print-national-metadata #national-metadata-print .print-header img {
+        height: 42px;
+        width: auto; }
+    html.print-national-metadata #national-metadata-print .print-title {
+      width: 100%;
+      margin-bottom: 10px;
+      font-weight: bold; }
+      html.print-national-metadata #national-metadata-print .print-title th, html.print-national-metadata #national-metadata-print .print-title td {
+        padding: 0 0 8px 0;
+        vertical-align: top;
+        text-align: left; }
+      html.print-national-metadata #national-metadata-print .print-title th {
+        width: 28%; }
+      html.print-national-metadata #national-metadata-print .print-title tr:first-child {
+        font-size: 13pt; }
+    html.print-national-metadata #national-metadata-print h4 {
+      font-size: 12pt;
+      margin-top: 15pt;
+      margin-bottom: 5pt;
+      break-after: avoid; }
+    html.print-national-metadata #national-metadata-print .metadata-content {
+      width: 100%;
+      margin-bottom: 0; }
+      html.print-national-metadata #national-metadata-print .metadata-content th {
+        width: 28%; }
+      html.print-national-metadata #national-metadata-print .metadata-content td {
+        orphans: 3;
+        widows: 3; }
+    html.print-national-metadata #national-metadata-print .print-source {
+      margin-top: 20pt;
+      font-size: 9pt; } }

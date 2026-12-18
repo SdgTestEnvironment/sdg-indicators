@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218074439">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1747,7 +1747,12 @@ data-event-label="Change to Sources tab"
             </p>
             
 
-  <div class="national-metadata">
+  
+<p class="national-metadata-print-button">
+  <button type="button" class="btn btn-primary btn-download" id="print-national-metadata">Drucken / als PDF speichern</button>
+</p>
+
+<div class="national-metadata">
 
   
   <section class="national-metadata-series">
@@ -1767,7 +1772,7 @@ data-event-label="Change to Sources tab"
         </tr>
         <tr>
           <th scope="row">Disaggregation</th>
-          <td>Not available.</td>
+          <td>Nicht verfügbar.</td>
         </tr>
       </tbody>
     </table>
@@ -1837,7 +1842,7 @@ data-event-label="Change to Sources tab"
         </tr>
         <tr>
           <th scope="row">Letzte Datenaktualisierung</th>
-          <td>Nicht verfügbar.</td>
+          <td>13 July 2026</td>
         </tr>
       </tbody>
     </table>
@@ -1860,6 +1865,93 @@ data-event-label="Change to Sources tab"
   
 
 </div>
+
+<template id="national-metadata-print-page">
+  <section class="print-series">
+    <table class="print-page">
+      <thead>
+        <tr>
+          <td>
+            <div class="print-header">
+              <img src="/sdg-indicators/assets/img/de/SDG_logo.png" alt="Zum Hauptinhalt springen" />
+              <div>SDG Indikator 12.2.2<br>sdg-indicators@destatis.de</div>
+            </div>
+          </td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <table class="print-title">
+              <tbody>
+                <tr><th scope="row">SDG Ziel 12</th><td>Verantwortungsvolle Konsum- und Produktionsmuster</td></tr>
+                <tr><th scope="row">SDG Unterziel 12.2</th><td>Bis 2030 die nachhaltige Bewirtschaftung und effiziente Nutzung der natürlichen Ressourcen erreichen</td></tr>
+                <tr><th scope="row">SDG Indikator 12.2.2</th><td>Inländische Materialnutzung, inländische Materialnutzung pro Kopf und inländische Materialnutzung im Verhältnis zum BIP</td></tr>
+                <tr><th scope="row">Zeitreihe</th><td class="print-series-name"></td></tr>
+              </tbody>
+            </table>
+            <div class="national-metadata"></div>
+            <p class="print-source"></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</template>
+<style>
+  @page national-metadata {
+    size: A4;
+    margin: 12mm 18mm 20mm 18mm;
+    @bottom-left {
+      content: 'Statistisches Bundesamt';
+      font: 9pt sans-serif;
+    }
+    @bottom-right {
+      content: 'Seite ' counter(page) ' von ' counter(pages);
+      font: 9pt sans-serif;
+    }
+  }
+</style>
+<script>
+  // Druckt nur die nationalen Metadaten: je Zeitreihe eine Kopie der Druckvorlage füllen, danach aufräumen
+  document.getElementById('print-national-metadata').addEventListener('click', function () {
+    var old = document.getElementById('national-metadata-print');
+    if (old) { old.remove(); }
+
+    var template = document.getElementById('national-metadata-print-page');
+    var date = new Date().toLocaleDateString('de-DE',
+      { day: 'numeric', month: 'long', year: 'numeric' });
+    var print = document.createElement('div');
+    print.id = 'national-metadata-print';
+    document.querySelectorAll('.national-metadata-series').forEach(function (series) {
+      var page = template.content.cloneNode(true);
+      var copy = series.cloneNode(true);
+      page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
+      (copy.querySelector('summary') || copy.querySelector('h3')).remove();
+      while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
+      print.appendChild(page);
+    });
+    document.body.appendChild(print);
+
+    function openDialog() {
+      // Der Seitentitel wird als Dateiname des PDFs vorgeschlagen
+      var title = document.title;
+      document.title = 'Nationale Metadaten 12.2.2';
+      document.documentElement.classList.add('print-national-metadata');
+      window.addEventListener('afterprint', function () {
+        document.documentElement.classList.remove('print-national-metadata');
+        document.title = title;
+        print.remove();
+      }, { once: true });
+      window.print();
+    }
+    // Erst drucken, wenn das Logo geladen ist (oder nicht geladen werden kann)
+    var logo = print.querySelector('img');
+    logo.decode().then(openDialog, openDialog);
+  });
+</script>
+
 
 
 
@@ -2816,12 +2908,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218074439'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218074439"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
