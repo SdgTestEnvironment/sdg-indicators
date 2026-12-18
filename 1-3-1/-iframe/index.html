@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1082,48 +1082,111 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Mindestsicherungsquote</h3>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 24. März 2026</li>
-      <li>Definition: Die Zeitreihe zeigt den Anteil der Empfängerinnen und Empfänger von Mindestsicherungsleistungen an der Gesamtbevölkerung (bzw. der jeweiligen Bevölkerungsgruppe).<br><br>Zu den sozialen Mindestsicherungsleistungen zählen folgende Hilfen:<br>• Gesamtregelleistung (Bürgergeld für erwerbsfähige Leistungsberechtigte/Bürgergeld für nicht erwerbsfähige Leistungsberechtigte) nach dem Zweiten Buch Sozialgesetzbuch (SGB II „Grundsicherung für Arbeitsuchende“),<br>• Hilfe zum Lebensunterhalt außerhalb von Einrichtungen nach dem Zwölften Buch Sozialgesetzbuch (SGB XII „Sozialhilfe“),<br>• Grundsicherung im Alter und bei Erwerbsminderung nach dem Zwölften Buch Sozialgesetzbuch (SGB XII „Sozialhilfe“),<br>• Regelleistungen nach dem Asylbewerberleistungsgesetz (AsylbLG).<br><br>Neben den genannten Mindestsicherungsleistungen gibt es weitere Sozialleistungen, wie Wohngeld oder Kinderzuschlag. Diese zählen zwar nicht zu den sozialen Mindestsicherungsleistungen, tragen jedoch ebenfalls zur finanziellen Grundsicherung hilfebedürftiger Personen oder Haushalte bei.</li>
-      <li>Disaggregation: Geschlecht, Bundesland</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>24. März 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe zeigt den Anteil der Empfängerinnen und Empfänger von Mindestsicherungsleistungen an der Gesamtbevölkerung (bzw. der jeweiligen Bevölkerungsgruppe).<br><br>Zu den sozialen Mindestsicherungsleistungen zählen folgende Hilfen:<br>• Gesamtregelleistung (Bürgergeld für erwerbsfähige Leistungsberechtigte/Bürgergeld für nicht erwerbsfähige Leistungsberechtigte) nach dem Zweiten Buch Sozialgesetzbuch (SGB II „Grundsicherung für Arbeitsuchende“),<br>• Hilfe zum Lebensunterhalt außerhalb von Einrichtungen nach dem Zwölften Buch Sozialgesetzbuch (SGB XII „Sozialhilfe“),<br>• Grundsicherung im Alter und bei Erwerbsminderung nach dem Zwölften Buch Sozialgesetzbuch (SGB XII „Sozialhilfe“),<br>• Regelleistungen nach dem Asylbewerberleistungsgesetz (AsylbLG).<br><br>Neben den genannten Mindestsicherungsleistungen gibt es weitere Sozialleistungen, wie Wohngeld oder Kinderzuschlag. Diese zählen zwar nicht zu den sozialen Mindestsicherungsleistungen, tragen jedoch ebenfalls zur finanziellen Grundsicherung hilfebedürftiger Personen oder Haushalte bei.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Geschlecht, Bundesland</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: März 2025</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-03-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-03-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten. Sie deckt jedoch nur einen der insgesamt neun Subindikatoren ab.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>März 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-03-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-03-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie deckt jedoch nur einen der insgesamt neun Subindikatoren ab.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Die Daten stammen aus den Statistiken zu den sozialen Mindestsicherungssystemen der statistischen Ämter des Bundes und der Länder.<br><br>Die zugrundeliegenden Statistiken sind Bundesstatistiken, die – mit Ausnahme der Statistik der Empfänger von Grundsicherung im Alter und bei Erwerbsminderung nach 4. Kapitel SGB XII –dezentral erhoben werden. Das Statistische Bundesamt entwickelt das Erhebungs- und Aufbereitungskonzept, organisiert die Durchführung und stellt die technische Umsetzung sicher. Die Statistischen Ämter der Länder führen die Erhebungen durch. Auf dieser Basis werden die Ergebnisse der Länder im Statistischen Bundesamt zu Bundesergebnissen zusammengeführt und veröffentlicht.<br><br>Die Statistik der Empfänger von Grundsicherung im Alter und bei Erwerbsminderung wurde zum 1. Januar 2015 von einer dezentralen Jahresstatistik auf eine zentrale Quartalsstatistik umgestellt. Seitdem übermitteln die Auskunftspflichtigen oder die von ihnen beauftragten Stellen die Daten direkt an das Statistische Bundesamt.<br><br>Alle Statistiken über Empfänger von Leistungen der Sozialhilfe werden als Vollerhebungen durchgeführt. Es handelt sich dabei durchweg um Sekundärstatistiken, bei denen bereits vorhandene Verwaltungsdaten für die Statistik gemeldet und anschließend aufbereitet werden.<br><br>Die Bevölkerungsdaten stammen vom Statistischen Bundesamt. Die Mindestsicherungsquote wird auf Basis der Stichtagsbevölkerung zum 31. Dezember berechnet. Für das Jahr 2010 basiert die Bevölkerungszahl auf der Volkszählung 1987 (Bundesrepublik Deutschland) sowie auf dem Bevölkerungsregister mit Stand 3. Oktober 1990 (Deutsche Demokratische Republik), für die Jahre 2011 bis 2021 auf dem Zensus 2011 und ab dem Jahr 2022 auf dem Zensus 2022.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Die Daten stammen aus den Statistiken zu den sozialen Mindestsicherungssystemen der statistischen Ämter des Bundes und der Länder.<br><br>Die zugrundeliegenden Statistiken sind Bundesstatistiken, die – mit Ausnahme der Statistik der Empfänger von Grundsicherung im Alter und bei Erwerbsminderung nach 4. Kapitel SGB XII –dezentral erhoben werden. Das Statistische Bundesamt entwickelt das Erhebungs- und Aufbereitungskonzept, organisiert die Durchführung und stellt die technische Umsetzung sicher. Die Statistischen Ämter der Länder führen die Erhebungen durch. Auf dieser Basis werden die Ergebnisse der Länder im Statistischen Bundesamt zu Bundesergebnissen zusammengeführt und veröffentlicht.<br><br>Die Statistik der Empfänger von Grundsicherung im Alter und bei Erwerbsminderung wurde zum 1. Januar 2015 von einer dezentralen Jahresstatistik auf eine zentrale Quartalsstatistik umgestellt. Seitdem übermitteln die Auskunftspflichtigen oder die von ihnen beauftragten Stellen die Daten direkt an das Statistische Bundesamt.<br><br>Alle Statistiken über Empfänger von Leistungen der Sozialhilfe werden als Vollerhebungen durchgeführt. Es handelt sich dabei durchweg um Sekundärstatistiken, bei denen bereits vorhandene Verwaltungsdaten für die Statistik gemeldet und anschließend aufbereitet werden.<br><br>Die Bevölkerungsdaten stammen vom Statistischen Bundesamt. Die Mindestsicherungsquote wird auf Basis der Stichtagsbevölkerung zum 31. Dezember berechnet. Für das Jahr 2010 basiert die Bevölkerungszahl auf der Volkszählung 1987 (Bundesrepublik Deutschland) sowie auf dem Bevölkerungsregister mit Stand 3. Oktober 1990 (Deutsche Demokratische Republik), für die Jahre 2011 bis 2021 auf dem Zensus 2011 und ab dem Jahr 2022 auf dem Zensus 2022.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.statistikportal.de/de/sbe/ergebnisse/mindestsicherung/b-11-mindestsicherungsquote" target="_blank">Mindestsicherungsquote <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://www.statistikportal.de/sites/default/files/2019-10/2016-11-28_Datenquellen-Mindestsicherung.pdf" target="_blank">Statistiken zu den sozialen Mindestsicherungssystemen <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.statistikportal.de/de/sbe/ergebnisse/mindestsicherung/b-11-mindestsicherungsquote" target="_blank">Mindestsicherungsquote <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://www.statistikportal.de/sites/default/files/2019-10/2016-11-28_Datenquellen-Mindestsicherung.pdf" target="_blank">Statistiken zu den sozialen Mindestsicherungssystemen <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 11 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 9. Februar 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 11 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Prozent</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Prozent</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -1981,12 +2044,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

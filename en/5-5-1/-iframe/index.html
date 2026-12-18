@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -885,89 +885,215 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Women in (a) national parliaments</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Women in (a) national parliaments</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 19 July 2023</li>
-      <li>Definition: The time series measures the proportion of women in the German Bundestag, the Bundesrat and the state parliaments of the German Länder. The respective shares of women are calculated as the percentage of seats held by female members out of all seats. <br><br>The German Bundestag is the national parliament of the Federal Republic of Germany. It is elected every four years by German citizens aged 18 and over. The minimum number of members of the Bundestag is 598, but due to the system of overhang and compensatory mandates, the number of seats is regularly higher.<br> The Bundesrat is another of the five permanent constitutional bodies of the Federal Republic of Germany and, as the representative of the Länder, represents the federal body. In total, the Bundesrat has 69 ordinary members (3 to 6 per Land). <br>State parliaments are Landtage (state parliaments) in the Flächenländer and Abgeordnetenhaus (Berlin) and Bürgerschaften (Hamburg and Bremen) in the city states. <br>No consideration is given to substitutes.</li>
-      <li>Disaggregation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>19 July 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of women in the German Bundestag, the Bundesrat and the state parliaments of the German Länder. The respective shares of women are calculated as the percentage of seats held by female members out of all seats. <br><br>The German Bundestag is the national parliament of the Federal Republic of Germany. It is elected every four years by German citizens aged 18 and over. The minimum number of members of the Bundestag is 598, but due to the system of overhang and compensatory mandates, the number of seats is regularly higher.<br> The Bundesrat is another of the five permanent constitutional bodies of the Federal Republic of Germany and, as the representative of the Länder, represents the federal body. In total, the Bundesrat has 69 ordinary members (3 to 6 per Land). <br>State parliaments are Landtage (state parliaments) in the Flächenländer and Abgeordnetenhaus (Berlin) and Bürgerschaften (Hamburg and Bremen) in the city states. <br>No consideration is given to substitutes.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: December 2023</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01a.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata. The disaggregation by Länder provides information for a more detailed regional level (federal states). However, these data do not show the cut-off date of January 1 of a year - as required in the UN metadata - but the respective election year.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>December 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata. The disaggregation by Länder provides information for a more detailed regional level (federal states). However, these data do not show the cut-off date of January 1 of a year - as required in the UN metadata - but the respective election year.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is based on the list of members of the German Bundestag and Bundesrat as of January 1 of each year and on the election results of the state parliaments for which the state election administrations are responsible.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is based on the list of members of the German Bundestag and Bundesrat as of January 1 of each year and on the election results of the state parliaments for which the state election administrations are responsible.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Wahlen/bundestagswahlen.pdf" target="_blank">Quality Report: General Election Statistics for Federal Elections – Constituency Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.bundeswahlleiter.de/en/service/landtagswahlen.html" target="_blank">Results of earlier elections to the Länder parliaments (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Wahlen/bundestagswahlen.pdf" target="_blank">Quality Report: General Election Statistics for Federal Elections – Constituency Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.bundeswahlleiter.de/en/service/landtagswahlen.html" target="_blank">Results of earlier elections to the Länder parliaments (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: Federal Government: t + 0 months;<br>Länder parliaments: t + 0 to 6 months</li>
-      <li>Frequency: Federal Government: Annual;<br>Länder parliaments: Every 4 or 5 years</li>
-      <li>Last data update: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>Federal Government: t + 0 months;<br>Länder parliaments: t + 0 to 6 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Federal Government: Annual;<br>Länder parliaments: Every 4 or 5 years</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Women in (b) local governments</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Women in (b) local governments</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 19 July 2023</li>
-      <li>Definition: The time series measures the proportion of seats held by women in the councils of districts (Landkreise) and district-free cities (kreisfreie Städte). Councillors in cities and municipalities that are part of a district (kreisangehörige Städte and Gemeinden) are not included. <br><br>For the city-states (Berlin, Hamburg and Bremen), mandates in the Stadtbürgerschaft of Bremen, the Stadtverordnetenversammlung of Bremenhaven and mandates in the borough council assemblies of Hamburg and Berlin (Bezirksverordnetenversammlung) are shown as an alternative. It includes the representatives elected in the last election. Persons who have assumed parliament membership post hoc after deaths, resignations or removals from office are not being accounted for.</li>
-      <li>Disaggregation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>19 July 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of seats held by women in the councils of districts (Landkreise) and district-free cities (kreisfreie Städte). Councillors in cities and municipalities that are part of a district (kreisangehörige Städte and Gemeinden) are not included. <br><br>For the city-states (Berlin, Hamburg and Bremen), mandates in the Stadtbürgerschaft of Bremen, the Stadtverordnetenversammlung of Bremenhaven and mandates in the borough council assemblies of Hamburg and Berlin (Bezirksverordnetenversammlung) are shown as an alternative. It includes the representatives elected in the last election. Persons who have assumed parliament membership post hoc after deaths, resignations or removals from office are not being accounted for.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: July 2024</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01b.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01b.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is not compliant with the UN metadata, but provides additional information.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>July 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01b.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-05-05-01b.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The time series is based on data in the Equality Atlas of the Federal Ministry for Family Affairs, Senior Citizens, Women and Youth (BMFSFJ). The digital Equality Atlas provides a comprehensive overview of regional differences in gender equality in Germany. Based on 40 indicators, it shows how high the share of women in leadership positions in politics, science and business is, what gender-specific differences there are in education and career choices, or how men and women divide up gainful employment and care work.<br><br><br>Under an administrative agreement, the Federal Statistical Office is responsible for coordinating the compilation of the data. <br><br><br>The data refer to different cut-off dates, reflecting the period in which a query of the data at the statistical offices of the federal states took place. The data were only queried selectively during an update of the Equality Atlas.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The time series is based on data in the Equality Atlas of the Federal Ministry for Family Affairs, Senior Citizens, Women and Youth (BMFSFJ). The digital Equality Atlas provides a comprehensive overview of regional differences in gender equality in Germany. Based on 40 indicators, it shows how high the share of women in leadership positions in politics, science and business is, what gender-specific differences there are in education and career choices, or how men and women divide up gainful employment and care work.<br><br><br>Under an administrative agreement, the Federal Statistical Office is responsible for coordinating the compilation of the data. <br><br><br>The data refer to different cut-off dates, reflecting the period in which a query of the data at the statistical offices of the federal states took place. The data were only queried selectively during an update of the Equality Atlas.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.bmfsfj.de/bmfsfj/service/online-rechner/gleichstellungsatlas?indikator=Mandate-kommunale-Vertretungen" target="_blank">Equality Atlas: Percentage of Mandates in Councils of Districts and District-Free Cities Held by Women (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.bmfsfj.de/bmfsfj/service/online-rechner/gleichstellungsatlas?indikator=Mandate-kommunale-Vertretungen" target="_blank">Equality Atlas: Percentage of Mandates in Councils of Districts and District-Free Cities Held by Women (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: Not available.</li>
-      <li>Frequency: Irregular</li>
-      <li>Last data update: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>Not available.</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Irregular</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -2949,12 +3075,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1281,48 +1281,111 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Research and developmant expenditure as a proportion of GDP</h3>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 7 December 2022</li>
-      <li>Definition: Research and development (R&D) expenditure as a proportion of gross domestic product (GDP) is the amount of R&D expenditure divided by the total output of the economy.</li>
-      <li>Disaggregation: Land</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>7 December 2022</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Research and development (R&D) expenditure as a proportion of gross domestic product (GDP) is the amount of R&D expenditure divided by the total output of the economy.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Land</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: July 2024</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-05-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-05-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>July 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-05-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-05-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>Research and experimental development (R&D) comprise creative and systematic work undertaken in order to increase the stock of knowledge – including knowledge of humankind, culture and society – and to devise new applications of available knowledge. Expenditures on intramural R&D represent the amount of money spent on R&D that is performed within a reporting unit. <br><br>The data on GDP is calculated by the Federal Statistical Office’s National Accounts as a secondary statistic. GDP is adjusted based on a price base changing every year (previous year's price base). After several revisions due to new data input, final results are available four years after the first preliminary release.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>Research and experimental development (R&D) comprise creative and systematic work undertaken in order to increase the stock of knowledge – including knowledge of humankind, culture and society – and to devise new applications of available knowledge. Expenditures on intramural R&D represent the amount of money spent on R&D that is performed within a reporting unit. <br><br>The data on GDP is calculated by the Federal Statistical Office’s National Accounts as a secondary statistic. GDP is adjusted based on a price base changing every year (previous year's price base). After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bildung/wissenschaft-forschung-entwicklung.pdf" target="_blank">Quality Report: Survey on Expenses, Revenues and Personnel of the Public and Publicly Subventioned Institutions for Sciences, Research and Development (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bildung/wissenschaft-forschung-entwicklung.pdf" target="_blank">Quality Report: Survey on Expenses, Revenues and Personnel of the Public and Publicly Subventioned Institutions for Sciences, Research and Development (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 15 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 5 June 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 15 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -2944,12 +3007,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

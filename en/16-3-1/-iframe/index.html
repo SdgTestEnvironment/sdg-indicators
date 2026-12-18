@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -699,50 +699,113 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Reporting rate of physical, psychological and sexual violence</h3>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 12 February 2026</li>
-      <li>Definition: The time series shows the reporting rates of physical, psychological and sexual violence in the previous 12 months.<br><br>(a) Physical violence<br>The offence category ‘physical violence’ comprises the following individual offences:<br>● Assault<br>● Robbery<br><br>Since the 2020 reporting year, the single offence category of ‘assault’ has included the following individual offences:<br>● Assault by several persons with a weapon<br>● Assault by one person with a weapon<br>● Assault by several persons without a weapon<br>● Assault by one person without a weapon<br><br>(c) Sexual violence (since 2020)<br>The offence category ‘sexual violence’ includes the following individual offences:<br>● Physical sexual harassment</li>
-      <li>Disaggregation: Type of violence, Sex, Age group, Type of physical violence, Type of psychological violence, Type of sexual violence</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>12 February 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series shows the reporting rates of physical, psychological and sexual violence in the previous 12 months.<br><br>(a) Physical violence<br>The offence category ‘physical violence’ comprises the following individual offences:<br>● Assault<br>● Robbery<br><br>Since the 2020 reporting year, the single offence category of ‘assault’ has included the following individual offences:<br>● Assault by several persons with a weapon<br>● Assault by one person with a weapon<br>● Assault by several persons without a weapon<br>● Assault by one person without a weapon<br><br>(c) Sexual violence (since 2020)<br>The offence category ‘sexual violence’ includes the following individual offences:<br>● Physical sexual harassment</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Type of violence, Sex, Age group, Type of physical violence, Type of psychological violence, Type of sexual violence</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2024</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata. It comprises exclusively results from victimisation surveys (so-called dark field surveys) and is not based on cases recorded by the police (so-called light field statistics).</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata. It comprises exclusively results from victimisation surveys (so-called dark field surveys) and is not based on cases recorded by the police (so-called light field statistics).</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The reporting rate is calculated as the ratio between the number of incidents experienced by victims and the number of cases that are reported.<br><br>Reporting years 2012 and 2017:<br>The data comes from the German Victimisation Surveys (DVS), which were conducted in the form of computer-assisted telephone interviews (CATI) in 2012 (n=35,503) and 2017 (n=31,192) on behalf of the Federal Criminal Police Office (BKA). In order to be able to identify changes between the 2012 and 2017 surveys, the 2017 survey was conducted in much the same way as the 2012 survey. The survey is based on a random sample of the population living in private households who are aged 16 or older and can be reached by telephone. Since people with a relatively high level of education are overrepresented in the sample and young adults (aged 18 to 34) are underrepresented compared to the overall population, the responses were weighted to take into account the unequal probability of participation in the survey for these groups of people. For this time series, the response to the question of whether a person had been the victim of a physical assault at least once in the last 12 months was used.<br><br>Reporting year 2020:<br>The data comes from the study ‘Security and Crime in Germany’ (SKiD), which was conducted for the first time in 2020 (n=45,351) in cooperation between the Federal Criminal Police Office (BKA) and the state police forces. The results are representative of the population aged 16 and over living in private households in Germany. The data collection was designed as a simultaneous mixed-mode design, in which the selected individuals could choose to participate in the survey either in writing by post (paper-and-pencil interview, PAPI) or online (computer-assisted web interview, CAWI). In terms of content, the survey covered three main topics in particular: 1) victim experiences and reporting behaviour, 2) sense of security and fear of crime, and 3) experiences with and opinions about the police.<br><br><br>The results of studies on the extent of crime and victimisation are not comparable with the figures from the Police Crime Statistics (PCS) for the following reasons:<br>● Reference period<br>● Population<br>● Offence categorisation<br>● Identification of multiple victims<br><br>● Equivalence of offences</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The reporting rate is calculated as the ratio between the number of incidents experienced by victims and the number of cases that are reported.<br><br>Reporting years 2012 and 2017:<br>The data comes from the German Victimisation Surveys (DVS), which were conducted in the form of computer-assisted telephone interviews (CATI) in 2012 (n=35,503) and 2017 (n=31,192) on behalf of the Federal Criminal Police Office (BKA). In order to be able to identify changes between the 2012 and 2017 surveys, the 2017 survey was conducted in much the same way as the 2012 survey. The survey is based on a random sample of the population living in private households who are aged 16 or older and can be reached by telephone. Since people with a relatively high level of education are overrepresented in the sample and young adults (aged 18 to 34) are underrepresented compared to the overall population, the responses were weighted to take into account the unequal probability of participation in the survey for these groups of people. For this time series, the response to the question of whether a person had been the victim of a physical assault at least once in the last 12 months was used.<br><br>Reporting year 2020:<br>The data comes from the study ‘Security and Crime in Germany’ (SKiD), which was conducted for the first time in 2020 (n=45,351) in cooperation between the Federal Criminal Police Office (BKA) and the state police forces. The results are representative of the population aged 16 and over living in private households in Germany. The data collection was designed as a simultaneous mixed-mode design, in which the selected individuals could choose to participate in the survey either in writing by post (paper-and-pencil interview, PAPI) or online (computer-assisted web interview, CAWI). In terms of content, the survey covered three main topics in particular: 1) victim experiences and reporting behaviour, 2) sense of security and fear of crime, and 3) experiences with and opinions about the police.<br><br><br>The results of studies on the extent of crime and victimisation are not comparable with the figures from the Police Crime Statistics (PCS) for the following reasons:<br>● Reference period<br>● Population<br>● Offence categorisation<br>● Identification of multiple victims<br><br>● Equivalence of offences</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/ViktimisierungssurveyDunkelfeldforschung/viktimisierungssurveyDunkelfeldforschung_node.html" target="_blank">Dark field research/Victimization Surveys (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/2013MethodenberichtZumDeutschenViktimisierungssurvey2012.html?nn=27638" target="_blank">Methodology report on the 2012 German Victimization Survey (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/2018methodenberichtDVS2017.html?nn=27638" target="_blank">Methodology report on the 2017 German Victimization Survey (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/ViktimisierungssurveyDunkelfeldforschung/viktimisierungssurveyDunkelfeldforschung_node.html" target="_blank">Dark field research/Victimization Surveys (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/2013MethodenberichtZumDeutschenViktimisierungssurvey2012.html?nn=27638" target="_blank">Methodology report on the 2012 German Victimization Survey (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/2018methodenberichtDVS2017.html?nn=27638" target="_blank">Methodology report on the 2017 German Victimization Survey (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 24 months</li>
-      <li>Frequency: Irregular</li>
-      <li>Last data update: 19 November 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 24 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Irregular</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -1672,12 +1735,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

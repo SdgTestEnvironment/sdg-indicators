@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -911,46 +911,109 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Bevölkerung, die unter der nationalen Armutsgrenze lebt</h3>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 5. Juni 2023</li>
-      <li>Definition: Die Zeitreihe misst den Anteil der Bevölkerung, dessen Nettoäquivalenzeinkommen nach Sozialtransfers unter 60 % des Median-Nettoäquivalenzeinkommens der Gesamtbevölkerung liegt.</li>
-      <li>Disaggregation: Altersklasse, Geschlecht</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>5. Juni 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst den Anteil der Bevölkerung, dessen Nettoäquivalenzeinkommen nach Sozialtransfers unter 60 % des Median-Nettoäquivalenzeinkommens der Gesamtbevölkerung liegt.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Altersklasse, Geschlecht</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Juli 2024</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Juli 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Die nationale Armutsgrenze ist ein Maßstab zur Messung der länderspezifischen Armut in Bezug auf die wirtschaftlichen und sozialen Umstände. Laut EU-Konvention stellen die 60 % des Median-Nettoäquivalenteinkommens die Armutsgefährdungsschwelle dar. <br><br>Vor 2020: Die Daten stammen aus der Statistik der Europäischen Union über Einkommen und Lebensbedingungen (EU-SILC), die vom Statistischen Bundesamt in Zusammenarbeit mit den Statistischen Ämtern der Länder durchgeführt wird. Die EU-SILC-Erhebung ermittelt EU-weit harmonisierte und vergleichbare Indikatoren für die Überwachung von Armut und sozialer Ausgrenzung in der Europäischen Union. Grundlage ist ein einheitlicher, für alle Mitgliedstaaten verbindlicher, methodischer Standard. Für EU-SILC werden in Deutschland jedes Jahr 14.000 Haushalte mit 23.000 Personen über 16 Jahren auf freiwilliger Basis befragt. Die Befragung wird seit dem Jahr 2005 jährlich durchgeführt. Seit dem Erhebungsjahr 2008 wird die EU-SILC-Befragung als Zufallsstichprobe durchgeführt. Dabei wird jährlich ein Viertel der Stichprobe durch eine neu gezogene Zufallsstichprobe ausgetauscht.<br><br>Ab 2020: Die Daten stammen aus der Statistik der Europäischen Union über Einkommen und Lebensbedingungen (EU-SILC), die vom Statistischen Bundesamt in Zusammenarbeit mit den Statistischen Ämtern der Länder durchgeführt wird.<br><br>Aufgrund der steigenden Anforderungen an die EU-SILC-Daten hinsichtlich der Aktualität und der Bereitstellung vertiefter regionaler Daten wurde EU-SILC im Erhebungsjahr 2020 mit weitreichenden methodischen Änderungen in den Mikrozensus integriert. Mit der Umstellung auf eine auskunftspflichtige Erhebung und einer Vergrößerung der Stichprobe um mehr als das Doppelte hat sich die Stichprobenstruktur erheblich verändert, die die Bevölkerung repräsentativer abbildet als in der zuvor unabhängig durchgeführten Erhebung mit der nationalen Bezeichnung "Leben in Europa". Dies hat zur Folge, dass die Daten ab 2020 nicht mehr mit denen der vorangegangenen Erhebungsjahre vergleichbar sind. Dies wird durch die Folgen der Corona-Pandemie noch verstärkt.<br><br>Der Mikrozensus ist eine an die Haushalte gerichtete Befragung, die darauf abzielt, mit einer Stichprobe von 1 % Informationen über Bevölkerung, Arbeitsmarkt, Wohnsituation, Bildung, Gesundheit und verschiedenen Themen zur wirtschaftlichen und sozialen Lage der Haushalte umfasst.<br><br>Zur Erhebungspopulation gehören: Personen in Privathaushalten und Gemeinschaftshaushalten am Haupt- und Nebenwohnsitz.<br><br>Nicht zur Erhebungspopulation gehören: Angehörige ausländischer Streitkräfte sowie ausländischer diplomatischer Vertretungen mit ihren Familienangehörigen. Personen ohne Wohnsitz (Obdachlose) haben keine Chance, im Mikrozensus erfasst zu werden.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Die nationale Armutsgrenze ist ein Maßstab zur Messung der länderspezifischen Armut in Bezug auf die wirtschaftlichen und sozialen Umstände. Laut EU-Konvention stellen die 60 % des Median-Nettoäquivalenteinkommens die Armutsgefährdungsschwelle dar. <br><br>Vor 2020: Die Daten stammen aus der Statistik der Europäischen Union über Einkommen und Lebensbedingungen (EU-SILC), die vom Statistischen Bundesamt in Zusammenarbeit mit den Statistischen Ämtern der Länder durchgeführt wird. Die EU-SILC-Erhebung ermittelt EU-weit harmonisierte und vergleichbare Indikatoren für die Überwachung von Armut und sozialer Ausgrenzung in der Europäischen Union. Grundlage ist ein einheitlicher, für alle Mitgliedstaaten verbindlicher, methodischer Standard. Für EU-SILC werden in Deutschland jedes Jahr 14.000 Haushalte mit 23.000 Personen über 16 Jahren auf freiwilliger Basis befragt. Die Befragung wird seit dem Jahr 2005 jährlich durchgeführt. Seit dem Erhebungsjahr 2008 wird die EU-SILC-Befragung als Zufallsstichprobe durchgeführt. Dabei wird jährlich ein Viertel der Stichprobe durch eine neu gezogene Zufallsstichprobe ausgetauscht.<br><br>Ab 2020: Die Daten stammen aus der Statistik der Europäischen Union über Einkommen und Lebensbedingungen (EU-SILC), die vom Statistischen Bundesamt in Zusammenarbeit mit den Statistischen Ämtern der Länder durchgeführt wird.<br><br>Aufgrund der steigenden Anforderungen an die EU-SILC-Daten hinsichtlich der Aktualität und der Bereitstellung vertiefter regionaler Daten wurde EU-SILC im Erhebungsjahr 2020 mit weitreichenden methodischen Änderungen in den Mikrozensus integriert. Mit der Umstellung auf eine auskunftspflichtige Erhebung und einer Vergrößerung der Stichprobe um mehr als das Doppelte hat sich die Stichprobenstruktur erheblich verändert, die die Bevölkerung repräsentativer abbildet als in der zuvor unabhängig durchgeführten Erhebung mit der nationalen Bezeichnung "Leben in Europa". Dies hat zur Folge, dass die Daten ab 2020 nicht mehr mit denen der vorangegangenen Erhebungsjahre vergleichbar sind. Dies wird durch die Folgen der Corona-Pandemie noch verstärkt.<br><br>Der Mikrozensus ist eine an die Haushalte gerichtete Befragung, die darauf abzielt, mit einer Stichprobe von 1 % Informationen über Bevölkerung, Arbeitsmarkt, Wohnsituation, Bildung, Gesundheit und verschiedenen Themen zur wirtschaftlichen und sozialen Lage der Haushalte umfasst.<br><br>Zur Erhebungspopulation gehören: Personen in Privathaushalten und Gemeinschaftshaushalten am Haupt- und Nebenwohnsitz.<br><br>Nicht zur Erhebungspopulation gehören: Angehörige ausländischer Streitkräfte sowie ausländischer diplomatischer Vertretungen mit ihren Familienangehörigen. Personen ohne Wohnsitz (Obdachlose) haben keine Chance, im Mikrozensus erfasst zu werden.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Qualitätsbericht: Gemeinschaftsstatistik über Einkommen und Lebensbedingungen (EU-SILC) – Leben in Europa <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Qualitätsbericht: Gemeinschaftsstatistik über Einkommen und Lebensbedingungen (EU-SILC) – Leben in Europa <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 10 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 21. Mai 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 10 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Prozent</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Prozent</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -2170,12 +2233,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

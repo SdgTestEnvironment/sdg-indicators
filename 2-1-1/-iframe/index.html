@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -751,50 +751,113 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Energy intake</h3>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 7 June 2023</li>
-      <li>Definition: The World Health Organization (WHO) defines the prevalence of undernourishment as proportion of the population whose habitual food consumption is insufficient to provide the dietary energy levels that are required to maintain a normal active and healthy life. The time series measures the distribution of total dietary energy intake (kcal/day). Energy intake from foods was calculated using a nutrient database.</li>
-      <li>Disaggregation: Percentile, Sex</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>7 June 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The World Health Organization (WHO) defines the prevalence of undernourishment as proportion of the population whose habitual food consumption is insufficient to provide the dietary energy levels that are required to maintain a normal active and healthy life. The time series measures the distribution of total dietary energy intake (kcal/day). Energy intake from foods was calculated using a nutrient database.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Percentile, Sex</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: July 2024</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>The time series is not compliant with the UN metadata. It has not been calculated according to the formula for the prevalence of undernourishment given by the WHO and covers only the range of 14 and 80 years of age. In the present data, only energy intake is shown.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>July 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>The time series is not compliant with the UN metadata. It has not been calculated according to the formula for the prevalence of undernourishment given by the WHO and covers only the range of 14 and 80 years of age. In the present data, only energy intake is shown.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>The data is derived from the representative German National Nutrition Survey II (NVS II) which provides representative data on food consumption, energy and nutrient intake as well as further aspects of nutritional behaviour of the German population. The NVS II was conducted by the Max Rubner-Institut (MRI) with a modular design by applying three dietary assessment methods. Data presented here are based on food consumption of the past 4 weeks from 15,371 study participants (n=7,093 men and 8,278 women) aged 14-80 years which was assessed face-to-face by a diet history interview in 2005/2006 using the dietary assessment programme DISHES (Diet Interview Software for Health Examination Studies, RKI). The calculation of energy intakes from foods is based on the German Nutrient Database (BLS) II.4.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>The data is derived from the representative German National Nutrition Survey II (NVS II) which provides representative data on food consumption, energy and nutrient intake as well as further aspects of nutritional behaviour of the German population. The NVS II was conducted by the Max Rubner-Institut (MRI) with a modular design by applying three dietary assessment methods. Data presented here are based on food consumption of the past 4 weeks from 15,371 study participants (n=7,093 men and 8,278 women) aged 14-80 years which was assessed face-to-face by a diet history interview in 2005/2006 using the dietary assessment programme DISHES (Diet Interview Software for Health Examination Studies, RKI). The calculation of energy intakes from foods is based on the German Nutrient Database (BLS) II.4.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.mri.bund.de/fileadmin/MRI/Institute/EV/NVSII_Abschlussbericht_Teil_2.pdf" target="_blank">German National Nutrition Survey II: Second report (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://www.mri.bund.de/fileadmin/MRI/Institute/EV/NVS_II_Abschlussbericht_Teil_1_mit_Ergaenzungsbericht.pdf" target="_blank">German National Nutrition Survey II: First report (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/612A0BEE39D584F5326C20440D918662/S0007114515000744a.pdf/food_consumption_of_adults_in_germany_results_of_the_german_national_nutrition_survey_ii_based_on_diet_history_interviews.pdf" target="_blank">Food consumption of adults in Germany: Results of the German National Nutrition Survey II based on diet history interviews <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.mri.bund.de/fileadmin/MRI/Institute/EV/NVSII_Abschlussbericht_Teil_2.pdf" target="_blank">German National Nutrition Survey II: Second report (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://www.mri.bund.de/fileadmin/MRI/Institute/EV/NVS_II_Abschlussbericht_Teil_1_mit_Ergaenzungsbericht.pdf" target="_blank">German National Nutrition Survey II: First report (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/612A0BEE39D584F5326C20440D918662/S0007114515000744a.pdf/food_consumption_of_adults_in_germany_results_of_the_german_national_nutrition_survey_ii_based_on_diet_history_interviews.pdf" target="_blank">Food consumption of adults in Germany: Results of the German National Nutrition Survey II based on diet history interviews <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 16 months</li>
-      <li>Periodizität: Irregular</li>
-      <li>Letzte Datenaktualisierung: 23 June 2021</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 16 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Irregular</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Kilocalories per day</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Kilocalories per day</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -1614,12 +1677,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

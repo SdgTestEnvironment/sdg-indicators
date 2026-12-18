@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -891,48 +891,111 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Zusagen und Bruttoauszahlungen öffentlicher Entwicklungsleistungen für öffentlich-private Partnerschaften im Bereich Infrastruktur</h3>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 22. Dezember 2021</li>
-      <li>Definition: Die Zeitreihe misst die deutsche öffentliche Entwicklungszusammenarbeit (ODA) bis hin zu öffentlich-privaten Partnerschaften (PPP) für die Infrastruktur. Sie wird in Mittelbindungen an das Partnerland (im Vergleich zu Mittelauszahlungen) gemessen. ODA ist definiert als Hilfe von offiziellen Stellen, die die wirtschaftliche Entwicklung und das Wohlergehen von Entwicklungsländern fördert und gezielt darauf abzielt. Bei ODA-Strömen werden Daten über den Bestimmungssektor mit 5-stelligen Codes, sogenannten Förderbereichsschlüsseln, erfasst. Infrastruktur wird durch die folgenden Förderbereichsschlüssel definiert:<br>   - Wasserversorgung und Abwasserentsorgung - Großanlagen (CRS-Code 14020)<br>   - Wasserversorgung - Großanlagen (CRS-Code 14021)<br>   - Sanitär - Großanlagen (CRS-Code 14022)<br>   - Grundversorgung Trinkwasser und Basis Abwasserentsorgung (CRS-Code 14030)<br>   - Grundversorgung mit Trinkwasser (CRS-Code 14031)<br>   - Grundversorgung mit Abwasser (CRS-Code 14032)<br>   - Abfallwirtschaft/Entsorgung (CRS-Code 14050)<br>   - Dienstleistungen des öffentlichen Personennahverkehrs (CRS-Code 21012)<br>   - Straßentransport (CRS-Code 2102x .) )<br>   - Schienenverkehr (CRS-Code 21030) - Wasserverkehr (CRS-Code 21040)<br>   - Luftverkehr (CRS-Code 21050)<br>   - Telekommunikation (CRS-Code 22020)<br>   - Informations- und Kommunikationstechnik (IKT) (CRS-Code 22040)<br>   - Energieerzeugung, erneuerbare Quellen (CRS-Codes 232xx)<br>   - Energieerzeugung, nicht erneuerbare Quellen (CRS-Codes 233xx)<br>   - Hybridenergieanlagen (CRS-Codes 234xx)<br>   - Wärmekraftwerke (CRS-Code 23610)<br>   - Elektrische Energieübertragung und -verteilung (zentrale Netze) (CRS-Code 23630)<br>   - Elektrische Leistungsübertragung auf und Verteilung (isolierte Mininetze) (CRS-Code 23631) <br>   - Elektromobilitätsinfrastrukturen (CRS-Code 23642). <br>Die Unterscheidung von PPP erfolgt über die Kanalcodes (hier PPP ohne Netze).</li>
-      <li>Disaggregation: Art der öffentlichen Entwicklungsleistung</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>22. Dezember 2021</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst die deutsche öffentliche Entwicklungszusammenarbeit (ODA) bis hin zu öffentlich-privaten Partnerschaften (PPP) für die Infrastruktur. Sie wird in Mittelbindungen an das Partnerland (im Vergleich zu Mittelauszahlungen) gemessen. ODA ist definiert als Hilfe von offiziellen Stellen, die die wirtschaftliche Entwicklung und das Wohlergehen von Entwicklungsländern fördert und gezielt darauf abzielt. Bei ODA-Strömen werden Daten über den Bestimmungssektor mit 5-stelligen Codes, sogenannten Förderbereichsschlüsseln, erfasst. Infrastruktur wird durch die folgenden Förderbereichsschlüssel definiert:<br>   - Wasserversorgung und Abwasserentsorgung - Großanlagen (CRS-Code 14020)<br>   - Wasserversorgung - Großanlagen (CRS-Code 14021)<br>   - Sanitär - Großanlagen (CRS-Code 14022)<br>   - Grundversorgung Trinkwasser und Basis Abwasserentsorgung (CRS-Code 14030)<br>   - Grundversorgung mit Trinkwasser (CRS-Code 14031)<br>   - Grundversorgung mit Abwasser (CRS-Code 14032)<br>   - Abfallwirtschaft/Entsorgung (CRS-Code 14050)<br>   - Dienstleistungen des öffentlichen Personennahverkehrs (CRS-Code 21012)<br>   - Straßentransport (CRS-Code 2102x .) )<br>   - Schienenverkehr (CRS-Code 21030) - Wasserverkehr (CRS-Code 21040)<br>   - Luftverkehr (CRS-Code 21050)<br>   - Telekommunikation (CRS-Code 22020)<br>   - Informations- und Kommunikationstechnik (IKT) (CRS-Code 22040)<br>   - Energieerzeugung, erneuerbare Quellen (CRS-Codes 232xx)<br>   - Energieerzeugung, nicht erneuerbare Quellen (CRS-Codes 233xx)<br>   - Hybridenergieanlagen (CRS-Codes 234xx)<br>   - Wärmekraftwerke (CRS-Code 23610)<br>   - Elektrische Energieübertragung und -verteilung (zentrale Netze) (CRS-Code 23630)<br>   - Elektrische Leistungsübertragung auf und Verteilung (isolierte Mininetze) (CRS-Code 23631) <br>   - Elektromobilitätsinfrastrukturen (CRS-Code 23642). <br>Die Unterscheidung von PPP erfolgt über die Kanalcodes (hier PPP ohne Netze).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Art der öffentlichen Entwicklungsleistung</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: September 2020</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>September 2020</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>ODA sind die Ressourcenflüsse zu Ländern und Gebieten auf der Liste der ODA-Empfänger des OECD-Entwicklungsausschusses (DAC) und zu multilateralen Entwicklungsinstitutionen, die: <br><br>i) von offiziellen Stellen, einschließlich bundesstaatlicher und lokaler Regierungen, oder von deren Exekutivorganen bereitgestellt werden; und <br>ii) konzessionär (dh Zuschüsse und zinsgünstige Kredite) und verwaltet mit der Förderung der wirtschaftlichen Entwicklung und des Wohlergehens der Entwicklungsländer als Hauptziel. <br><br>Die DAC-Liste der ODA-berechtigten Länder wird alle drei Jahre aktualisiert und basiert auf dem Pro-Kopf-Einkommen.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>ODA sind die Ressourcenflüsse zu Ländern und Gebieten auf der Liste der ODA-Empfänger des OECD-Entwicklungsausschusses (DAC) und zu multilateralen Entwicklungsinstitutionen, die: <br><br>i) von offiziellen Stellen, einschließlich bundesstaatlicher und lokaler Regierungen, oder von deren Exekutivorganen bereitgestellt werden; und <br>ii) konzessionär (dh Zuschüsse und zinsgünstige Kredite) und verwaltet mit der Förderung der wirtschaftlichen Entwicklung und des Wohlergehens der Entwicklungsländer als Hauptziel. <br><br>Die DAC-Liste der ODA-berechtigten Länder wird alle drei Jahre aktualisiert und basiert auf dem Pro-Kopf-Einkommen.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">Allgemeine Informationen zu ODA sowie zu jüngsten und zukünftigen Änderungen in der Methodik (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">Liste der OECD-DAC-Förderbereichsschlüssel (purpose codes) und Zusammenarbeitstypen (channel codes) (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">Allgemeine Informationen zu ODA sowie zu jüngsten und zukünftigen Änderungen in der Methodik (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">Liste der OECD-DAC-Förderbereichsschlüssel (purpose codes) und Zusammenarbeitstypen (channel codes) (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 11 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 22. Juli 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 11 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Millionen EUR, Millionen USD, konstante Preise (2024)</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Millionen EUR, Millionen USD, konstante Preise (2024)</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -1810,12 +1873,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

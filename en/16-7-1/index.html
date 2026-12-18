@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -900,210 +900,525 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Working-age population</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Working-age population</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 15 February 2023</li>
-      <li>Definition: The time series measures the share of the female population at working-age in the total working-age population (as of 31 December of the reference year). An equal number of women and men results in a value of 50 %.<br><br>The working-age is defined with the age of eligibility for the position as lower boundary and the mandatory age of retirement as upper boundary. For this time series the age range 18 to 66 years is used. The results for the age range 15 to 66 years do not differ very much.</li>
-      <li>Disaggregation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>15 February 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the share of the female population at working-age in the total working-age population (as of 31 December of the reference year). An equal number of women and men results in a value of 50 %.<br><br>The working-age is defined with the age of eligibility for the position as lower boundary and the mandatory age of retirement as upper boundary. For this time series the age range 18 to 66 years is used. The results for the age range 15 to 66 years do not differ very much.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2026</li>
-      <li>UN metadata: Not available.</li>
-      <li>The time series is denominator for the calculation of the SDG indicator.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            Not available.
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is denominator for the calculation of the SDG indicator.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data on wokring-age apopulation comes from the intercensal population updates, the basis of which is the last census conducted in 2011. The population data is rolled forward using statistical results on natural population change (births, deaths) and migrations. For 2010, the population was calculated backwards using the 2011 census and migration, birth and death statistics.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data on wokring-age apopulation comes from the intercensal population updates, the basis of which is the last census conducted in 2011. The population data is rolled forward using statistical results on natural population change (births, deaths) and migrations. For 2010, the population was calculated backwards using the 2011 census and migration, birth and death statistics.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Population/einfuehrung.html" target="_blank">Quality Report: Intercensal population updates <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Population/einfuehrung.html" target="_blank">Quality Report: Intercensal population updates <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 9 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 16 March 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 9 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>German Bundestag (lower chamber)</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>German Bundestag (lower chamber)</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 25 January 2023</li>
-      <li>Definition: The time series measures the proportion of seats held by women in the German Bundestag (as of 1 January of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 31 December of the previous reference year). <br><br>The proportion of seats held by women is calculated as the number of seats held by women members as a percentage of all seats. An equal number of women and men results in a value of 50 percent.<br><br>The German Bundestag is the national parliament of the Federal Republic of Germany. It is elected every four years by German citizens aged 18 or over. The minimum number of members of the Bundestag is 598. However, due to the system of overhang and leveling seats the number of seats is regularly higher.</li>
-      <li>Disaggregation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>25 January 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of seats held by women in the German Bundestag (as of 1 January of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 31 December of the previous reference year). <br><br>The proportion of seats held by women is calculated as the number of seats held by women members as a percentage of all seats. An equal number of women and men results in a value of 50 percent.<br><br>The German Bundestag is the national parliament of the Federal Republic of Germany. It is elected every four years by German citizens aged 18 or over. The minimum number of members of the Bundestag is 598. However, due to the system of overhang and leveling seats the number of seats is regularly higher.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2026</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The ratio (no unit) is compliant with the UN metadata. The proportion in the German Bundestag (percentage) is numerator for the calculation of the ratio.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The ratio (no unit) is compliant with the UN metadata. The proportion in the German Bundestag (percentage) is numerator for the calculation of the ratio.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is based on the list of members of the German Bundestag as of January 1st of each year.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is based on the list of members of the German Bundestag as of January 1st of each year.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li>Not available.</li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p>Not available.</p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 0 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 8 January 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 0 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Bundesrat (upper chamber)</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Bundesrat (upper chamber)</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 25 January 2023</li>
-      <li>Definition: The time series measures the proportion of seats held by women in the Bundesrat (as of 1 January of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 31 December of the previous reference year). <br><br>The proportion of seats held by women is calculated as the number of seats held by women members as a percentage of all seats. An equal number of women and men results in a value of 50 %.<br><br>The Bundesrat is a "parliament of the federal states’ governments". Only those who have a seat and a vote in one of the federal state governments can be members of the Bundesrat. Once a new federal state government is elected and in office, it must reappoint its members to the Bundesrat. Depending on the size of its population, each federal state has three to six votes in the Bundesrat. The total number of votes is 69.</li>
-      <li>Disaggregation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>25 January 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of seats held by women in the Bundesrat (as of 1 January of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 31 December of the previous reference year). <br><br>The proportion of seats held by women is calculated as the number of seats held by women members as a percentage of all seats. An equal number of women and men results in a value of 50 %.<br><br>The Bundesrat is a "parliament of the federal states’ governments". Only those who have a seat and a vote in one of the federal state governments can be members of the Bundesrat. Once a new federal state government is elected and in office, it must reappoint its members to the Bundesrat. Depending on the size of its population, each federal state has three to six votes in the Bundesrat. The total number of votes is 69.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2026</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The ratio (no unit) is compliant with the UN metadata. The proportion in the Bundesrat (percentage) is numerator for the calculation of the ratio.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The ratio (no unit) is compliant with the UN metadata. The proportion in the Bundesrat (percentage) is numerator for the calculation of the ratio.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is based on the list of members of the Bundesrat as of January 1s of each year.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is based on the list of members of the Bundesrat as of January 1s of each year.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li>Not available.</li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p>Not available.</p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 0 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 8 January 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 0 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Public service</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Public service</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 25 January 2023</li>
-      <li>Definition: The time series measures the proportion of women in the public service at the federal and Länder levels (as of 30 June of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 30 June of the reference year). Excluded are the public service personnel of local government units, military and public corporations.</li>
-      <li>Disaggregation: Field of work</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>25 January 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of women in the public service at the federal and Länder levels (as of 30 June of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 30 June of the reference year). Excluded are the public service personnel of local government units, military and public corporations.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Field of work</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2022</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01b.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01b.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The ratio (no unit) is compliant with the UN metadata. The proportion in the public service (percentage) is numerator for the calculation of the ratio. However, the data is not as of 31 December of each year, as required by the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2022</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01b.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01b.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The ratio (no unit) is compliant with the UN metadata. The proportion in the public service (percentage) is numerator for the calculation of the ratio. However, the data is not as of 31 December of each year, as required by the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is based on the statistics of public service personnel. The results refer to the reporting date of June 30 of a year.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is based on the statistics of public service personnel. The results refer to the reporting date of June 30 of a year.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Oeffentlicher-Dienst/einfuehrung.html" target="_blank">Quality Report: Public service (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Oeffentlicher-Dienst/einfuehrung.html" target="_blank">Quality Report: Public service (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 12 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 11 November 2025</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 12 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Judiciary</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Judiciary</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 25 January 2023</li>
-      <li>Definition: The time series measures the proportion of women in the judiciary (as of 31 December of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 31 December of the reference year). Counted are only judges and not registrars, prosecutors, etc.</li>
-      <li>Disaggregation: Level of court</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>25 January 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of women in the judiciary (as of 31 December of the reference year), and assesses how this proportion corresponds to the proportion in the female working-age population as a whole (as of 31 December of the reference year). Counted are only judges and not registrars, prosecutors, etc.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Level of court</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2022</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01c.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01c.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The ratio (no unit) is compliant with the UN metadata. The proportion in the judiciary (percentage) is numerator for the calculation of the ratio.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2022</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01c.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-07-01c.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The ratio (no unit) is compliant with the UN metadata. The proportion in the judiciary (percentage) is numerator for the calculation of the ratio.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is based on the judge statistics and the number of staff of the branches of jurisdiction. The judge statistics is only compiled every two years with a reporting date of December 31; whereas the data on staff of the branches of jurisdiction is available annually. The personnel figures are only available in full-time equivalents.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is based on the judge statistics and the number of staff of the branches of jurisdiction. The judge statistics is only compiled every two years with a reporting date of December 31; whereas the data on staff of the branches of jurisdiction is available annually. The personnel figures are only available in full-time equivalents.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li>Not available.</li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p>Not available.</p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: Not applicable.</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 14 April 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>Not applicable.</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -3525,12 +3840,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

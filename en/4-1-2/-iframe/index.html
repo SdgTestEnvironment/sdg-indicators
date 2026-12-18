@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -699,46 +699,109 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Completion rate</h3>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 16 September 2024</li>
-      <li>Definition: The time series measures the share of people aged 18 to under 21 who have completed lower secondary education and the share of people aged 21 to under 24 who have completed upper secondary education. <br>The age groups thus each form a corridor between 3 and 5 years above the intended entry age for the last grade of the respective educational level. <br>Shown are persons who have at least achieved a completion at the respecting ISCED level.</li>
-      <li>Disaggregation: Educational level, Sex</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>16 September 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the share of people aged 18 to under 21 who have completed lower secondary education and the share of people aged 21 to under 24 who have completed upper secondary education. <br>The age groups thus each form a corridor between 3 and 5 years above the intended entry age for the last grade of the respective educational level. <br>Shown are persons who have at least achieved a completion at the respecting ISCED level.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Educational level, Sex</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2022</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-04-01-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata. At primary level (ISCED 1), no formal qualification is acquired with promotion to the 5th grade. A measurement by participation in lower secondary education is not practical due to the compulsory school attendance in Germany. The completion rate of primary education is therefore not monitored.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2022</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-04-01-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata. At primary level (ISCED 1), no formal qualification is acquired with promotion to the 5th grade. A measurement by participation in lower secondary education is not practical due to the compulsory school attendance in Germany. The completion rate of primary education is therefore not monitored.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is based on a special evaluation from the microcensus conducted by the Federal Statistical Office.<br><br>Before 2020: The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.<br><br>From 2020: The microcensus was re-designed in 2020. In addition to the already integrated European labour force survey (EU-LFS), the European Union Statistics on Income and Living Conditions (EU-SILC) have also been integrated in the survey since 2020. This entails several changes. These changes concern adjustments in survey design, the order of questions as well as the introduction of an online questionnaire as an additional mode of data collection. Furthermore, the corresponding IT infrastructure was entirely changed, which lead to further issues during the implementation of the survey. This situation was exacerbated due to the pandemic in 2020 and the social restrictions going along. During the Corona crisis computer-assisted personal interviews, which thus far constituted the main way of collecting data in the microcensus, became almost impossible. Moreover, dunning letters were widely suspended. Overall, these factors lead to considerably lower response rates. These issues have been addressed by statistical model calculations. As a consequence, the comparability with previous years is limited and the usual level of detail for further analyses or detailed data processing is restricted.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is based on a special evaluation from the microcensus conducted by the Federal Statistical Office.<br><br>Before 2020: The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.<br><br>From 2020: The microcensus was re-designed in 2020. In addition to the already integrated European labour force survey (EU-LFS), the European Union Statistics on Income and Living Conditions (EU-SILC) have also been integrated in the survey since 2020. This entails several changes. These changes concern adjustments in survey design, the order of questions as well as the introduction of an online questionnaire as an additional mode of data collection. Furthermore, the corresponding IT infrastructure was entirely changed, which lead to further issues during the implementation of the survey. This situation was exacerbated due to the pandemic in 2020 and the social restrictions going along. During the Corona crisis computer-assisted personal interviews, which thus far constituted the main way of collecting data in the microcensus, became almost impossible. Moreover, dunning letters were widely suspended. Overall, these factors lead to considerably lower response rates. These issues have been addressed by statistical model calculations. As a consequence, the comparability with previous years is limited and the usual level of detail for further analyses or detailed data processing is restricted.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Quality Report: Microcensus (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Quality Report: Microcensus (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 7 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 7 August 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 7 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -1533,12 +1596,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

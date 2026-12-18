@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -915,46 +915,109 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Food Price Index (food items and alcohol-free beverages)</h3>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 7 June 2023</li>
-      <li>Definition: The time series measures the average change in price of a broad number of food items and alcohol-free beverages that are bought by private households for the purpose of consumption. It is calculated as a Laspeyres price index.</li>
-      <li>Disaggregation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>7 June 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the average change in price of a broad number of food items and alcohol-free beverages that are bought by private households for the purpose of consumption. It is calculated as a Laspeyres price index.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: July 2024</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-0C-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-0C-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is partly compliant with the UN metadata. The time series provides data on the Food Price Index for Germany only and no data on the indicator of price anomalies (IFPA).</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>July 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-0C-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-0C-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is partly compliant with the UN metadata. The time series provides data on the Food Price Index for Germany only and no data on the indicator of price anomalies (IFPA).</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The food price index is based on monthy data on the price development of food items and alcohol-free beverages that are bought by private households for consumption purpose. Data is collected in representatively chosen retail units. For the monitoring of the index data on prices for unchanging products are considered, as well as data on quantities, discounts and other characteristics that are crucial for the quality of the product offer. A product under the monitoring is exchanged against another product in case it is not sold any longer at all or only small quantities are sold. Data is collected on the effectively paid consumer prices.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The food price index is based on monthy data on the price development of food items and alcohol-free beverages that are bought by private households for consumption purpose. Data is collected in representatively chosen retail units. For the monitoring of the index data on prices for unchanging products are considered, as well as data on quantities, discounts and other characteristics that are crucial for the quality of the product offer. A product under the monitoring is exchanged against another product in case it is not sold any longer at all or only small quantities are sold. Data is collected on the effectively paid consumer prices.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Prices/consumer-price-index.pdf" target="_blank">Quality Report: Consumer Price Index <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Prices/consumer-price-index.pdf" target="_blank">Quality Report: Consumer Price Index <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 1 month</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 9 March 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 1 month</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: 2020 = 100</li>
-      <li>Calculation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>2020 = 100</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -1774,12 +1837,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

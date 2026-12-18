@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -931,93 +931,219 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>a) Zusagen und Bruttoauszahlungen öffentlicher Entwicklungsleistungen für Biodiversität</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>a) Zusagen und Bruttoauszahlungen öffentlicher Entwicklungsleistungen für Biodiversität</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 20. Februar 2026</li>
-      <li>Definition: Die Zeitreihe zeigt die deutschen Zusagen (ODA) für die Biodiversität. Sie wird in Mittelbindungen an das Partnerland (im Vergleich zu Mittelauszahlungen) gemessen. <br>ODA ist definiert als Hilfe von offiziellen Stellen, die die wirtschaftliche Entwicklung und das Wohlergehen von Entwicklungsländern fördert und gezielt darauf abzielt. Die ODA-Flüsse für die Biodiversität werden mit den sogenannten „Rio-Markern“ erfasst. Diese beziehen sich auf die Rio-Konventionen zu Klimawandel, Biodiversität und Wüstenbildung. Für jede ODA-Aktivität wird angegeben, ob sie die Ziele der Rio-Konventionen als „hauptsächliches“ oder „wesentliches“ Ziel verfolgt. Mit „wichtig“ gekennzeichnete Aktivitäten wären nicht finanziert worden, aber für dieses politische Ziel haben die mit „signifikant“ gekennzeichneten Aktivitäten andere primäre Ziele, tragen jedoch dazu bei, das politische Ziel zu erreichen. Daher werden die Marker eher als beschreibend denn als streng quantitativ betrachtet. Beide Scorings, das wichtigste und wesentliche Ziel für die Biodiversität, sind in der Zeitreihe enthalten.</li>
-      <li>Disaggregation: Art der öffentlichen Entwicklungsleistung</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>20. Februar 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe zeigt die deutschen Zusagen (ODA) für die Biodiversität. Sie wird in Mittelbindungen an das Partnerland (im Vergleich zu Mittelauszahlungen) gemessen. <br>ODA ist definiert als Hilfe von offiziellen Stellen, die die wirtschaftliche Entwicklung und das Wohlergehen von Entwicklungsländern fördert und gezielt darauf abzielt. Die ODA-Flüsse für die Biodiversität werden mit den sogenannten „Rio-Markern“ erfasst. Diese beziehen sich auf die Rio-Konventionen zu Klimawandel, Biodiversität und Wüstenbildung. Für jede ODA-Aktivität wird angegeben, ob sie die Ziele der Rio-Konventionen als „hauptsächliches“ oder „wesentliches“ Ziel verfolgt. Mit „wichtig“ gekennzeichnete Aktivitäten wären nicht finanziert worden, aber für dieses politische Ziel haben die mit „signifikant“ gekennzeichneten Aktivitäten andere primäre Ziele, tragen jedoch dazu bei, das politische Ziel zu erreichen. Daher werden die Marker eher als beschreibend denn als streng quantitativ betrachtet. Beide Scorings, das wichtigste und wesentliche Ziel für die Biodiversität, sind in der Zeitreihe enthalten.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Art der öffentlichen Entwicklungsleistung</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Dezember 2025</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie zeigt die deutschen Zusagen (ODA) für die Biodiversität, während die UN-Metadaten die empfangenen Bruttoentwicklungsausgaben aus Sicht der Entwicklungsländer vorsehen. Der Indikator bezieht sich auf Entwicklungsländer, zu denen Deutschland nicht zählt.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Dezember 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie zeigt die deutschen Zusagen (ODA) für die Biodiversität, während die UN-Metadaten die empfangenen Bruttoentwicklungsausgaben aus Sicht der Entwicklungsländer vorsehen. Der Indikator bezieht sich auf Entwicklungsländer, zu denen Deutschland nicht zählt.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>ODA sind die Ressourcenflüsse zu Ländern und Gebieten auf der Liste der ODA-Empfänger des OECD-Entwicklungsausschusses (DAC) und zu multilateralen Entwicklungsinstitutionen, die: <br><br>i) von offiziellen Stellen, einschließlich bundesstaatlicher und lokaler Regierungen, oder von deren Exekutivorganen bereitgestellt werden; und <br>ii) konzessionär (dh Zuschüsse und zinsgünstige Kredite) und verwaltet mit der Förderung der wirtschaftlichen Entwicklung und des Wohlergehens der Entwicklungsländer als Hauptziel. <br><br>Die DAC-Liste der ODA-berechtigten Länder wird alle drei Jahre aktualisiert und basiert auf dem Pro-Kopf-Einkommen.<br><br>Seit den 1960er-Jahren meldet Deutschland jährlich die öffentlichen und privaten Leistungen für Entwicklungszusammenarbeit an den DAC. Seit Oktober 2005 werden die Daten der Statistik der öffentlichen Entwicklungszusammenarbeit und sonstiger öffentlicher und privater Leistungen an Entwicklungsländer durch das Statistische Bundesamt erhoben und aufbereitet.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>ODA sind die Ressourcenflüsse zu Ländern und Gebieten auf der Liste der ODA-Empfänger des OECD-Entwicklungsausschusses (DAC) und zu multilateralen Entwicklungsinstitutionen, die: <br><br>i) von offiziellen Stellen, einschließlich bundesstaatlicher und lokaler Regierungen, oder von deren Exekutivorganen bereitgestellt werden; und <br>ii) konzessionär (dh Zuschüsse und zinsgünstige Kredite) und verwaltet mit der Förderung der wirtschaftlichen Entwicklung und des Wohlergehens der Entwicklungsländer als Hauptziel. <br><br>Die DAC-Liste der ODA-berechtigten Länder wird alle drei Jahre aktualisiert und basiert auf dem Pro-Kopf-Einkommen.<br><br>Seit den 1960er-Jahren meldet Deutschland jährlich die öffentlichen und privaten Leistungen für Entwicklungszusammenarbeit an den DAC. Seit Oktober 2005 werden die Daten der Statistik der öffentlichen Entwicklungszusammenarbeit und sonstiger öffentlicher und privater Leistungen an Entwicklungsländer durch das Statistische Bundesamt erhoben und aufbereitet.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">Allgemeine Informationen zu ODA sowie zu jüngsten und zukünftigen Änderungen in der Methodik (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">Liste der OECD-DAC-Förderbereichsschlüssel (purpose codes) und Zusammenarbeitstypen (channel codes) (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://www.oecd.org/dac/environment-development/Revised%20climate%20marker%20handbook_FINAL.pdf" target="_blank">OECD: DAC Klimakennungen ("Rio-Marker"): Handbuch (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">Allgemeine Informationen zu ODA sowie zu jüngsten und zukünftigen Änderungen in der Methodik (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">Liste der OECD-DAC-Förderbereichsschlüssel (purpose codes) und Zusammenarbeitstypen (channel codes) (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://www.oecd.org/dac/environment-development/Revised%20climate%20marker%20handbook_FINAL.pdf" target="_blank">OECD: DAC Klimakennungen ("Rio-Marker"): Handbuch (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 11 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 19. Mai 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 11 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Millionen EUR, Millionen USD, konstante Preise (2024)</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Millionen EUR, Millionen USD, konstante Preise (2024)</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>b) Umweltschutzausgaben</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>b) Umweltschutzausgaben</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 7. Dezember 2022</li>
-      <li>Definition: Die Zeitreihe zeigt die Summe der laufenden und der Investitionen für Umweltschutzaktivitäten.</li>
-      <li>Disaggregation: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>7. Dezember 2022</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe zeigt die Summe der laufenden und der Investitionen für Umweltschutzaktivitäten.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Dezember 2025</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Dezember 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-0a-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Die Daten zu den Umweltschutzausgaben sind Bestandteil der jährlichen Veröffentlichung der Umweltökonomischen Gesamtrechnung in Deutschland.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Die Daten zu den Umweltschutzausgaben sind Bestandteil der jährlichen Veröffentlichung der Umweltökonomischen Gesamtrechnung in Deutschland.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/umweltschutzausgaben/Publikationen/Downloads/umweltschutzausgaben-methode-5854103187004.pdf" target="_blank">Umweltökonomische Gesamtrechnungen: Methode der Umweltschutzausgabenrechnung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr.pdf?" target="_blank">Qualitätsbericht: Umweltökonomische Gesamtrechnungen (UGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/umweltschutzausgaben/Publikationen/Downloads/umweltschutzausgaben-methode-5854103187004.pdf" target="_blank">Umweltökonomische Gesamtrechnungen: Methode der Umweltschutzausgabenrechnung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr.pdf?" target="_blank">Qualitätsbericht: Umweltökonomische Gesamtrechnungen (UGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 14 bis 16 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 21. Juli 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 14 bis 16 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Millionen EUR</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Millionen EUR</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -2262,12 +2388,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

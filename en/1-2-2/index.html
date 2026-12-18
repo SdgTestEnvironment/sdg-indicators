@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -900,169 +900,421 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Persons at risk of poverty or social exclusion</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Persons at risk of poverty or social exclusion</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 5 June 2023</li>
-      <li>Definition: The time series measures poverty according to the following three aspects (the individual is at risk of poverty or social exclusion if he or she is deprived in at least one of those components):<br><br>- the risk of poverty after social transfers<br>- severely material and social deprivation<br>- people living in households with very low work intensity.</li>
-      <li>Disaggregation: Age group, Sex</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>5 June 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures poverty according to the following three aspects (the individual is at risk of poverty or social exclusion if he or she is deprived in at least one of those components):<br><br>- the risk of poverty after social transfers<br>- severely material and social deprivation<br>- people living in households with very low work intensity.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Age group, Sex</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: August 2026</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>August 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The time series corresponds according to Eurostat definition to the sum of persons who are: at risk of poverty after social transfers, severely materially and socially deprived or living in households with very low work intensity. Persons are counted only once even if they are affected by more than one of these phenomena.<br><br>Detailed information on the individual components of the time series can be found in the following metadata sheets of the respective sub-indicators.<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The time series corresponds according to Eurostat definition to the sum of persons who are: at risk of poverty after social transfers, severely materially and socially deprived or living in households with very low work intensity. Persons are counted only once even if they are affected by more than one of these phenomena.<br><br>Detailed information on the individual components of the time series can be found in the following metadata sheets of the respective sub-indicators.<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 10 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 21 May 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 10 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Population living below the national poverty line</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Population living below the national poverty line</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 5 June 2023</li>
-      <li>Definition: The time series measures the proportion of the population whose net equivalent income after social transfers is below 60 % of the median net equivalent income of the whole population.</li>
-      <li>Disaggregation: Age group, Sex</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>5 June 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of the population whose net equivalent income after social transfers is below 60 % of the median net equivalent income of the whole population.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Age group, Sex</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: July 2024</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>July 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The national poverty line is a benchmark to measure country specific poverty in relation to economic and social circumstances. According to the EU-convention the 60 % median net equivalent income is the at-risk of poverty threshold.<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The national poverty line is a benchmark to measure country specific poverty in relation to economic and social circumstances. According to the EU-convention the 60 % median net equivalent income is the at-risk of poverty threshold.<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 10 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 21 May 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 10 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Persons living in households with very low work intensity</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Persons living in households with very low work intensity</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 5 June 2023</li>
-      <li>Definition: The time series measures the proportion of the population under 64 years living in households where members of working age worked a working time equal of less than 20 % of their total combined work-time potential during the previous year.</li>
-      <li>Disaggregation: Age group, Sex</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>5 June 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the proportion of the population under 64 years living in households where members of working age worked a working time equal of less than 20 % of their total combined work-time potential during the previous year.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Age group, Sex</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: August 2026</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>August 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>People who are between 18 and 65 years old are considered to be of working age. Excluded are students aged 18 to 24, those who are retired according to their self-defined current economic status or who receive any pension, and those inactive and living in a household where the main income is pensions.<br><br>The work intensity of a household is the ratio of the total number of months that all working-age household members have worked during the last year and the total number of months the same household members theoretically could have worked in the same period. If this ratio is less than 20 % the houshold is considered beeing of very low work intensity.<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>People who are between 18 and 65 years old are considered to be of working age. Excluded are students aged 18 to 24, those who are retired according to their self-defined current economic status or who receive any pension, and those inactive and living in a household where the main income is pensions.<br><br>The work intensity of a household is the ratio of the total number of months that all working-age household members have worked during the last year and the total number of months the same household members theoretically could have worked in the same period. If this ratio is less than 20 % the houshold is considered beeing of very low work intensity.<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 10 month</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 21 May 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 10 month</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Severely materially and socially deprived persons</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Severely materially and socially deprived persons</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 5 June 2023</li>
-      <li>Definition: The time series measures the inability to afford certain items considered by most people to be desirable or even necessary to lead an adequate life.</li>
-      <li>Disaggregation: Age group, Sex</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>5 June 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the inability to afford certain items considered by most people to be desirable or even necessary to lead an adequate life.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Age group, Sex</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: August 2026</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>August 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-01-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The time series measures the share of severely materially and socially deprived persons who have living conditions severely constrained by a lack of resources. They or their household cannot afford at least seven of the following 13 items:<br><br>List of items at household level:<br>• Capacity to face unexpected expenses<br>• Capacity to afford paying for one week annual holiday away from home<br>• Capacity to being confronted with payment arrears (on mortgage or rental payments, utility bills,<br>hire purchase instalments or other loan payments)<br>• Capacity to afford a meal with meat, chicken, fish or vegetarian equivalent every second day<br>• Ability to keep home adequately<br>• Have access to a car/van for personal use<br>• Replacing worn-out furniture<br><br>List of items at individual level:<br>- Having internet connection<br>- Replacing worn-out clothes by some new ones<br>- Having two pairs of properly fitting shoes (including a pair of all-weather shoes)<br>- Spending a small amount of money each week on him/herself<br>- Having regular leisure activities<br>- Getting together with friends/family for a drink/meal at least once a month<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The time series measures the share of severely materially and socially deprived persons who have living conditions severely constrained by a lack of resources. They or their household cannot afford at least seven of the following 13 items:<br><br>List of items at household level:<br>• Capacity to face unexpected expenses<br>• Capacity to afford paying for one week annual holiday away from home<br>• Capacity to being confronted with payment arrears (on mortgage or rental payments, utility bills,<br>hire purchase instalments or other loan payments)<br>• Capacity to afford a meal with meat, chicken, fish or vegetarian equivalent every second day<br>• Ability to keep home adequately<br>• Have access to a car/van for personal use<br>• Replacing worn-out furniture<br><br>List of items at individual level:<br>- Having internet connection<br>- Replacing worn-out clothes by some new ones<br>- Having two pairs of properly fitting shoes (including a pair of all-weather shoes)<br>- Spending a small amount of money each week on him/herself<br>- Having regular leisure activities<br>- Getting together with friends/family for a drink/meal at least once a month<br><br>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 10 month</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 21 May 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 10 month</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -2421,12 +2673,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

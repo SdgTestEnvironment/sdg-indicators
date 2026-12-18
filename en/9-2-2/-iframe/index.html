@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -699,91 +699,217 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Data from NA from Federal Statistical Office</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Data from NA from Federal Statistical Office</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 19 May 2022</li>
-      <li>Definition: The time series measures the share of persons employed in manufacturing to total persons employed. Manufacturing corresponds with section C of the national classification of economic activities, version 2008 (WZ 2008). The WZ 2008 is compliant with the European classification (NACE Rev. 2) and the international classification (ISIC Rev. 4).</li>
-      <li>Disaggregation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>19 May 2022</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the share of persons employed in manufacturing to total persons employed. Manufacturing corresponds with section C of the national classification of economic activities, version 2008 (WZ 2008). The WZ 2008 is compliant with the European classification (NACE Rev. 2) and the international classification (ISIC Rev. 4).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2024</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata. However, the data source is not the labor force survey, but the employment accounts of the national accounts.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata. However, the data source is not the labor force survey, but the employment accounts of the national accounts.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is derived from the National Accounts calculated by the Federal Statistical Office. Employed persons are defined according to the labour force concept of the International Labour Organization and according to the domestic concept.<br><br>The data for the indicator refer to employment, i.e. work performed for pay, while activities that are not primarily performed for payment (i.e. own-account production, volunteer work, and unpaid internships) are not included.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office. Employed persons are defined according to the labour force concept of the International Labour Organization and according to the domestic concept.<br><br>The data for the indicator refer to employment, i.e. work performed for pay, while activities that are not primarily performed for payment (i.e. own-account production, volunteer work, and unpaid internships) are not included.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Arbeitsmarkt/erwerbstrechnung-vgr.pdf" target="_blank">Quality Report: Employment Accounts as Part of National Accounts (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Arbeitsmarkt/erwerbstrechnung-vgr.pdf" target="_blank">Quality Report: Employment Accounts as Part of National Accounts (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 8 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 10 March 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 8 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Data from LFS from Federal Statistical Office</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Data from LFS from Federal Statistical Office</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 20 March 2023</li>
-      <li>Definition: The time series measures the share of persons employed in manufacturing to total persons employed. Manufacturing corresponds with section C of the national classification of economic activities, version 2008 (WZ 2008). The WZ 2008 is compliant with the European classification (NACE Rev. 2) and the international classification (ISIC Rev. 4).</li>
-      <li>Disaggregation: Sex</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>20 March 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series measures the share of persons employed in manufacturing to total persons employed. Manufacturing corresponds with section C of the national classification of economic activities, version 2008 (WZ 2008). The WZ 2008 is compliant with the European classification (NACE Rev. 2) and the international classification (ISIC Rev. 4).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Sex</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2024</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is derived from the European labour force survey (EU-LFS) conducted by the Federal Statistical Office. The statistics is integrated in the microcensus and is harmonised in all EU member states. The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.<br><br>The microcensus was re-designed in 2020. In addition to the already integrated European labour force survey (EU-LFS), the European Union Statistics on Income and Living Conditions (EU-SILC) have also been integrated in the survey since 2020. This entails several changes. These changes concern adjustments in survey design, the order of questions as well as the introduction of an online questionnaire as an additional mode of data collection. Furthermore, the corresponding IT infrastructure entirely changed, which lead to further issues during the implementation of the survey. This situation was exacerbated due to the pandemic in 2020 and the social restrictions going along. During the Corona crisis computer-assisted personal interviews, which thus far constituted the main way of collecting data in the microcensus, became almost impossible. Moreover, dunning letters were widely suspended. Overall, these factors lead to considerably lower response rates. These issues have been addressed by statistical model calculations. As a consequence, the comparability with previous years is limited and the usual level of detail for further analyses or detailed data processing is restricted. In 2021 however already the effects were much less strong than in 2020.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is derived from the European labour force survey (EU-LFS) conducted by the Federal Statistical Office. The statistics is integrated in the microcensus and is harmonised in all EU member states. The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.<br><br>The microcensus was re-designed in 2020. In addition to the already integrated European labour force survey (EU-LFS), the European Union Statistics on Income and Living Conditions (EU-SILC) have also been integrated in the survey since 2020. This entails several changes. These changes concern adjustments in survey design, the order of questions as well as the introduction of an online questionnaire as an additional mode of data collection. Furthermore, the corresponding IT infrastructure entirely changed, which lead to further issues during the implementation of the survey. This situation was exacerbated due to the pandemic in 2020 and the social restrictions going along. During the Corona crisis computer-assisted personal interviews, which thus far constituted the main way of collecting data in the microcensus, became almost impossible. Moreover, dunning letters were widely suspended. Overall, these factors lead to considerably lower response rates. These issues have been addressed by statistical model calculations. As a consequence, the comparability with previous years is limited and the usual level of detail for further analyses or detailed data processing is restricted. In 2021 however already the effects were much less strong than in 2020.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Labour-Market/monthly-unemployment-ilo-concept.pdf" target="_blank">Quality Report: Monthly unemployment statistics according to the ILO concept <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Erwerbstaetigkeit/Methoden/Erlaeuterungen/2025-erlaeuterungen-etr-zum-mz.html" target="_blank">Discrepancies between the employment calculation and the microcensus in the number of employed persons (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Labour-Market/monthly-unemployment-ilo-concept.pdf" target="_blank">Quality Report: Monthly unemployment statistics according to the ILO concept <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Erwerbstaetigkeit/Methoden/Erlaeuterungen/2025-erlaeuterungen-etr-zum-mz.html" target="_blank">Discrepancies between the employment calculation and the microcensus in the number of employed persons (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 4 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 22 July 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 4 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Percentage</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -2030,12 +2156,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

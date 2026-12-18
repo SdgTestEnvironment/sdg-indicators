@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -689,46 +689,109 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>Freiwillige Nachhaltigkeitsberichterstattung von Unternehmen nach dem Deutschen Nachhaltigkeitskodex (DNK)</h3>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 23. Januar 2026</li>
-      <li>Definition: Die Zeitreihe zeigt die Anzahl der freiwillig eingereichten Nachhaltigkeitsberichte von nicht-berichtspflichtigen Unternehmen nach dem Deutschen Nachhaltigkeitskodex (DNK).</li>
-      <li>Disaggregation: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>23. Januar 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe zeigt die Anzahl der freiwillig eingereichten Nachhaltigkeitsberichte von nicht-berichtspflichtigen Unternehmen nach dem Deutschen Nachhaltigkeitskodex (DNK).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Juli 2024</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-06-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-12-06-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie zeigt nicht die Gesamtheit der Unternehmen, die Nachhaltigkeitsberichte veröffentlichen, sondern nur diejenigen, die Nachhaltigkeitsberichte nach dem Deutschen Nachhaltigkeitskodex (DNK) einreichen.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Juli 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-06-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-12-06-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie zeigt nicht die Gesamtheit der Unternehmen, die Nachhaltigkeitsberichte veröffentlichen, sondern nur diejenigen, die Nachhaltigkeitsberichte nach dem Deutschen Nachhaltigkeitskodex (DNK) einreichen.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Der Indikator zur freiwilligen Nachhaltigkeitsberichterstattung erfasst Unternehmen, die nicht nach der Corporate Sustainability Reporting Directive (CSRD) berichtspflichtig, aber beim Deutschen Nachhaltigkeitskodex (DNK) registriert sind. Die Fokussierung auf den DNK gewährleistet eine transparente und vergleichbare Datenbasis und vermeidet Doppelzählungen zwischen verschiedenen Berichtsstandards. Gleichzeitig bedeutet die Beschränkung, dass nur ein Standard berücksichtigt wird, während andere ähnliche Funktionen erfüllen könnten. Die Anzahl der eingereichten DNK-Erklärungen spiegelt ausschließlich den quantitativen Umfang der Berichterstattung, nicht das tatsächliche nachhaltige Wirtschaften der Unternehmen wider. Große, CSRD-pflichtige Unternehmen werden nicht erfasst, und die freiwilligen Berichte der verbleibenden Unternehmen fließen unabhängig von Größe, Branche oder potenziellen Auswirkungen ungewichtet in den Indikator ein.<br><br>Die Daten stammen aus den beim DNK eingereichten Berichten und werden zur Darstellung der Anzahl freiwilliger Nachhaltigkeitsberichte deutscher Unternehmen aufbereitet. Grundlage bildet die DNK-Datenbank.<br><br>Der Deutsche Nachhaltigkeitskodex ist ein Projekt des Bundesministeriums für Wirtschaft und Energie (BMWE) und wird von der Deutschen Gesellschaft für Internationale Zusammenarbeit (GIZ) umgesetzt.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Der Indikator zur freiwilligen Nachhaltigkeitsberichterstattung erfasst Unternehmen, die nicht nach der Corporate Sustainability Reporting Directive (CSRD) berichtspflichtig, aber beim Deutschen Nachhaltigkeitskodex (DNK) registriert sind. Die Fokussierung auf den DNK gewährleistet eine transparente und vergleichbare Datenbasis und vermeidet Doppelzählungen zwischen verschiedenen Berichtsstandards. Gleichzeitig bedeutet die Beschränkung, dass nur ein Standard berücksichtigt wird, während andere ähnliche Funktionen erfüllen könnten. Die Anzahl der eingereichten DNK-Erklärungen spiegelt ausschließlich den quantitativen Umfang der Berichterstattung, nicht das tatsächliche nachhaltige Wirtschaften der Unternehmen wider. Große, CSRD-pflichtige Unternehmen werden nicht erfasst, und die freiwilligen Berichte der verbleibenden Unternehmen fließen unabhängig von Größe, Branche oder potenziellen Auswirkungen ungewichtet in den Indikator ein.<br><br>Die Daten stammen aus den beim DNK eingereichten Berichten und werden zur Darstellung der Anzahl freiwilliger Nachhaltigkeitsberichte deutscher Unternehmen aufbereitet. Grundlage bildet die DNK-Datenbank.<br><br>Der Deutsche Nachhaltigkeitskodex ist ein Projekt des Bundesministeriums für Wirtschaft und Energie (BMWE) und wird von der Deutschen Gesellschaft für Internationale Zusammenarbeit (GIZ) umgesetzt.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li>Nicht verfügbar.</li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p>Nicht verfügbar.</p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: Nicht zutreffend.</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 26. Mai 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>Nicht zutreffend.</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Anzahl</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Anzahl</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -1946,12 +2009,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

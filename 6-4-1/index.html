@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1109,87 +1109,213 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Veränderung der Wassernutzungseffizienz</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Veränderung der Wassernutzungseffizienz</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 22. Februar 2024</li>
-      <li>Definition: Die Zeitreihe misst die Veränderung der Wassernutzungseffizienz (CWUE) im Zeitverlauf.</li>
-      <li>Disaggregation: Wirtschaftszweig</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>22. Februar 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst die Veränderung der Wassernutzungseffizienz (CWUE) im Zeitverlauf.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Wirtschaftszweig</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Juli 2024</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Juli 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Wassernutzungseffizienz (WUE) bezeichnet die Bruttowertschöpfung (BWS) in Euro pro m³ genutztem Wasser. Die Veränderung der Wassernutzungseffizienz (CWUE) wird jeweils zum Vorjahr berechnet. Die in die Berechnung einbezogenen sind die Sektoren Landwirtschaft (einschließlich Forstwirtschaft und Fischerei), Bergbau und Gewinnung von Steinen und Erden, das verarbeitende Gewerbe, die Energieversorgung, das Baugewerbe sowie alle Dienstleistungssektoren. Die Sektoren entsprechen der Klassen a bis T der ISICAT Klassifikation. Bei der Landwirtschaft erfolgt die Berechnung ohne Einbeziehung des Bodenwassers und bei der BWS für die Landwirtschaft wird nur die bewässerte Fläche berücksichtigt.<br><br>Die Daten des genutzten Wassers stammen aus der Wassergesamtrechnung (WGR) des Statistischen Bundesamtes. Die Berechnung der WGR erfoglt alle drei Jahre auf Basis der Daten der Wasserstatistiken (hier beginnend mit 2010). Die Zwischenjahre werden rückwirkend geschätzt und besitzen deshalb eine höhere Ungenauigkeit.<br><br>Die BWS-Daten werden von der volkswirtschaftlichen Gesamtrechnung (VGR) des Statistischen Bundesamtes als Sekundärstatistik berechnet. Das BIP basiert auf einer jedes Jahr angepassten Preisbasis (Vorjahrespreisbasis). Endgültige Ergebnisse stehen jeweils vier Jahre nach den ersten vorläufigen Veröffentlichungen zur Verfügung.<br><br>Die Daten zur bewässerten Fläche stammen aus der Agrarstrukturerhebung des Statistischen Bundesamtes.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Wassernutzungseffizienz (WUE) bezeichnet die Bruttowertschöpfung (BWS) in Euro pro m³ genutztem Wasser. Die Veränderung der Wassernutzungseffizienz (CWUE) wird jeweils zum Vorjahr berechnet. Die in die Berechnung einbezogenen sind die Sektoren Landwirtschaft (einschließlich Forstwirtschaft und Fischerei), Bergbau und Gewinnung von Steinen und Erden, das verarbeitende Gewerbe, die Energieversorgung, das Baugewerbe sowie alle Dienstleistungssektoren. Die Sektoren entsprechen der Klassen a bis T der ISICAT Klassifikation. Bei der Landwirtschaft erfolgt die Berechnung ohne Einbeziehung des Bodenwassers und bei der BWS für die Landwirtschaft wird nur die bewässerte Fläche berücksichtigt.<br><br>Die Daten des genutzten Wassers stammen aus der Wassergesamtrechnung (WGR) des Statistischen Bundesamtes. Die Berechnung der WGR erfoglt alle drei Jahre auf Basis der Daten der Wasserstatistiken (hier beginnend mit 2010). Die Zwischenjahre werden rückwirkend geschätzt und besitzen deshalb eine höhere Ungenauigkeit.<br><br>Die BWS-Daten werden von der volkswirtschaftlichen Gesamtrechnung (VGR) des Statistischen Bundesamtes als Sekundärstatistik berechnet. Das BIP basiert auf einer jedes Jahr angepassten Preisbasis (Vorjahrespreisbasis). Endgültige Ergebnisse stehen jeweils vier Jahre nach den ersten vorläufigen Veröffentlichungen zur Verfügung.<br><br>Die Daten zur bewässerten Fläche stammen aus der Agrarstrukturerhebung des Statistischen Bundesamtes.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Volkswirtschaftliche-Gesamtrechnungen/volkswirtschafliche-gesamtrechnungen.pdf" target="_blank">Qualitätsbericht: Volkswirtschaftliche Gesamtrechnungen (VGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Volkswirtschaftliche-Gesamtrechnungen/volkswirtschafliche-gesamtrechnungen.pdf" target="_blank">Qualitätsbericht: Volkswirtschaftliche Gesamtrechnungen (VGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: Nicht verfügbar.</li>
-      <li>Periodizität: Dreijährlich</li>
-      <li>Letzte Datenaktualisierung: 8. August 2025</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Dreijährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Prozent</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Prozent</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Wassernutzungseffizienz</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Wassernutzungseffizienz</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 22. Februar 2024</li>
-      <li>Definition: Die Zeitreihe misst die Wassernutzungseffizienz (WUE).</li>
-      <li>Disaggregation: Wirtschaftszweig</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>22. Februar 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst die Wassernutzungseffizienz (WUE).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Wirtschaftszweig</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Juli 2024</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Juli 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Wassernutzungseffizienz (WUE) bezeichnet die Bruttowertschöpfung (BWS) in Euro pro m³ genutztem Wasser. Die in die Berechnung einbezogenen sind die Sektoren Landwirtschaft (einschließlich Forstwirtschaft und Fischerei), Bergbau und Gewinnung von Steinen und Erden, das verarbeitende Gewerbe, die Energieversorgung, das Baugewerbe sowie alle Dienstleistungssektoren. Die Sektoren entsprechen der Klassen a bis T der ISICAT Klassifikation. Bei der Landwirtschaft erfolgt die Berechnung ohne Einbeziehung des Bodenwassers und bei der BWS für die Landwirtschaft wird nur die bewässerte Fläche berücksichtigt.<br><br>Die Daten des genutzten Wassers stammen aus der Wassergesamtrechnung (WGR) des Statistischen Bundesamtes. Die Berechnung der WGR erfoglt alle drei Jahre auf Basis der Daten der Wasserstatistiken (hier beginnend mit 2010). Die Zwischenjahre werden rückwirkend geschätzt und besitzen deshalb eine höhere Ungenauigkeit.<br><br>Die BWS-Daten werden von der volkswirtschaftlichen Gesamtrechnung (VGR) des Statistischen Bundesamtes als Sekundärstatistik berechnet. Das BIP basiert auf einer jedes Jahr angepassten Preisbasis (Vorjahrespreisbasis). Endgültige Ergebnisse stehen jeweils vier Jahre nach den ersten vorläufigen Veröffentlichungen zur Verfügung.<br><br>Die Daten zur bewässerten Fläche stammen aus der Agrarstrukturerhebung des Statistischen Bundesamtes.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Wassernutzungseffizienz (WUE) bezeichnet die Bruttowertschöpfung (BWS) in Euro pro m³ genutztem Wasser. Die in die Berechnung einbezogenen sind die Sektoren Landwirtschaft (einschließlich Forstwirtschaft und Fischerei), Bergbau und Gewinnung von Steinen und Erden, das verarbeitende Gewerbe, die Energieversorgung, das Baugewerbe sowie alle Dienstleistungssektoren. Die Sektoren entsprechen der Klassen a bis T der ISICAT Klassifikation. Bei der Landwirtschaft erfolgt die Berechnung ohne Einbeziehung des Bodenwassers und bei der BWS für die Landwirtschaft wird nur die bewässerte Fläche berücksichtigt.<br><br>Die Daten des genutzten Wassers stammen aus der Wassergesamtrechnung (WGR) des Statistischen Bundesamtes. Die Berechnung der WGR erfoglt alle drei Jahre auf Basis der Daten der Wasserstatistiken (hier beginnend mit 2010). Die Zwischenjahre werden rückwirkend geschätzt und besitzen deshalb eine höhere Ungenauigkeit.<br><br>Die BWS-Daten werden von der volkswirtschaftlichen Gesamtrechnung (VGR) des Statistischen Bundesamtes als Sekundärstatistik berechnet. Das BIP basiert auf einer jedes Jahr angepassten Preisbasis (Vorjahrespreisbasis). Endgültige Ergebnisse stehen jeweils vier Jahre nach den ersten vorläufigen Veröffentlichungen zur Verfügung.<br><br>Die Daten zur bewässerten Fläche stammen aus der Agrarstrukturerhebung des Statistischen Bundesamtes.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Volkswirtschaftliche-Gesamtrechnungen/volkswirtschafliche-gesamtrechnungen.pdf" target="_blank">Qualitätsbericht: Volkswirtschaftliche Gesamtrechnungen (VGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Volkswirtschaftliche-Gesamtrechnungen/volkswirtschafliche-gesamtrechnungen.pdf" target="_blank">Qualitätsbericht: Volkswirtschaftliche Gesamtrechnungen (VGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: Nicht verfügbar.</li>
-      <li>Periodizität: Dreijährlich</li>
-      <li>Letzte Datenaktualisierung: 11. August 2025</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Dreijährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Euro pro m³</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Euro pro m³</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -2094,12 +2220,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

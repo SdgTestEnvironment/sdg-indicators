@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1045,87 +1045,213 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Attributable Todesfälle infolge einer Langzeit-Exposition mit Feinstaub (PM₂,₅) in der Bevölkerung ab 25 Jahren</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Attributable Todesfälle infolge einer Langzeit-Exposition mit Feinstaub (PM₂,₅) in der Bevölkerung ab 25 Jahren</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 21. Juni 2024</li>
-      <li>Definition: Die Zeitreihe stellt die krankheitsspezifischen Todesfälle dar, die auf Feinstaub zurückzuführen sind. Hierbei werden folgende Erkrankungen entsprechend der ICD-10-Codes berücksichtigt:<br><br>- J40-J44.9; J47-J47.9: Chronisch obstruktive Lungenerkrankung (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lungenkrebs<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Schlaganfall<br>- I20-I25: Ischämische Herzerkrankungen<br>- E11; Anteile von E13-E14: Diabetes mellitus Typ 2<br><br>ICD-10 ist die 10. Version der internationalen statistischen Klassifikation der Krankheiten und verwandter Gesundheitsprobleme (deutsche Modifikation).</li>
-      <li>Disaggregation: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>21. Juni 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe stellt die krankheitsspezifischen Todesfälle dar, die auf Feinstaub zurückzuführen sind. Hierbei werden folgende Erkrankungen entsprechend der ICD-10-Codes berücksichtigt:<br><br>- J40-J44.9; J47-J47.9: Chronisch obstruktive Lungenerkrankung (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lungenkrebs<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Schlaganfall<br>- I20-I25: Ischämische Herzerkrankungen<br>- E11; Anteile von E13-E14: Diabetes mellitus Typ 2<br><br>ICD-10 ist die 10. Version der internationalen statistischen Klassifikation der Krankheiten und verwandter Gesundheitsprobleme (deutsche Modifikation).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Dezember 2023</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie stellt die <br><br>1) Anzahl der attributablen Todesfälle dar und nicht, wie in den UN-Metadaten gefordert die Sterblichkeitsrate dar und<br>2) bezieht sich die Zeitreihe auf die Verschmutzung der Außenluft und hier auf die urbane und ländliche Hintergrundbelastung und nicht, wie in den UN-Metadaten gefordert, die Verschmutzung der Raum- bzw. Außenluft.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Dezember 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie stellt die <br><br>1) Anzahl der attributablen Todesfälle dar und nicht, wie in den UN-Metadaten gefordert die Sterblichkeitsrate dar und<br>2) bezieht sich die Zeitreihe auf die Verschmutzung der Außenluft und hier auf die urbane und ländliche Hintergrundbelastung und nicht, wie in den UN-Metadaten gefordert, die Verschmutzung der Raum- bzw. Außenluft.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Die Daten stammen vom Umweltbundesamt (UBA). Attributable Todesfälle sind die Todesfälle, die statistisch auf die Exposition gegenüber einem Risikofaktor zurückgeführt werden können. Bei Berechnungen der umweltbedingten Krankheitslast wird die Zahl der zurechenbaren (attributablen) Todesfälle ermittelt, indem die Gesamtzahl der jährlichen Todesfälle an einer bestimmten Erkrankung, differenziert nach Geschlecht und Altersgruppen, mit dem Anteil multipliziert wird, der auf einen bestimmten Risikofaktor (z.B. Feinstaub) als Ursache für diese Erkrankung zurückzuführen ist. Dieser Anteil wird als population attributable fraction (PAF) bezeichnet. Es wird angenommen, dass diese Todesfälle auf die Exposition gegenüber dem Risikofaktor zurückzuführen sind. Dies bedeutet wiederum, dass eine vollständige Verringerung der Exposition gegenüber diesem Risikofaktor nicht zu einer Krankheitslast führen würde. Wenn der Risikofaktor nicht mehr vorhanden wäre, würden diese Personen also länger leben.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Die Daten stammen vom Umweltbundesamt (UBA). Attributable Todesfälle sind die Todesfälle, die statistisch auf die Exposition gegenüber einem Risikofaktor zurückgeführt werden können. Bei Berechnungen der umweltbedingten Krankheitslast wird die Zahl der zurechenbaren (attributablen) Todesfälle ermittelt, indem die Gesamtzahl der jährlichen Todesfälle an einer bestimmten Erkrankung, differenziert nach Geschlecht und Altersgruppen, mit dem Anteil multipliziert wird, der auf einen bestimmten Risikofaktor (z.B. Feinstaub) als Ursache für diese Erkrankung zurückzuführen ist. Dieser Anteil wird als population attributable fraction (PAF) bezeichnet. Es wird angenommen, dass diese Todesfälle auf die Exposition gegenüber dem Risikofaktor zurückzuführen sind. Dies bedeutet wiederum, dass eine vollständige Verringerung der Exposition gegenüber diesem Risikofaktor nicht zu einer Krankheitslast führen würde. Wenn der Risikofaktor nicht mehr vorhanden wäre, würden diese Personen also länger leben.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.umweltbundesamt.de/daten/umwelt-gesundheit/gesundheitsrisiken-durch-feinstaub" target="_blank">Gesundheitliche Bedeutung von Feinstaub <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.umweltbundesamt.de/daten/umwelt-gesundheit/gesundheitsrisiken-durch-feinstaub" target="_blank">Gesundheitliche Bedeutung von Feinstaub <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: Kann variieren.</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>Kann variieren.</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Attributable Todesfälle</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Attributable Todesfälle</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>DALYs infolge einer Langzeit-Exposition mit Feinstaub (PMPM₂,₅) in der Bevölkerung ab 25 Jahren</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>DALYs infolge einer Langzeit-Exposition mit Feinstaub (PMPM₂,₅) in der Bevölkerung ab 25 Jahren</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 21. Juni 2024</li>
-      <li>Definition: Die Zeitreihe stellt die krankheitsspezifischen verlorenen gesunden Lebensjahre dar, die auf Feinstaub zurückzuführen sind. Hierbei werden entsprechend der gesundheitlichen Studien die folgenden Erkrankungen berücksichtigt:<br><br>- J40-J44.9; J47-J47.9: Chronisch obstruktive Lungenerkrankung (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lungenkrebs<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Schlaganfall<br>- I20-I25: Ischämische Herzerkrankungen<br>- E11; Anteile von E13-E14: Diabetes mellitus Typ 2</li>
-      <li>Disaggregation: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>21. Juni 2024</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe stellt die krankheitsspezifischen verlorenen gesunden Lebensjahre dar, die auf Feinstaub zurückzuführen sind. Hierbei werden entsprechend der gesundheitlichen Studien die folgenden Erkrankungen berücksichtigt:<br><br>- J40-J44.9; J47-J47.9: Chronisch obstruktive Lungenerkrankung (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lungenkrebs<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Schlaganfall<br>- I20-I25: Ischämische Herzerkrankungen<br>- E11; Anteile von E13-E14: Diabetes mellitus Typ 2</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Dezember 2023</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Dezember 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-09-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Die Daten stammen vom Umweltbundesamt (UBA). DALYs sind die durch Tod und Morbidität verlorenen gesunden Lebensjahre, die statistisch auf die Exposition gegenüber einem Risikofaktor zurückgeführt werden können. Für Berechnungen der umweltbedingten Krankheitslast wird die Anzahl der gesamten krankheitsspezifischen DALYs mit der population attributable fraction (PAF) für einen bestimmten Risikofaktor, stratifiziert nach Geschlecht und Altersgruppen, multipliziert. Es wird angenommen, dass alle diese DALYs auf die Exposition gegenüber dem Risikofaktor zurückzuführen sind. Dies bedeutet wiederum, dass eine vollständige Reduktion der Exposition gegenüber diesem Risikofaktor die entsprechende Krankheitslast minimieren würde. Wenn der Risikofaktor nicht mehr vorhanden wäre, würde die Lebenserwartung der Bevölkerung steigen.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Die Daten stammen vom Umweltbundesamt (UBA). DALYs sind die durch Tod und Morbidität verlorenen gesunden Lebensjahre, die statistisch auf die Exposition gegenüber einem Risikofaktor zurückgeführt werden können. Für Berechnungen der umweltbedingten Krankheitslast wird die Anzahl der gesamten krankheitsspezifischen DALYs mit der population attributable fraction (PAF) für einen bestimmten Risikofaktor, stratifiziert nach Geschlecht und Altersgruppen, multipliziert. Es wird angenommen, dass alle diese DALYs auf die Exposition gegenüber dem Risikofaktor zurückzuführen sind. Dies bedeutet wiederum, dass eine vollständige Reduktion der Exposition gegenüber diesem Risikofaktor die entsprechende Krankheitslast minimieren würde. Wenn der Risikofaktor nicht mehr vorhanden wäre, würde die Lebenserwartung der Bevölkerung steigen.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.umweltbundesamt.de/daten/umwelt-gesundheit/gesundheitsrisiken-durch-feinstaub" target="_blank">Gesundheitliche Bedeutung von Feinstaub <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.umweltbundesamt.de/daten/umwelt-gesundheit/gesundheitsrisiken-durch-feinstaub" target="_blank">Gesundheitliche Bedeutung von Feinstaub <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: Kann variieren.</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>Kann variieren.</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: DALYs</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>DALYs</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -2817,12 +2943,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

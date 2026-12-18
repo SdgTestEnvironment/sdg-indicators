@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1391,173 +1391,425 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Gesamtbestand der obererdigen Biomasse in Wäldern</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Gesamtbestand der obererdigen Biomasse in Wäldern</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 7. Juni 2023</li>
-      <li>Definition: Die Zeitreihe misst die oberirdische Kohlenstoffbilanz im Ökosystem Wald.</li>
-      <li>Disaggregation: Art der Biomasse</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>7. Juni 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst die oberirdische Kohlenstoffbilanz im Ökosystem Wald.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Art der Biomasse</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: März 2026</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>März 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Daten zur Kohlenstoffbilanz des Ökosystems Wald sind Bestandteil der jährlichen Veröffentlichung der Umweltökonomischen Gesamtrechnung in Deutschland. Die Datenberechnung erfolgt durch das Thünen-Institut im Auftrag des Statistischen Bundesamtes. Die Datenerhebung wurde 2014 methodisch aktualisiert. Daten vor und nach diesem Jahr sind daher nicht vergleichbar.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Daten zur Kohlenstoffbilanz des Ökosystems Wald sind Bestandteil der jährlichen Veröffentlichung der Umweltökonomischen Gesamtrechnung in Deutschland. Die Datenberechnung erfolgt durch das Thünen-Institut im Auftrag des Statistischen Bundesamtes. Die Datenerhebung wurde 2014 methodisch aktualisiert. Daten vor und nach diesem Jahr sind daher nicht vergleichbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://literatur.thuenen.de/digbib_extern/dn054460.pdf" target="_blank">Aktualisierte Methodenbeschreibung zur Waldgesamtrechnung mit Tabellen für das Berichtsjahr 2012 (endgültig) und 2013 (vorläufig) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://literatur.thuenen.de/digbib_extern/dn059605.pdf" target="_blank">Methodenbeschreibung zum Tabellenrahmen der European Forest Accounts und Ergebnisse der Jahre 2014 und 2015 <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-      <li><a href="https://literatur.thuenen.de/digbib_extern/dn059946.pdf" target="_blank">Methodenbeschreibung zum Tabellenrahmen der European Forest Accounts und Ergebnisse der Jahre 2014 und 2015 – 2. revidierte Fassung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://literatur.thuenen.de/digbib_extern/dn054460.pdf" target="_blank">Aktualisierte Methodenbeschreibung zur Waldgesamtrechnung mit Tabellen für das Berichtsjahr 2012 (endgültig) und 2013 (vorläufig) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://literatur.thuenen.de/digbib_extern/dn059605.pdf" target="_blank">Methodenbeschreibung zum Tabellenrahmen der European Forest Accounts und Ergebnisse der Jahre 2014 und 2015 <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+            <p><a href="https://literatur.thuenen.de/digbib_extern/dn059946.pdf" target="_blank">Methodenbeschreibung zum Tabellenrahmen der European Forest Accounts und Ergebnisse der Jahre 2014 und 2015 – 2. revidierte Fassung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 20 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 14. Oktober 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 20 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Millionen Tonnen Kohlenstoff</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Millionen Tonnen Kohlenstoff</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Waldfläche in Schutzgebieten</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Waldfläche in Schutzgebieten</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 7. Juni 2023</li>
-      <li>Definition: Die Zeitreihe misst den Anteil der Waldfläche innerhalb von Schutzgebieten.</li>
-      <li>Disaggregation: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>7. Juni 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst den Anteil der Waldfläche innerhalb von Schutzgebieten.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Dezember 2023</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Dezember 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Seit dem Jahr 2015 beruhen die Daten auf einer Sonderauswertung. Für die Berechnung der Waldfläche in Schutzgebieten werden alle Schutzgebiete mit Ausnahme von Naturparks und UNESCO-MAB-Biosphärenreservaten berücksichtigt. Die Daten zu den Schutzgebieten wurden von der Protected Planet-Webseite heruntergeladen. Die Daten zu den Waldflächen stammen aus den Konten der Ökosystemgesamtrechnungen.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Seit dem Jahr 2015 beruhen die Daten auf einer Sonderauswertung. Für die Berechnung der Waldfläche in Schutzgebieten werden alle Schutzgebiete mit Ausnahme von Naturparks und UNESCO-MAB-Biosphärenreservaten berücksichtigt. Die Daten zu den Schutzgebieten wurden von der Protected Planet-Webseite heruntergeladen. Die Daten zu den Waldflächen stammen aus den Konten der Ökosystemgesamtrechnungen.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li>Nicht verfügbar.</li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p>Nicht verfügbar.</p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: Nicht verfügbar.</li>
-      <li>Periodizität: Dreijährlich</li>
-      <li>Letzte Datenaktualisierung: 16. Januar 2025</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Dreijährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Prozent</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Prozent</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Jährliche Veränderung der Waldfläche</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Jährliche Veränderung der Waldfläche</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 7. Juni 2023</li>
-      <li>Definition: Die Zeitreihe misst die Veränderungsrate der Waldfläche zwischen den Jahren.</li>
-      <li>Disaggregation: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>7. Juni 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst die Veränderungsrate der Waldfläche zwischen den Jahren.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Dezember 2023</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten. Die Veränderung der Waldflächenverlustrate basiert auf einem Vergleich der aktuellen Waldflächen-Nettoänderungsrate mit der Basis-Waldflächen-Nettoänderungsrate für den Zeitraum 2010-2015.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Dezember 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten. Die Veränderung der Waldflächenverlustrate basiert auf einem Vergleich der aktuellen Waldflächen-Nettoänderungsrate mit der Basis-Waldflächen-Nettoänderungsrate für den Zeitraum 2010-2015.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Die Angaben zu Waldfläche und Landfläche stammen aus der statistischen Flächenerhebung des Statistischen Bundesamtes. Die Daten werden durch die statistische Flächenerhebung nach Art der tatsächlichen Nutzung in den öffentlichen Liegenschaftskatastern der Länder erhoben. Bis 2015 basierte der Katalog auf der Nomenklatur der automatisierten Immobilienbücher (ALB). Seit 2016 wird aufgrund einer methodischen Änderung der Nutzungsartenkatalog von ALKIS angewendet. Die Datenerhebung erfolgt nun durch Auswertung nach dem Nutzungskatalog ALKIS (Amtliches Grundbuchinformationssystem).</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Die Angaben zu Waldfläche und Landfläche stammen aus der statistischen Flächenerhebung des Statistischen Bundesamtes. Die Daten werden durch die statistische Flächenerhebung nach Art der tatsächlichen Nutzung in den öffentlichen Liegenschaftskatastern der Länder erhoben. Bis 2015 basierte der Katalog auf der Nomenklatur der automatisierten Immobilienbücher (ALB). Seit 2016 wird aufgrund einer methodischen Änderung der Nutzungsartenkatalog von ALKIS angewendet. Die Datenerhebung erfolgt nun durch Auswertung nach dem Nutzungskatalog ALKIS (Amtliches Grundbuchinformationssystem).</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 11 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 3. November 2025</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 11 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Prozent</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Prozent</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Waldflächen mit einem unabhängig geprüften Wald-Management-System</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Waldflächen mit einem unabhängig geprüften Wald-Management-System</h3></summary>
+  
 
     <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <ul>
-      <li>Stand der nationalen Metadaten: 7. Juni 2023</li>
-      <li>Definition: Die Zeitreihe misst den Anteil der Waldfläche im Rahmen des Program for the Endorsement of Forest Certification Schemes (PEFC).</li>
-      <li>Disaggregation: Nicht verfügbar.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der nationalen Metadaten</th>
+          <td>7. Juni 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>Die Zeitreihe misst den Anteil der Waldfläche im Rahmen des Program for the Endorsement of Forest Certification Schemes (PEFC).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <ul>
-      <li>Stand der UN-Metadaten bei Vergleich: Dezember 2023</li>
-      <li>UN-Metadaten: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      <li>Die Zeitreihe entspricht den UN-Metadaten.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+          <td>Dezember 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">UN-Metadaten</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-15-02-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Vergleichbarkeit</th>
+          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Beschreibung der Daten</h4>
-    <p>Die Angaben zum Waldflächenanteil im Rahmen des Programms zur Anerkennung von Waldzertifizierungssystemen (PEFC) werden vom Umweltbundesamt (UBA) auf Basis von Daten des Bundesamtes für Naturschutz (BfN), Programm zur Anerkennung von Forest Certification Schemes (PEFC) und der Bundeswaldinventur seitens des Thünen Instituts berechnet.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Beschreibung</th>
+          <td>Die Angaben zum Waldflächenanteil im Rahmen des Programms zur Anerkennung von Waldzertifizierungssystemen (PEFC) werden vom Umweltbundesamt (UBA) auf Basis von Daten des Bundesamtes für Naturschutz (BfN), Programm zur Anerkennung von Forest Certification Schemes (PEFC) und der Bundeswaldinventur seitens des Thünen Instituts berechnet.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadaten zur Datenquelle</h4>
-    <ul>
-      
-      <li><a href="https://www.umweltbundesamt.de/daten/umweltindikatoren/indikator-nachhaltige-forstwirtschaft" target="_blank">Nachhaltige Forstwirtschaft <span class="visuallyhidden">in neuem Fenster öffnen</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadaten</th>
+          <td>
+            
+            <p><a href="https://www.umweltbundesamt.de/daten/umweltindikatoren/indikator-nachhaltige-forstwirtschaft" target="_blank">Nachhaltige Forstwirtschaft <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Aktualität und Periodizität</h4>
-    <ul>
-      <li>Aktualität: t + 3,5 Monate</li>
-      <li>Periodizität: Jährlich</li>
-      <li>Letzte Datenaktualisierung: 13. Juni 2025</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Aktualität</th>
+          <td>t + 3,5 Monate</td>
+        </tr>
+        <tr>
+          <th scope="row">Periodizität</th>
+          <td>Jährlich</td>
+        </tr>
+        <tr>
+          <th scope="row">Letzte Datenaktualisierung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Berechnungsmethode</h4>
-    <ul>
-      <li>Maßeinheit: Prozent</li>
-      <li>Berechnung: Nicht verfügbar.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Maßeinheit</th>
+          <td>Prozent</td>
+        </tr>
+        <tr>
+          <th scope="row">Berechnung</th>
+          <td>Nicht verfügbar.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -3276,12 +3528,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

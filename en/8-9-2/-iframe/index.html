@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -699,134 +699,323 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
-  <section class="national-metadata-series">
-    <h3>Employed persons</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Employed persons</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 31 October 2025</li>
-      <li>Definition: The time series shows the number of employed persons (active persons) in the tourism industry. The employed persons include active owners, unpaid family members who help out, and dependent employees. It is based on the Classification of Economic Activities, 2008 edition (WZ 2008). The following economic sectors are taken into account: transport (4910, 4932, 4939, 5010, 5030, 5110), accommodation and food services (5510, 5520, 5530, 5590, 5610, 5629, 5630), real estate (6810, 6820, 6831, 6832), rental and leasing (7711, 7712, 7721), travel agencies and tour operators (7911, 7912, 7990) and culture, entertainment and recreation (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321, and 9329).</li>
-      <li>Disaggregation: Economic activity</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>31 October 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series shows the number of employed persons (active persons) in the tourism industry. The employed persons include active owners, unpaid family members who help out, and dependent employees. It is based on the Classification of Economic Activities, 2008 edition (WZ 2008). The following economic sectors are taken into account: transport (4910, 4932, 4939, 5010, 5030, 5110), accommodation and food services (5510, 5520, 5530, 5590, 5610, 5629, 5630), real estate (6810, 6820, 6831, 6832), rental and leasing (7711, 7712, 7721), travel agencies and tour operators (7911, 7912, 7990) and culture, entertainment and recreation (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321, and 9329).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Economic activity</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: March 2026</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is compliant with the UN metadata. The positions required in the UN metadata for the fourth revision of the International Standard Industrial Classification (ISIC Rev. 4) have been assigned to the economic sectors of WZ 2008.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>March 2026</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is compliant with the UN metadata. The positions required in the UN metadata for the fourth revision of the International Standard Industrial Classification (ISIC Rev. 4) have been assigned to the economic sectors of WZ 2008.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is derived from the cross-sectoral business statistics of the Federal Statistical Office. These statistics cover all companies in economic sectors B to N and P to R and divisions S95 and S96 according to WZ 2008 with headquarters in Germany. In addition to manufacturing, this also includes other productive industries, trade, hospitality, and services.<br><br>The cross-sectoral business statistics provide information on the structure and economic activity of companies in Germany for the entire economy. On this basis, statements can be made about the importance and economic performance of companies by economic sector. Key characteristics are: number of companies, turnover, persons employed, investments, gross value added, personnel expenses, and purchases of goods and services.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is derived from the cross-sectoral business statistics of the Federal Statistical Office. These statistics cover all companies in economic sectors B to N and P to R and divisions S95 and S96 according to WZ 2008 with headquarters in Germany. In addition to manufacturing, this also includes other productive industries, trade, hospitality, and services.<br><br>The cross-sectoral business statistics provide information on the structure and economic activity of companies in Germany for the entire economy. On this basis, statements can be made about the importance and economic performance of companies by economic sector. Key characteristics are: number of companies, turnover, persons employed, investments, gross value added, personnel expenses, and purchases of goods and services.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Quality Report: Structural statistics in the trade and services sector (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Quality Report: Cross-Sectoral Business Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Quality Report: Structural statistics in the trade and services sector (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Quality Report: Cross-Sectoral Business Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 18 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 7 September 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 18 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Number</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Number</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Employees</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Employees</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 31 October 2025</li>
-      <li>Definition: The time series shows the number of employees (wage and salary earners or dependent employees) in the tourism industry. Employees include all persons who, as of September 30 of the reporting year, were in an employment or comparable service relationship with the survey unit and received remuneration from it in the form of wages, salaries, bonuses, commissions, training allowances, or benefits in kind. It is based on the Classification of Economic Activities, 2008 edition (WZ 2008). The following economic sectors are taken into account: transport (4910, 4932, 4939, 5010, 5030, 5110), accommodation and food services (5510, 5520, 5530, 5590, 5610, 5629, 5630), real estate (6810, 6820, 6831, 6832), rental and leasing (7711, 7712, 7721), travel agencies and tour operators (7911, 7912, 7990) and culture, entertainment and recreation (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321, and 9329).</li>
-      <li>Disaggregation: Economic activity</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>31 October 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series shows the number of employees (wage and salary earners or dependent employees) in the tourism industry. Employees include all persons who, as of September 30 of the reporting year, were in an employment or comparable service relationship with the survey unit and received remuneration from it in the form of wages, salaries, bonuses, commissions, training allowances, or benefits in kind. It is based on the Classification of Economic Activities, 2008 edition (WZ 2008). The following economic sectors are taken into account: transport (4910, 4932, 4939, 5010, 5030, 5110), accommodation and food services (5510, 5520, 5530, 5590, 5610, 5629, 5630), real estate (6810, 6820, 6831, 6832), rental and leasing (7711, 7712, 7721), travel agencies and tour operators (7911, 7912, 7990) and culture, entertainment and recreation (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321, and 9329).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Economic activity</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: April 2025</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is not compliant with the UN metadata, but provides additional information. The positions required in the UN metadata for the fourth revision of the International Standard Industrial Classification (ISIC Rev. 4) have been assigned to the economic sectors of WZ 2008.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>April 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is not compliant with the UN metadata, but provides additional information. The positions required in the UN metadata for the fourth revision of the International Standard Industrial Classification (ISIC Rev. 4) have been assigned to the economic sectors of WZ 2008.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is derived from the cross-sectoral business statistics of the Federal Statistical Office. These statistics cover all companies in economic sectors B to N and P to R and divisions S95 and S96 according to WZ 2008 with headquarters in Germany. In addition to manufacturing, this also includes other productive industries, trade, hospitality, and services.<br><br>The cross-sectoral business statistics provide information on the structure and economic activity of companies in Germany for the entire economy. On this basis, statements can be made about the importance and economic performance of companies by economic sector. Key characteristics are: number of companies, turnover, persons employed, investments, gross value added, personnel expenses, and purchases of goods and services.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is derived from the cross-sectoral business statistics of the Federal Statistical Office. These statistics cover all companies in economic sectors B to N and P to R and divisions S95 and S96 according to WZ 2008 with headquarters in Germany. In addition to manufacturing, this also includes other productive industries, trade, hospitality, and services.<br><br>The cross-sectoral business statistics provide information on the structure and economic activity of companies in Germany for the entire economy. On this basis, statements can be made about the importance and economic performance of companies by economic sector. Key characteristics are: number of companies, turnover, persons employed, investments, gross value added, personnel expenses, and purchases of goods and services.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Quality Report: Structural statistics in the trade and services sector (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Quality Report: Cross-Sectoral Business Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Quality Report: Structural statistics in the trade and services sector (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Quality Report: Cross-Sectoral Business Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 18 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 7 September 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 18 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Number</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Number</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
-  <section class="national-metadata-series">
-    <h3>Full-time equivalents</h3>
+  
+  <details class="national-metadata-series">
+    <summary><h3>Full-time equivalents</h3></summary>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 31 October 2025</li>
-      <li>Definition: The time series shows the number of full-time equivalents in the tourism industry. Full-time equivalents are the sum of the contractually agreed weekly working hours of all employees divided by the regular weekly working hours of a full-time employee in the survey unit or for the respective occupational group. It is based on the Classification of Economic Activities, 2008 edition (WZ 2008). The following economic sectors are taken into account: transport (4910, 4932, 4939, 5010, 5030, 5110), accommodation and food services (5510, 5520, 5530, 5590, 5610, 5629, 5630), real estate (6810, 6820, 6831, 6832), rental and leasing (7711, 7712, 7721), travel agencies and tour operators (7911, 7912, 7990) and culture, entertainment and recreation (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321, and 9329).</li>
-      <li>Disaggregation: Economic activity</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>31 October 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series shows the number of full-time equivalents in the tourism industry. Full-time equivalents are the sum of the contractually agreed weekly working hours of all employees divided by the regular weekly working hours of a full-time employee in the survey unit or for the respective occupational group. It is based on the Classification of Economic Activities, 2008 edition (WZ 2008). The following economic sectors are taken into account: transport (4910, 4932, 4939, 5010, 5030, 5110), accommodation and food services (5510, 5520, 5530, 5590, 5610, 5629, 5630), real estate (6810, 6820, 6831, 6832), rental and leasing (7711, 7712, 7721), travel agencies and tour operators (7911, 7912, 7990) and culture, entertainment and recreation (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321, and 9329).</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Economic activity</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: April 2025</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is not compliant with the UN metadata, but provides additional information. The positions required in the UN metadata for the fourth revision of the International Standard Industrial Classification (ISIC Rev. 4) have been assigned to the economic sectors of WZ 2008.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>April 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is not compliant with the UN metadata, but provides additional information. The positions required in the UN metadata for the fourth revision of the International Standard Industrial Classification (ISIC Rev. 4) have been assigned to the economic sectors of WZ 2008.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The data is derived from the cross-sectoral business statistics of the Federal Statistical Office. These statistics cover all companies in economic sectors B to N and P to R and divisions S95 and S96 according to WZ 2008 with headquarters in Germany. In addition to manufacturing, this also includes other productive industries, trade, hospitality, and services.<br><br>The cross-sectoral business statistics provide information on the structure and economic activity of companies in Germany for the entire economy. On this basis, statements can be made about the importance and economic performance of companies by economic sector. Key characteristics are: number of companies, turnover, persons employed, investments, gross value added, personnel expenses, and purchases of goods and services.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The data is derived from the cross-sectoral business statistics of the Federal Statistical Office. These statistics cover all companies in economic sectors B to N and P to R and divisions S95 and S96 according to WZ 2008 with headquarters in Germany. In addition to manufacturing, this also includes other productive industries, trade, hospitality, and services.<br><br>The cross-sectoral business statistics provide information on the structure and economic activity of companies in Germany for the entire economy. On this basis, statements can be made about the importance and economic performance of companies by economic sector. Key characteristics are: number of companies, turnover, persons employed, investments, gross value added, personnel expenses, and purchases of goods and services.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Quality Report: Structural statistics in the trade and services sector (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-      <li><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Quality Report: Cross-Sectoral Business Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Quality Report: Structural statistics in the trade and services sector (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Quality Report: Cross-Sectoral Business Statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 18 months</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 7 September 2026</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 18 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Number</li>
-      <li>Calculation: Not available.</li>
-    </ul>
-  </section>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Number</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </details>
+  
 
 </div>
 
@@ -1646,12 +1835,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

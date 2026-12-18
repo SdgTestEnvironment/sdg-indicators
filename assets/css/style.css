@@ -3354,3 +3354,47 @@ body {
 
 h3.h3bold {
   font-weight: bold; }
+
+.national-metadata h4 {
+  font-weight: bold;
+  margin-top: 25px;
+  margin-bottom: 5px; }
+.national-metadata table {
+  table-layout: fixed; }
+.national-metadata th {
+  width: 25%; }
+.national-metadata th, .national-metadata td {
+  overflow-wrap: anywhere;
+  hyphens: auto; }
+.national-metadata td p:last-child {
+  margin-bottom: 0; }
+.national-metadata details {
+  margin-bottom: 3px; }
+  .national-metadata details > h4, .national-metadata details > table {
+    margin-left: 18px;
+    width: calc(100% - 36px); }
+.national-metadata summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  border-radius: 5px;
+  background-color: #efefef;
+  cursor: pointer; }
+  .national-metadata summary::-webkit-details-marker {
+    display: none; }
+  .national-metadata summary:hover {
+    background-color: #999; }
+  .national-metadata summary h3 {
+    margin: 0;
+    color: black; }
+  .national-metadata summary:after {
+    content: '\002B';
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+    margin-left: 15px; }
+.national-metadata details[open] > summary {
+  background-color: #999; }
+  .national-metadata details[open] > summary:after {
+    content: '\2212'; }

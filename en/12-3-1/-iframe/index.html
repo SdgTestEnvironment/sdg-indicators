@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261217132506">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218053934">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1167,46 +1167,109 @@ data-event-label="Change to Sources tab"
 
   <div class="national-metadata">
 
+  
   <section class="national-metadata-series">
     <h3>(b) food waste index</h3>
+  
 
     <h4>1. General information on the time series</h4>
-    <ul>
-      <li>Date of national metadata: 18 October 2023</li>
-      <li>Definition: The time series indicates the food waste of the sectors “retail and other distribution of food”, “restaurants and food services” and “private households”.</li>
-      <li>Disaggregation: Food chain stage</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of national metadata</th>
+          <td>18 October 2023</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition</th>
+          <td>The time series indicates the food waste of the sectors “retail and other distribution of food”, “restaurants and food services” and “private households”.</td>
+        </tr>
+        <tr>
+          <th scope="row">Disaggregation</th>
+          <td>Food chain stage</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. Comparability with the UN metadata</h4>
-    <ul>
-      <li>Date of UN metadata at date of comparison: November 2025</li>
-      <li>UN metadata: <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-03-01B.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-12-03-01B.pdf <span class="visuallyhidden">opens in a new window</span></a></li>
-      <li>The time series is partly compliant with the UN metadata. The sector "Retail trade and other forms of distribution" also includes wholesale trade, contrary to the UN metadata.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Date of UN metadata at date of comparison</th>
+          <td>November 2025</td>
+        </tr>
+        <tr>
+          <th scope="row">UN metadata</th>
+          <td>
+            
+            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-03-01B.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-12-03-01B.pdf <span class="visuallyhidden">opens in a new window</span></a>
+            
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">Comparability</th>
+          <td>The time series is partly compliant with the UN metadata. The sector "Retail trade and other forms of distribution" also includes wholesale trade, contrary to the UN metadata.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. Data description</h4>
-    <p>The figures are based on the Federal Statistical Office's survey of food waste in Germany. The methodology used is based on the specifications of the EU Commission. The share of food waste in total waste is determined from the results of the annually collected waste statistics, taking into account supplementary waste sorting analyses and other sources of knowledge. The data are reported in fresh mass, i.e. the water content is not deducted. In addition, in accordance with the EU Commission's specifications, no statement is made in the survey of food waste as to whether the waste is edible or non-edible.<br><br>Food waste is reported for the five sectors "primary production", "processing and manufacturing", "retail and other distribution of food", "restaurants and food services" and "private households" of the food chain. For this time series, only the sectors "retail and other distribution of food", "restaurants and food services" and "private households" are considered. The sector "retail and other distribution of food " also includes wholesale trade.</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Description</th>
+          <td>The figures are based on the Federal Statistical Office's survey of food waste in Germany. The methodology used is based on the specifications of the EU Commission. The share of food waste in total waste is determined from the results of the annually collected waste statistics, taking into account supplementary waste sorting analyses and other sources of knowledge. The data are reported in fresh mass, i.e. the water content is not deducted. In addition, in accordance with the EU Commission's specifications, no statement is made in the survey of food waste as to whether the waste is edible or non-edible.<br><br>Food waste is reported for the five sectors "primary production", "processing and manufacturing", "retail and other distribution of food", "restaurants and food services" and "private households" of the food chain. For this time series, only the sectors "retail and other distribution of food", "restaurants and food services" and "private households" are considered. The sector "retail and other distribution of food " also includes wholesale trade.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. Metadata on the data source</h4>
-    <ul>
-      
-      <li><a href="https://ec.europa.eu/eurostat/cache/metadata/en/env_wasfw_esms.htm" target="_blank">Food waste and food waste prevention by NACE Rev. 2 activity: Metadata <span class="visuallyhidden">opens in a new window</span></a></li>
-      
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Metadata</th>
+          <td>
+            
+            <p><a href="https://ec.europa.eu/eurostat/cache/metadata/en/env_wasfw_esms.htm" target="_blank">Food waste and food waste prevention by NACE Rev. 2 activity: Metadata <span class="visuallyhidden">opens in a new window</span></a></p>
+            
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. Timeliness and frequency</h4>
-    <ul>
-      <li>Timeliness: t + 18 month</li>
-      <li>Frequency: Annual</li>
-      <li>Last data update: 27 October 2025</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Timeliness</th>
+          <td>t + 18 month</td>
+        </tr>
+        <tr>
+          <th scope="row">Frequency</th>
+          <td>Annual</td>
+        </tr>
+        <tr>
+          <th scope="row">Last data update</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. Calculation method</h4>
-    <ul>
-      <li>Unit of measurement: Kilogram per capita, 1,000 tonnes</li>
-      <li>Calculation: Not available.</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">Unit of measurement</th>
+          <td>Kilogram per capita, 1,000 tonnes</td>
+        </tr>
+        <tr>
+          <th scope="row">Calculation</th>
+          <td>Not available.</td>
+        </tr>
+      </tbody>
+    </table>
+  
   </section>
+  
 
 </div>
 
@@ -2080,12 +2143,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261217132506'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218053934'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261217132506"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218053934"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
