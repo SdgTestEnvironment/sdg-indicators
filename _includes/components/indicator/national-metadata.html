@@ -1,6 +1,7 @@
 {%- comment -%}
   Nationale Metadaten je Zeitreihe (Variable national_metadata_series aus den md-Dateien).
-  Eingebunden in components/indicator/metadata.html.
+  Eingebunden in components/indicator/metadata.html, Gestaltung in _sass/custom.scss.
+  Bei mehreren Zeitreihen ist jede ein ausklappbares Feld.
   Fehlt eine Angabe, erscheint der Text aus national_metadata.not_available.
 {%- endcomment -%}
 {%- assign labels = page.t.national_metadata -%}
@@ -9,52 +10,123 @@
 {%- if page.language == 'de' -%}
   {%- assign alert_language = 'De' -%}
 {%- endif -%}
+{%- assign series_count = page.indicator.national_metadata_series | size -%}
 
 {%- capture opens_new -%}<span class="visuallyhidden">{{ page.t.general.opens_new_window }}</span>{%- endcapture -%}
 <div class="national-metadata">
 {% for item in page.indicator.national_metadata_series %}
+  {% if series_count > 1 %}
+  <details class="national-metadata-series">
+    <summary><h3>{{ item.series }}</h3></summary>
+  {% else %}
   <section class="national-metadata-series">
     <h3>{{ item.series }}</h3>
+  {% endif %}
 
     <h4>1. {{ labels.title_1 }}</h4>
-    <ul>
-      <li>{{ labels.title_1_1 }}: {{ item.national_metadata_date | default: na }}</li>
-      <li>{{ labels.title_1_2 }}: {{ item.definition | default: na }}</li>
-      <li>{{ labels.title_1_3 }}: {{ item.disaggregation | default: na }}</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">{{ labels.title_1_1 }}</th>
+          <td>{{ item.national_metadata_date | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_1_2 }}</th>
+          <td>{{ item.definition | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_1_3 }}</th>
+          <td>{{ item.disaggregation | default: na }}</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>2. {{ labels.title_2 }}</h4>
-    <ul>
-      <li>{{ labels.title_2_1 }}: {{ item.un_metadata_date | default: na }}</li>
-      <li>{{ labels.title_2_2 }}: {% if item.un_metadata_url %}<a href="{{ item.un_metadata_url }}" target="_blank"{% if page.indicator.goal_meta_link_alert %} onclick="return confirm_alert('{{ page.indicator.goal_meta_link_alert }}','{{ alert_language }}');"{% endif %}>{{ item.un_metadata_url }} {{ opens_new }}</a>{% else %}{{ na }}{% endif %}</li>
-      <li>{{ item.comparability | default: na }}</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">{{ labels.title_2_1 }}</th>
+          <td>{{ item.un_metadata_date | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_2_2 }}</th>
+          <td>
+            {% if item.un_metadata_url %}
+            <a href="{{ item.un_metadata_url }}" target="_blank"{% if page.indicator.goal_meta_link_alert %} onclick="return confirm_alert('{{ page.indicator.goal_meta_link_alert }}','{{ alert_language }}');"{% endif %}>{{ item.un_metadata_url }} {{ opens_new }}</a>
+            {% else %}
+            {{ na }}
+            {% endif %}
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_2_3 }}</th>
+          <td>{{ item.comparability | default: na }}</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>3. {{ labels.title_3 }}</h4>
-    <p>{{ item.data_description | default: na }}</p>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">{{ labels.title_3_1 }}</th>
+          <td>{{ item.data_description | default: na }}</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>4. {{ labels.title_4 }}</h4>
-    <ul>
-      {% for source in item.source_metadata %}
-      <li>{% if source.url and source.url != '' %}<a href="{{ source.url }}" target="_blank">{{ source.text | default: source.url }} {{ opens_new }}</a>{% else %}{{ source.text | default: na }}{% endif %}</li>
-      {% else %}
-      <li>{{ na }}</li>
-      {% endfor %}
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">{{ labels.title_4_1 }}</th>
+          <td>
+            {% for source in item.source_metadata %}
+            <p>{% if source.url and source.url != '' %}<a href="{{ source.url }}" target="_blank">{{ source.text | default: source.url }} {{ opens_new }}</a>{% else %}{{ source.text | default: na }}{% endif %}</p>
+            {% else %}
+            {{ na }}
+            {% endfor %}
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>5. {{ labels.title_5 }}</h4>
-    <ul>
-      <li>{{ labels.title_5_1 }}: {{ item.timeliness | default: na }}</li>
-      <li>{{ labels.title_5_2 }}: {{ item.frequency | default: na }}</li>
-      <li>{{ labels.title_5_3 }}: {{ item.data_last_update | default: na }}</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">{{ labels.title_5_1 }}</th>
+          <td>{{ item.timeliness | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_5_2 }}</th>
+          <td>{{ item.frequency | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_5_3 }}</th>
+          <td>{{ item.data_last_update | default: na }}</td>
+        </tr>
+      </tbody>
+    </table>
 
     <h4>6. {{ labels.title_6 }}</h4>
-    <ul>
-      <li>{{ labels.title_6_1 }}: {{ item.unit | default: na }}</li>
-      <li>{{ labels.title_6_2 }}: {{ item.calculation_method | default: na }}</li>
-    </ul>
+    <table class="table metadata-content">
+      <tbody>
+        <tr>
+          <th scope="row">{{ labels.title_6_1 }}</th>
+          <td>{{ item.unit | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_6_2 }}</th>
+          <td>{{ item.calculation_method | default: na }}</td>
+        </tr>
+      </tbody>
+    </table>
+  {% if series_count > 1 %}
+  </details>
+  {% else %}
   </section>
+  {% endif %}
 {% else %}
   <p>{{ na }}</p>
 {% endfor %}

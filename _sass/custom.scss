@@ -333,3 +333,71 @@ body{
 h3.h3bold {
   font-weight: bold;
 }
+
+// national metadata tab on indicator pages (_includes/components/indicator/national-metadata.html)
+.national-metadata {
+  h4 {
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 5px;
+  }
+
+  // same column widths in all six tables of a time series
+  table {
+    table-layout: fixed;
+  }
+  th {
+    width: 25%;
+  }
+  th, td {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+  td p:last-child {
+    margin-bottom: 0;
+  }
+
+  // one collapsible field per time series, looks like .collapsible above
+  details {
+    margin-bottom: 3px;
+
+    > h4, > table {
+      margin-left: 18px;
+      width: calc(100% - 36px);
+    }
+  }
+  summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    border-radius: 5px;
+    background-color: #efefef;
+    cursor: pointer;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+    &:hover {
+      background-color: #999;
+    }
+    h3 {
+      margin: 0;
+      color: black;
+    }
+    &:after {
+      content: '\002B';
+      font-size: 24px;
+      font-weight: bold;
+      color: black;
+      margin-left: 15px;
+    }
+  }
+  details[open] > summary {
+    background-color: #999;
+
+    &:after {
+      content: '\2212';
+    }
+  }
+}
