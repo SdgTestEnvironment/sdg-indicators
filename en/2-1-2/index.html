@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1113,101 +1113,113 @@ data-event-label="Change to Sources tab"
     <h3>Population living in households with food insecurity</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the percentage of material deprivation for food insecurity. Population living in households that cannot afford to eat a full meal every second day is defined as the share of the number of people living in households that cannot afford to eat a full meal (with meat, chicken, fish or vegetarian equivalent) every second day to the total number of persons living in households.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>7 June 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the percentage of material deprivation for food insecurity. Population living in households that cannot afford to eat a full meal every second day is defined as the share of the number of people living in households that cannot afford to eat a full meal (with meat, chicken, fish or vegetarian equivalent) every second day to the total number of persons living in households.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>7 June 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>July 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-01-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>July 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>Before 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. The EU-SILC-survey determines EU-wide harmonised and comparable indicators for the monitoring of poverty and social exclusion in the European Union. The basis is a consistent, for all Member States binding, methodological standard. 14,000 households consisting of 23,000 persons above the age of 16 are surveyed every year in Germany on a voluntary basis for EU-SILC. The survey is conducted annually since the year 2005. Since the survey year 2008 the EU-SILC-survey is realised as random sample. Thereby a quarter of the sample is annually exchanged by a new drawn random sample.<br><br>From 2020: The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder.<br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020 with far-reaching methodological changes. With the change to a survey requiring information and an increase in the sample by more than double, the sample structure has changed considerably, which depicts the population more representatively than in the previously independently conducted survey with the national designation "Living in Europe". As a result, the data from 2020 onwards are not comparable with those of previous survey years. This is reinforced by the consequences of the Corona pandemic.<br><br>The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br><br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br><br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Einkommen-Konsum-Lebensbedingungen/einfuehrung.html" target="_blank">Quality Report: European Statistics on Income and Living Conditions (EU-SILC) – Living in Europe (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 12 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>19 March 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 12 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>19 March 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1277,6 +1289,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2575,12 +2591,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

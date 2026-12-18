@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -699,101 +699,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Annual growth rate of real GDP</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the annual growth rate of real gross domestic product (GDP) per person. GDP per capita (GDP pc) is a proxy for the average standard of living of residents in a country or area.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the annual growth rate of real gross domestic product (GDP) per person. GDP per capita (GDP pc) is a proxy for the average standard of living of residents in a country or area.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data on GDP is calculated by the Federal Statistical Office’s National Accounts as a secondary statistic. GDP is adjusted based on a price base changing every year (previous year's price base). After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data on GDP is calculated by the Federal Statistical Office’s National Accounts as a secondary statistic. GDP is adjusted based on a price base changing every year (previous year's price base). After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>11 September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>11 September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -803,101 +815,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Labour productivity per hour worked by persons employed</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the labour productivity per hour worked by persons employed in Germany.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the labour productivity per hour worked by persons employed in Germany.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>11 September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>11 September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>2020 = 100</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>2020 = 100</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -907,101 +931,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Persons employed</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the persons employed in Germany.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the persons employed in Germany.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>11 September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>11 September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Number in 1,000</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Number in 1,000</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1011,101 +1047,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Real GDP per capita</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the real gross domestic product (GDP) per person. GDP per capita (GDP pc) is a proxy for the average standard of living of residents in a country or area.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the real gross domestic product (GDP) per person. GDP per capita (GDP pc) is a proxy for the average standard of living of residents in a country or area.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data on GDP is calculated by the Federal Statistical Office’s National Accounts as a secondary statistic. GDP is adjusted based on a price base changing every year (previous year's price base). After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data on GDP is calculated by the Federal Statistical Office’s National Accounts as a secondary statistic. GDP is adjusted based on a price base changing every year (previous year's price base). After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9 October 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>2020 = 100</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>2020 = 100</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1115,101 +1163,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Trade balance</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the trade balance of Germany, which is the value of export minus the value of imports.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the trade balance of Germany, which is the value of export minus the value of imports.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data on consumption by trade balance formation is taken from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data on consumption by trade balance formation is taken from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9 October 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Billion EUR</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Billion EUR</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1219,101 +1279,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Available income of private households</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the available income of private households in Germany.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the available income of private households in Germany.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9 October 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Billion EUR</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Billion EUR</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1323,101 +1395,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Consumption by private households</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the consumption by private households.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the consumption by private households.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>11 September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>11 September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Billion EUR</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Billion EUR</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1427,101 +1511,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Debts of the total public budget</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the debts owed to the non-public sector.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the debts owed to the non-public sector.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the annual debt statistics calculated by the Federal Statistical Office as a primary statistics. Debts owed to the non-public sector comprise securities debt, loans for strengthening cash resources from the non-public sector, and loans from the non-public sector.<br><br>The non-public sector comprises the loans/loans for strengthening cash resources:<br><br>- from credit institutions,<br>- from the remaining domestic sector, and<br>- from the remaining non-domestic sector<br><br>Through the debts owed to the non-public sector of the Federation, Länder, municipalities/associations of municipalities, and social security funds, the debt of the overall public budget is represented.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the annual debt statistics calculated by the Federal Statistical Office as a primary statistics. Debts owed to the non-public sector comprise securities debt, loans for strengthening cash resources from the non-public sector, and loans from the non-public sector.<br><br>The non-public sector comprises the loans/loans for strengthening cash resources:<br><br>- from credit institutions,<br>- from the remaining domestic sector, and<br>- from the remaining non-domestic sector<br><br>Through the debts owed to the non-public sector of the Federation, Länder, municipalities/associations of municipalities, and social security funds, the debt of the overall public budget is represented.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Oeffentliche-Finanzen/schulden-oefflicher-gesamthaushalt.pdf" target="_blank">Quality report: Annual Debt Statistics (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Oeffentliche-Finanzen/schulden-oefflicher-gesamthaushalt.pdf" target="_blank">Quality report: Annual Debt Statistics (only available in German) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 7 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9 October 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 7 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Billion EUR</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Billion EUR</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1531,101 +1627,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Government fiscal balance</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the annual fiscal balance of the government of Germany. A positive number shows a surplus and a negative a deficit.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the annual fiscal balance of the government of Germany. A positive number shows a surplus and a negative a deficit.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the statics about the Fiscal Budget of Germany calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the statics about the Fiscal Budget of Germany calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 5 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9 October 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 5 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Billion EUR</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Billion EUR</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1635,101 +1743,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Gross fixed capital formation</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the gross fixed capital formation.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the gross fixed capital formation.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>11 September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>11 September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Billion EUR</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Billion EUR</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1739,101 +1859,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Hours worked by employees</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the hours worked by employees.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the hours worked by employees.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9 October 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Million hours</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Million hours</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1843,101 +1975,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Hours worked by persons employed</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the hours worked by persons employed.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the hours worked by persons employed.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>11 September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>11 September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Million hours</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Million hours</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1947,101 +2091,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Labour productivity per hour worked by employee</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the labour productivity per hour worked by employee.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7 January 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the labour productivity per hour worked by employee.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7 January 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-13-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>The data is derived from the National Accounts calculated by the Federal Statistical Office as a secondary statistics. After several revisions due to new data input, final results are available four years after the first preliminary release.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/National-Accounts-Domestic-Product/national-accounts.pdf" target="_blank">Quality Report: National Accounts <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 20 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9 October 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 20 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>2020 = 100</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>2020 = 100</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -2111,6 +2267,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -3140,12 +3300,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

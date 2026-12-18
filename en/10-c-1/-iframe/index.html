@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1415,101 +1415,113 @@ data-event-label="Change to Sources tab"
     <h3>Remittance costs as a proportion of the amount remitted</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the average cost of transferring an amount equivalent to US$ 200 abroad.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>2 August 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the average cost of transferring an amount equivalent to US$ 200 abroad.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>2 August 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-0C-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-0C-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>March 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-0C-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-0C-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>March 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is derived from the Remittance Prices Worldwide database, funded by the World Bank. The database contains the average remittance costs for a total of 367 "country corridors". These comprise 48 remittance source countries and 105 remittance recipient countries. For the corridors in which Germany is the source country, 24 recipient countries are considered.<br><br>Firms Data is collected for the major service providers in each corridor, including both the primary Money Transfer Operator (MTO) and Banks active in the market, as well as the Post Office when available. Surveyed firms are selected aiming to provide a representative sample of the market in each corridor. Companies surveyed within each corridor are selected to cover the maximum remittance market share possible, aiming at a minimum aggregated market share of 80 %.<br><br>International remittances of relatively small amounts of money are often sent by migrant workers working in Germany, who remit part of their earnings to their home countries. According to World Bank estimates, remittances worldwide totaled $575 billion in 2016, of which $429 billion went to developing countries, affecting about 232 million migrants.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is derived from the Remittance Prices Worldwide database, funded by the World Bank. The database contains the average remittance costs for a total of 367 "country corridors". These comprise 48 remittance source countries and 105 remittance recipient countries. For the corridors in which Germany is the source country, 24 recipient countries are considered.<br><br>Firms Data is collected for the major service providers in each corridor, including both the primary Money Transfer Operator (MTO) and Banks active in the market, as well as the Post Office when available. Surveyed firms are selected aiming to provide a representative sample of the market in each corridor. Companies surveyed within each corridor are selected to cover the maximum remittance market share possible, aiming at a minimum aggregated market share of 80 %.<br><br>International remittances of relatively small amounts of money are often sent by migrant workers working in Germany, who remit part of their earnings to their home countries. According to World Bank estimates, remittances worldwide totaled $575 billion in 2016, of which $429 billion went to developing countries, affecting about 232 million migrants.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://remittanceprices.worldbank.org/methodology" target="_blank">Remittance Prices Worldwide: Methodology <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://remittanceprices.worldbank.org/methodology" target="_blank">Remittance Prices Worldwide: Methodology <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 3 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Quarterly</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>24 April 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 3 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Quarterly</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>24 April 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1579,6 +1591,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2419,12 +2435,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

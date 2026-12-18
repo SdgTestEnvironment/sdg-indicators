@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1199,101 +1199,113 @@ data-event-label="Change to Sources tab"
     <h3>Wasserentnahme</h3>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe zeigt die Menge an entnommenem Frischwasser im Verhältnis zu den gesamten erneuerbaren Wasserressourcen. Sowohl Frischwasser als auch die erneuerbaren Wasserressourcen beziehen sich dabei auf die Summe von Grund- und Oberflächenwasser. <br>Die erneuerbaren Wasserressourcen fließen in die Berechnung als Langzeitmittel der Jahre 1991 bis zum jeweiligen Berichtsjahr ein (sog. Wasserdargebot).<br>Als zusätzliche Information werden die Anteile an der gesamten Wasserentnahme der Sektoren "Land- u. Forstwirtschaft, Fischerei", "Bergbau, verarbeitendes Gewerbe, Energieversorgung und Baugewerbe" sowie aller anderen Sektoren abgebildet.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7. Juni 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Wirtschaftszweig</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe zeigt die Menge an entnommenem Frischwasser im Verhältnis zu den gesamten erneuerbaren Wasserressourcen. Sowohl Frischwasser als auch die erneuerbaren Wasserressourcen beziehen sich dabei auf die Summe von Grund- und Oberflächenwasser. <br>Die erneuerbaren Wasserressourcen fließen in die Berechnung als Langzeitmittel der Jahre 1991 bis zum jeweiligen Berichtsjahr ein (sog. Wasserdargebot).<br>Als zusätzliche Information werden die Anteile an der gesamten Wasserentnahme der Sektoren "Land- u. Forstwirtschaft, Fischerei", "Bergbau, verarbeitendes Gewerbe, Energieversorgung und Baugewerbe" sowie aller anderen Sektoren abgebildet.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7. Juni 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Wirtschaftszweig</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Als Nenner werden die gesamten erneuerbaren Wasserressourcen verwendet - ohne Abzug des Umweltwasserbedarfs.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>Juli 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Als Nenner werden die gesamten erneuerbaren Wasserressourcen verwendet - ohne Abzug des Umweltwasserbedarfs.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>Juli 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten zu dem, der Umwelt entnommenen, Grund- und Oberflächenwasser stammen aus der Wassergesamtrechnung des Statistischen Bundesamtes.<br>Die Wassergesamtrechnung als Teil der Umweltökonomischen Gesamtrechnungen (UGR) dient schwerpunktmäßig dazu, die Wasserflüsse zwischen der Umwelt und der inländischen Wirtschaft (einschließlich privater Haushalte) sowie der ausländischen Wirtschaft übersichtlich abzubilden und zu bilanzieren.<br>Das konzeptionelle Rahmenwerk der Wassergesamtrechnung basiert auf international beziehungsweise europaweit einheitlichen Empfehlungen, insbesondere dem System of Environmental-Economic Accounting Central Framework (SEEA-CF) als internationalem statistischem Standard der Vereinten Nationen. <br>Zum Schließen definitorischer Lücken werden ergänzend weitere Empfehlungen aus dem zu einem früheren Zeitpunkt publizierten SEEA-Water und dem vom Statistischen Amt der Europäischen Union (Eurostat) publizierten Handbuch zu Physical Water Flow Accounts (PWFA) herangezogen. <br>Die Werte zu den Berichtsjahren 2011/12, 2014/15, 2017/18 und 2020/21 weisen eine geringere Genauigkeit auf, da sie auf zusätzlichen Schätzungen basieren. Hintergrund ist, dass zu diesen Berichtsjahren keine Angaben der amtlichen Wasserstatistik vorliegen.<br><br>Die Daten zu den gesamten erneuerbaren Wasserressourcen (Wasserdargebot) stammen von der Bundesanstalt für Gewässerkunde (BfG). Das Wasserdargebot gibt an, welche Mengen an Grund- und Oberflächenwasser potentiell genutzt werden können. Grundlage ist zum einen die gebietsbürtige (interne) Wasserressource, die sich aus der Wasserbilanz ergibt, das heißt aus der Differenz von Niederschlag und Evapotranspiration (Verdunstung von Boden und Pflanzendecke). Zum anderen addieren sich die Zuflüsse aus den Nachbarländern, die aus den Abflüssen grenznaher Pegel bestimmt werden, zu der internen Wasserressource.<br><br>Das Verhältnis von entnommenem Frischwasser zu den erneuerbaren Wasserressourcen wird zur Beurteilung des Grades an Wasserstress verwendet. Einem Verhältnis von unter 20 bis 25 % wird als "keinem Stress" gewertet.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten zu dem, der Umwelt entnommenen, Grund- und Oberflächenwasser stammen aus der Wassergesamtrechnung des Statistischen Bundesamtes.<br>Die Wassergesamtrechnung als Teil der Umweltökonomischen Gesamtrechnungen (UGR) dient schwerpunktmäßig dazu, die Wasserflüsse zwischen der Umwelt und der inländischen Wirtschaft (einschließlich privater Haushalte) sowie der ausländischen Wirtschaft übersichtlich abzubilden und zu bilanzieren.<br>Das konzeptionelle Rahmenwerk der Wassergesamtrechnung basiert auf international beziehungsweise europaweit einheitlichen Empfehlungen, insbesondere dem System of Environmental-Economic Accounting Central Framework (SEEA-CF) als internationalem statistischem Standard der Vereinten Nationen. <br>Zum Schließen definitorischer Lücken werden ergänzend weitere Empfehlungen aus dem zu einem früheren Zeitpunkt publizierten SEEA-Water und dem vom Statistischen Amt der Europäischen Union (Eurostat) publizierten Handbuch zu Physical Water Flow Accounts (PWFA) herangezogen. <br>Die Werte zu den Berichtsjahren 2011/12, 2014/15, 2017/18 und 2020/21 weisen eine geringere Genauigkeit auf, da sie auf zusätzlichen Schätzungen basieren. Hintergrund ist, dass zu diesen Berichtsjahren keine Angaben der amtlichen Wasserstatistik vorliegen.<br><br>Die Daten zu den gesamten erneuerbaren Wasserressourcen (Wasserdargebot) stammen von der Bundesanstalt für Gewässerkunde (BfG). Das Wasserdargebot gibt an, welche Mengen an Grund- und Oberflächenwasser potentiell genutzt werden können. Grundlage ist zum einen die gebietsbürtige (interne) Wasserressource, die sich aus der Wasserbilanz ergibt, das heißt aus der Differenz von Niederschlag und Evapotranspiration (Verdunstung von Boden und Pflanzendecke). Zum anderen addieren sich die Zuflüsse aus den Nachbarländern, die aus den Abflüssen grenznaher Pegel bestimmt werden, zu der internen Wasserressource.<br><br>Das Verhältnis von entnommenem Frischwasser zu den erneuerbaren Wasserressourcen wird zur Beurteilung des Grades an Wasserstress verwendet. Einem Verhältnis von unter 20 bis 25 % wird als "keinem Stress" gewertet.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr_wassergesamtrechnung.html" target="_blank">Qualitätsbericht: Umweltökonomische Gesamtrechnungen: Wassergesamtrechnung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr_wassergesamtrechnung.html" target="_blank">Qualitätsbericht: Umweltökonomische Gesamtrechnungen: Wassergesamtrechnung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 18 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>9. März 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 18 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>9. März 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1363,6 +1375,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2996,12 +3012,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -901,101 +901,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>1) Regulatorische Verschuldungsquote</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe gibt das Verhältnis zwischen den regulatorischen Eigenmitteln und den anrechnungspflichtigen Positionen gemäß Grundsatz I (Eigenmittel) der Institute an.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>22. Januar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe gibt das Verhältnis zwischen den regulatorischen Eigenmitteln und den anrechnungspflichtigen Positionen gemäß Grundsatz I (Eigenmittel) der Institute an.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>22. Januar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>September 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>September 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Die Zeitreihe gibt das Verhältnis zwischen den regulatorischen Eigenmitteln und den anrechnungspflichtigen Positionen gemäß Grundsatz I (Eigenmittel) der Institute an. Sie wird auf der Basis von Einzelinstitutsangaben der zum Grundsatz I gemäß § 10 Kreditwesengesetz (KWG) meldepflichtigen Kreditinstitute berechnet. Hierzu werden die haftenden Eigenmittel ins Verhältnis zu allen nach Grundsatz I anrechnungspflichtigen Risikopositionen gesetzt. Abweichungen zur IWF-Systematik resultieren aus der nationalen Abgrenzung der Eigenmittel und der Risikogewichtungen sowie aus dem Konsolidierungskreis, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Die Zeitreihe gibt das Verhältnis zwischen den regulatorischen Eigenmitteln und den anrechnungspflichtigen Positionen gemäß Grundsatz I (Eigenmittel) der Institute an. Sie wird auf der Basis von Einzelinstitutsangaben der zum Grundsatz I gemäß § 10 Kreditwesengesetz (KWG) meldepflichtigen Kreditinstitute berechnet. Hierzu werden die haftenden Eigenmittel ins Verhältnis zu allen nach Grundsatz I anrechnungspflichtigen Risikopositionen gesetzt. Abweichungen zur IWF-Systematik resultieren aus der nationalen Abgrenzung der Eigenmittel und der Risikogewichtungen sowie aus dem Konsolidierungskreis, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>17. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>17. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1005,101 +1017,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>2) Relation zwischen regulatorischem Kernkapital (Tier 1) und anrechnungspflichtigen Positionen</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe gibt das Verhältnis zwischen dem regulatorischen Kernkapital und den anrechnungspflichtigen Positionen gemäß Grundsatz I der Institute an.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>22. Januar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe gibt das Verhältnis zwischen dem regulatorischen Kernkapital und den anrechnungspflichtigen Positionen gemäß Grundsatz I der Institute an.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>22. Januar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>September 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>September 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Die Zeitreihe gibt das Verhältnis zwischen dem regulatorischen Kernkapital und den anrechnungspflichtigen Positionen gemäß Grundsatz I der Institute an. Für die Ermittlung werden Einzelinstitutsangaben der zum Grundsatz I gemäß § 10 Kreditwesengesetz (KWG) meldepflichtigen Kreditinstitute herangezogen. Das regulatorische Kernkapital wird dabei ins Verhältnis zu allen anrechnungspflichtigen Risikopositionen gesetzt. Abweichungen zur IWF-Systematik ergeben sich in Bezug auf die nationale Abgrenzung des Kernkapitals und der Risikogewichtungen sowie in Bezug auf den Konsolidierungskreis, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Die Zeitreihe gibt das Verhältnis zwischen dem regulatorischen Kernkapital und den anrechnungspflichtigen Positionen gemäß Grundsatz I der Institute an. Für die Ermittlung werden Einzelinstitutsangaben der zum Grundsatz I gemäß § 10 Kreditwesengesetz (KWG) meldepflichtigen Kreditinstitute herangezogen. Das regulatorische Kernkapital wird dabei ins Verhältnis zu allen anrechnungspflichtigen Risikopositionen gesetzt. Abweichungen zur IWF-Systematik ergeben sich in Bezug auf die nationale Abgrenzung des Kernkapitals und der Risikogewichtungen sowie in Bezug auf den Konsolidierungskreis, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>2. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>2. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1109,101 +1133,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>3) Relation zwischen notleidenden Krediten (abzüglich Risikovorsorge) und bilanziellem Eigenkapital</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Kredite mit Einzelwertberichtungsbedarf auf Nettobasis (abzüglich Risikovorsorge) in Relation zum bilanziellen Eigenkapital der Institute dar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>22. Januar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Kredite mit Einzelwertberichtungsbedarf auf Nettobasis (abzüglich Risikovorsorge) in Relation zum bilanziellen Eigenkapital der Institute dar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>22. Januar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>September 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>September 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Für die Darstellung der Zeitreihe werden die Kredite mit Einzelwertberichtungsbedarf auf Nettobasis (abzüglich Risikovorsorge) in Beziehung zum bilanziellen Eigenkapital der Institute gesetzt. Sie entspricht dem Wert der Kundenkredite (Buchforderungen und Wechselkredite gemäß § 15 der Kreditinstituts-Rechnungslegungsverordnung (RechKredV) sowie Haftungskredite gemäß § 26 RechKredV) mit Einzelwertberichtungsbedarf nach Abzug der Wertberichtigungen im Verhältnis zum bilanziellen Eigenkapital.<br><br>Es ist zu beachten, dass es in Deutschland keine Definition der „nonperforming loans“ (NPL) gibt. Daher wird hier für den IWF auf die Kategorie der wertberichtigten Kredite nach der Prüfungsberichtsverordnung abgestellt. Weitere Abweichungen zur IWF-Systematik ergeben sich aufgrund nationaler Rechnungslegungsvorschriften und des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Für die Darstellung der Zeitreihe werden die Kredite mit Einzelwertberichtungsbedarf auf Nettobasis (abzüglich Risikovorsorge) in Beziehung zum bilanziellen Eigenkapital der Institute gesetzt. Sie entspricht dem Wert der Kundenkredite (Buchforderungen und Wechselkredite gemäß § 15 der Kreditinstituts-Rechnungslegungsverordnung (RechKredV) sowie Haftungskredite gemäß § 26 RechKredV) mit Einzelwertberichtungsbedarf nach Abzug der Wertberichtigungen im Verhältnis zum bilanziellen Eigenkapital.<br><br>Es ist zu beachten, dass es in Deutschland keine Definition der „nonperforming loans“ (NPL) gibt. Daher wird hier für den IWF auf die Kategorie der wertberichtigten Kredite nach der Prüfungsberichtsverordnung abgestellt. Weitere Abweichungen zur IWF-Systematik ergeben sich aufgrund nationaler Rechnungslegungsvorschriften und des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>2. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>2. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1213,101 +1249,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>4) Anteil der notleidenden Kredite an den Bruttokrediten insgesamt</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Kundenkredite mit Einzelwertberichtigungsbedarf ins Verhältnis zu den gesamten Bruttokundenkrediten der Institute.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>22. Januar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Kundenkredite mit Einzelwertberichtigungsbedarf ins Verhältnis zu den gesamten Bruttokundenkrediten der Institute.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>22. Januar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>September 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>September 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Die Zeitreihe stellt die Kundenkredite mit Einzelwertberichtigungsbedarf ins Verhältnis zu den gesamten Bruttokundenkrediten der Institute. Für die Darstellung werden die „nonperforming loans“ (NPL), die nach nationaler Definition auf Basis der Kredite mit Einzelwertberichtigungsbedarf des Kundenkreditvolumens (Buchforderungen und Wechselkredite gemäß § 15 der Kreditinstituts-Rechnungslegungsverordnung (RechKredV) sowie Haftungskredite gemäß § 26 RechKredV) ermittelt werden, zum gesamten Kundenkreditvolumen in Beziehung gesetzt. Forderungen gegenüber Kreditinstituten sind nicht enthalten. Weitere Abweichungen zur IWF-Systematik ergeben sich aufgrund nationaler Rechnungslegungsvorschriften und des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Die Zeitreihe stellt die Kundenkredite mit Einzelwertberichtigungsbedarf ins Verhältnis zu den gesamten Bruttokundenkrediten der Institute. Für die Darstellung werden die „nonperforming loans“ (NPL), die nach nationaler Definition auf Basis der Kredite mit Einzelwertberichtigungsbedarf des Kundenkreditvolumens (Buchforderungen und Wechselkredite gemäß § 15 der Kreditinstituts-Rechnungslegungsverordnung (RechKredV) sowie Haftungskredite gemäß § 26 RechKredV) ermittelt werden, zum gesamten Kundenkreditvolumen in Beziehung gesetzt. Forderungen gegenüber Kreditinstituten sind nicht enthalten. Weitere Abweichungen zur IWF-Systematik ergeben sich aufgrund nationaler Rechnungslegungsvorschriften und des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>2. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>2. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1317,101 +1365,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>5) Gesamtkapitalrentabilität</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt zu Vergleichszwecken die Kapitalrendite zur Beurteilung der Ertragslage innerhalb einer Rechnungsperiode im Verhältnis zum Gesamtkapital dar. Die Zeitreihe wird als Gewinn vor Steuern im Verhältnis zur durchschnittlichen Bilanzsumme der inländischen monetären Finanzinstitute berechnet. Der Jahresüberschuss basiert auf einer sekundärstatistischen Analyse der Gewinn- und Verlustrechnung der Banken (Jahresabschlussdaten); Die durchschnittliche Bilanzsumme wird auf Basis der monatlichen Bilanzstatistik der Banken ermittelt.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>22. Januar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt zu Vergleichszwecken die Kapitalrendite zur Beurteilung der Ertragslage innerhalb einer Rechnungsperiode im Verhältnis zum Gesamtkapital dar. Die Zeitreihe wird als Gewinn vor Steuern im Verhältnis zur durchschnittlichen Bilanzsumme der inländischen monetären Finanzinstitute berechnet. Der Jahresüberschuss basiert auf einer sekundärstatistischen Analyse der Gewinn- und Verlustrechnung der Banken (Jahresabschlussdaten); Die durchschnittliche Bilanzsumme wird auf Basis der monatlichen Bilanzstatistik der Banken ermittelt.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>22. Januar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>September 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>September 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Anhand der Gesamtkapitalrentabilität wird die Ertragslage innerhalb einer Rechnungsperiode zu Vergleichszwecken in Bezug auf das Gesamtkapital beurteilt. Die Zeitreihe errechnet sich aus dem Jahresüberschuss vor Steuern in Relation zur durchschnittlichen Bilanzsumme der inländischen monetären Finanzinstitute (MFI). Der Jahresüberschuss basiert auf einer sekundärstatistischen Auswertung der Gewinn- und Verlustrechnung der Banken (Jahresabschlussdaten); die durchschnittliche Bilanzsumme wird auf der Grundlage der monatlichen Bilanzstatistik der Banken errechnet. Abweichungen zur IWF-Systematik ergeben sich aufgrund des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Anhand der Gesamtkapitalrentabilität wird die Ertragslage innerhalb einer Rechnungsperiode zu Vergleichszwecken in Bezug auf das Gesamtkapital beurteilt. Die Zeitreihe errechnet sich aus dem Jahresüberschuss vor Steuern in Relation zur durchschnittlichen Bilanzsumme der inländischen monetären Finanzinstitute (MFI). Der Jahresüberschuss basiert auf einer sekundärstatistischen Auswertung der Gewinn- und Verlustrechnung der Banken (Jahresabschlussdaten); die durchschnittliche Bilanzsumme wird auf der Grundlage der monatlichen Bilanzstatistik der Banken errechnet. Abweichungen zur IWF-Systematik ergeben sich aufgrund des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>2. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>2. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1421,101 +1481,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>6) Relation zwischen liquiden Aktiva und kurzfristigen Verbindlichkeiten</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Relation zwischen den bankenaufsichtlich definierten liquiden Aktiva und den kurzfristigen Verbindlichkeiten der Institute dar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>22. Januar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Relation zwischen den bankenaufsichtlich definierten liquiden Aktiva und den kurzfristigen Verbindlichkeiten der Institute dar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>22. Januar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>September 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>September 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Für die Zeitreihe werden die bankenaufsichtlich definierten liquiden Aktiva den kurzfristigen Verbindlichkeiten der Institute gegenübergestellt. Bei der Berechnung werden die Meldungen der Kreditinstitute zum Grundsatz II gemäß § 11 Kreditwesengesetz (KWG) zugrunde gelegt. Alle Zahlungsmittel werden dabei den Zahlungsverpflichtungen bei Restlaufzeiten von drei Monaten oder kürzer gegenübergestellt. Abweichungen zur IWF-Systematik ergeben sich aufgrund fehlender sektorinterner Bereinigung und des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Für die Zeitreihe werden die bankenaufsichtlich definierten liquiden Aktiva den kurzfristigen Verbindlichkeiten der Institute gegenübergestellt. Bei der Berechnung werden die Meldungen der Kreditinstitute zum Grundsatz II gemäß § 11 Kreditwesengesetz (KWG) zugrunde gelegt. Alle Zahlungsmittel werden dabei den Zahlungsverpflichtungen bei Restlaufzeiten von drei Monaten oder kürzer gegenübergestellt. Abweichungen zur IWF-Systematik ergeben sich aufgrund fehlender sektorinterner Bereinigung und des Konsolidierungskreises, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>2. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>2. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1525,101 +1597,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>7) Relation zwischen offener Fremdwährungsposition und regulatorischen Eigenmitteln</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Relation zwischen bankenaufsichtlich definierten offenen Fremdwährungspositionen und regulatorischen Eigenmitteln der Institute dar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>22. Januar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Relation zwischen bankenaufsichtlich definierten offenen Fremdwährungspositionen und regulatorischen Eigenmitteln der Institute dar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>22. Januar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>September 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-05-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie ist eine der sieben Subindikatoren.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>September 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Für die Zeitreihe wird das Verhältnis der bankenaufsichtlich definierten offenen Fremdwährungspositionen zu den regulatorischen Eigenmitteln der Institute berechnet. Grundlage sind Einzelinstitutsmeldungen zum Grundsatz I. Der währungsbezogenen Nettogesamtposition der Kreditinstitute werden deren haftende Eigenmittel gegenübergestellt. Abweichungen zur IWF-Systematik ergeben sich durch eine eingeschränkte Institutsabdeckung bezogen auf die Einreichungspflicht zum Grundsatz I, die Abgrenzung des regulatorischen Kapitals, die Identifizierbarkeit der Nettopositionen von Risikomodellen sowie den Konsolidierungskreis, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Datengrundlage für die Indikatoren zur Finanzstabilität (Financial Soundness Indicators, FSI) basiert ausschließlich auf den europäisch harmonisierten COREP- und FINREP-Daten. Die Europäische Bankenaufsichtsbehörde (European Banking Authority, EBA) hat hierzu einen Mapping Guide entwickelt, der die Zuordnung zwischen dem ITS-Meldewesen und den FSI-Indikatoren beschreibt. Die Umsetzung erfolgt entsprechend den harmonisierten Vorgaben der EBA, auch wenn es sich um eine nationale Datenmeldung an den Internationalen Währungsfonds (IWF) handelt. Dies dient unter anderem der Sicherstellung einer einheitlichen Vorgehensweise und der Vergleichbarkeit zwischen den EU-Mitgliedstaaten.<br><br>Für die Zeitreihe wird das Verhältnis der bankenaufsichtlich definierten offenen Fremdwährungspositionen zu den regulatorischen Eigenmitteln der Institute berechnet. Grundlage sind Einzelinstitutsmeldungen zum Grundsatz I. Der währungsbezogenen Nettogesamtposition der Kreditinstitute werden deren haftende Eigenmittel gegenübergestellt. Abweichungen zur IWF-Systematik ergeben sich durch eine eingeschränkte Institutsabdeckung bezogen auf die Einreichungspflicht zum Grundsatz I, die Abgrenzung des regulatorischen Kapitals, die Identifizierbarkeit der Nettopositionen von Risikomodellen sowie den Konsolidierungskreis, der das Gesamtinstitut (einschließlich Auslandsfilialen), nicht aber die Auslandstöchter umfasst.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/de/statistiken/indikatorensaetze/financial-soundness-indicators/methodische-erlaeuterungen-zu-den-indikatoren-772824" target="_blank">Methodische Erläuterungen zu den Indikatoren <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>2. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>2. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1689,6 +1773,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -3041,12 +3129,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

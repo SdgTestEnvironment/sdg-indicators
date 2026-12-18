@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -916,103 +916,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Verhältnis der Flächennutzungsrate zur Bevölkerungsentwicklung</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe misst das Verhältnis von Landnutzung und Bevölkerungsentwicklung. <br>Die Flächennutzung, die die Entwicklung des Siedlungs- und Verkehrsraumes abbildet, umfasst die Nutzungsarten Gebäude und Freiflächen, Gewerbe-/Industrieflächen (außer Bergbau), Verkehrsflächen, Erholungsflächen und Friedhöfe. Dieser Indikator konzentriert sich nicht auf versiegelte Flächen, sondern erfasst auch unbebaute und unversiegelte Flächen wie Gärten, Hofflächen und Landschaftsgestaltung rund um Verkehrsinfrastruktur sowie Freiflächen wie Parks und Grünanlagen, Kleingärten, Gartenlandschaften innerhalb von Städten und Dörfern, Sport- und Freizeitanlagen, Campingplätze sowie Friedhöfe.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7. Juli 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Darstellung</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe misst das Verhältnis von Landnutzung und Bevölkerungsentwicklung. <br>Die Flächennutzung, die die Entwicklung des Siedlungs- und Verkehrsraumes abbildet, umfasst die Nutzungsarten Gebäude und Freiflächen, Gewerbe-/Industrieflächen (außer Bergbau), Verkehrsflächen, Erholungsflächen und Friedhöfe. Dieser Indikator konzentriert sich nicht auf versiegelte Flächen, sondern erfasst auch unbebaute und unversiegelte Flächen wie Gärten, Hofflächen und Landschaftsgestaltung rund um Verkehrsinfrastruktur sowie Freiflächen wie Parks und Grünanlagen, Kleingärten, Gartenlandschaften innerhalb von Städten und Dörfern, Sport- und Freizeitanlagen, Campingplätze sowie Friedhöfe.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7. Juli 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Darstellung</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie gibt Auskunft über das Verhältnis von Flächennutzungsrate zur Bevölkerungswachstumsrate für das gesamte Land und nicht nur für städtische Gebiete.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie gibt Auskunft über das Verhältnis von Flächennutzungsrate zur Bevölkerungswachstumsrate für das gesamte Land und nicht nur für städtische Gebiete.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Siedlungs- und Verkehrsfläche ergibt sich aus der Flächenerhebung des Statistischen Bundesamtes, die die Fläche nach der Bodenbedeckung bzw. Bodennutzung kategorisiert. Die Hauptkategorien sind Siedlungs-, Verkehrs-, Vegetations- und Wasserflächen, die weiter in verschiedene Unterkategorien unterteilt werden. Die Flächenerhebung als Gesamtberechnung basiert auf Verwaltungsdaten des Amtlichen Liegenschaftskatasters der Länder. <br>Bis 2015 wurden die Daten aus den Automatisierten Liegenschaftsbüchern (ALB) abgeleitet. Seit 2016 wird das Amtliche Liegenschaftskataster-Informationssystem (ALKIS) bundesweit in allen Bundesländern eingesetzt. Mit dieser semantischen Umstellung wurde auch ein neuer Flächennutzungsartenkatalog angewendet. Daher sind die Ergebnisse ab 2016 nur eingeschränkt mit den Vorjahren vergleichbar.<br><br>Die Bevölkerungsdaten stammen aus den interzensualen Bevölkerungsfortschreibungen, deren Grundlage der letzte Zensus aus dem Jahr 2011 ist. Die Bevölkerungsdaten werden anhand der statistischen Ergebnisse der natürlichen Bevölkerungsentwicklung (Geburten, Sterbefälle) und der Wanderungen fortgeschrieben. Für das Jahr 2010 wurde die Bevölkerung anhand der Volkszählung 2011 und der Wanderungs-, Geburten- und Sterbestatistiken rückwärts berechnet.<br><br>Durch die Berechnungsweise ergeben sich z.T. starke Ausreißer in den Daten, wenn beispielsweise der Divisor Werte nahe Null annimmt. Diese Werte werden hier nicht dargestellt. Um jährliche Schwankungen in den Daten zu glätten wird die Zeitreihe zusätzlich als gleitender Vierjahresdurchschnitt dargestellt. Dieser berechnet sich dabei aus den jeweiligen Durchschnittswerten von Dividend und Divisor und nicht als Durchschnittswert des Quotienten.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Siedlungs- und Verkehrsfläche ergibt sich aus der Flächenerhebung des Statistischen Bundesamtes, die die Fläche nach der Bodenbedeckung bzw. Bodennutzung kategorisiert. Die Hauptkategorien sind Siedlungs-, Verkehrs-, Vegetations- und Wasserflächen, die weiter in verschiedene Unterkategorien unterteilt werden. Die Flächenerhebung als Gesamtberechnung basiert auf Verwaltungsdaten des Amtlichen Liegenschaftskatasters der Länder. <br>Bis 2015 wurden die Daten aus den Automatisierten Liegenschaftsbüchern (ALB) abgeleitet. Seit 2016 wird das Amtliche Liegenschaftskataster-Informationssystem (ALKIS) bundesweit in allen Bundesländern eingesetzt. Mit dieser semantischen Umstellung wurde auch ein neuer Flächennutzungsartenkatalog angewendet. Daher sind die Ergebnisse ab 2016 nur eingeschränkt mit den Vorjahren vergleichbar.<br><br>Die Bevölkerungsdaten stammen aus den interzensualen Bevölkerungsfortschreibungen, deren Grundlage der letzte Zensus aus dem Jahr 2011 ist. Die Bevölkerungsdaten werden anhand der statistischen Ergebnisse der natürlichen Bevölkerungsentwicklung (Geburten, Sterbefälle) und der Wanderungen fortgeschrieben. Für das Jahr 2010 wurde die Bevölkerung anhand der Volkszählung 2011 und der Wanderungs-, Geburten- und Sterbestatistiken rückwärts berechnet.<br><br>Durch die Berechnungsweise ergeben sich z.T. starke Ausreißer in den Daten, wenn beispielsweise der Divisor Werte nahe Null annimmt. Diese Werte werden hier nicht dargestellt. Um jährliche Schwankungen in den Daten zu glätten wird die Zeitreihe zusätzlich als gleitender Vierjahresdurchschnitt dargestellt. Dieser berechnet sich dabei aus den jeweiligen Durchschnittswerten von Dividend und Divisor und nicht als Durchschnittswert des Quotienten.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Bevölkerungsfortschreibung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Bevölkerungsfortschreibung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Flächennutzungsrate: t + 11 Monate; <br>Bevölkerungsentwicklung: t + 8 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>24. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Flächennutzungsrate: t + 11 Monate; <br>Bevölkerungsentwicklung: t + 8 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>24. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1022,103 +1034,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Verhältnis der Siedlungs- und Verkehrsfläche zur Bevölkerung</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe misst das Verhältnis der für Siedlung und Verkehr genutzten Fläche zur Bevölkerung, genauer gesagt die Anzahl der Quadratkilometer Siedlungs- und Verkehrsfläche pro Einwohner. Die Siedlungs- und Verkehrsfläche ist nicht mit der versiegelten Fläche zu vergleichen, da sie auch unbebaute und unversiegelte Flächen z.B. für Sport oder Erholung umfasst.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7. Juli 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Darstellung</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe misst das Verhältnis der für Siedlung und Verkehr genutzten Fläche zur Bevölkerung, genauer gesagt die Anzahl der Quadratkilometer Siedlungs- und Verkehrsfläche pro Einwohner. Die Siedlungs- und Verkehrsfläche ist nicht mit der versiegelten Fläche zu vergleichen, da sie auch unbebaute und unversiegelte Flächen z.B. für Sport oder Erholung umfasst.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7. Juli 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Darstellung</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Siedlungs- und Verkehrsfläche ergibt sich aus der Flächenerhebung des Statistischen Bundesamtes, die die Fläche nach der Bodenbedeckung bzw. Bodennutzung kategorisiert. Die Hauptkategorien sind Siedlungs-, Verkehrs-, Vegetations- und Wasserflächen, die weiter in verschiedene Unterkategorien unterteilt werden. Die Flächenerhebung als Gesamtberechnung basiert auf Verwaltungsdaten des Amtlichen Liegenschaftskatasters der Länder. <br>Bis 2015 wurden die Daten aus den Automatisierten Liegenschaftsbüchern (ALB) abgeleitet. Seit 2016 wird das Amtliche Liegenschaftskataster-Informationssystem (ALKIS) bundesweit in allen Bundesländern eingesetzt. Mit dieser semantischen Umstellung wurde auch ein neuer Flächennutzungsartenkatalog angewendet. Daher sind die Ergebnisse ab 2016 nur eingeschränkt mit den Vorjahren vergleichbar.<br><br>Die Bevölkerungsdaten stammen aus den interzensualen Bevölkerungsfortschreibungen, deren Grundlage der letzte Zensus aus dem Jahr 2011 ist. Die Bevölkerungsdaten werden anhand der statistischen Ergebnisse der natürlichen Bevölkerungsentwicklung (Geburten, Sterbefälle) und der Wanderungen fortgeschrieben. Für das Jahr 2010 wurde die Bevölkerung anhand der Volkszählung 2011 und der Wanderungs-, Geburten- und Sterbestatistiken rückwärts berechnet.<br><br>Durch die Berechnungsweise ergeben sich z.T. starke Ausreißer in den Daten, wenn beispielsweise der Divisor Werte nahe Null annimmt. Diese Werte werden hier nicht dargestellt. Um jährliche Schwankungen in den Daten zu glätten wird die Zeitreihe zusätzlich als gleitender Vierjahresdurchschnitt dargestellt. Dieser berechnet sich dabei aus den jeweiligen Durchschnittswerten von Dividend und Divisor und nicht als Durchschnittswert des Quotienten.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Siedlungs- und Verkehrsfläche ergibt sich aus der Flächenerhebung des Statistischen Bundesamtes, die die Fläche nach der Bodenbedeckung bzw. Bodennutzung kategorisiert. Die Hauptkategorien sind Siedlungs-, Verkehrs-, Vegetations- und Wasserflächen, die weiter in verschiedene Unterkategorien unterteilt werden. Die Flächenerhebung als Gesamtberechnung basiert auf Verwaltungsdaten des Amtlichen Liegenschaftskatasters der Länder. <br>Bis 2015 wurden die Daten aus den Automatisierten Liegenschaftsbüchern (ALB) abgeleitet. Seit 2016 wird das Amtliche Liegenschaftskataster-Informationssystem (ALKIS) bundesweit in allen Bundesländern eingesetzt. Mit dieser semantischen Umstellung wurde auch ein neuer Flächennutzungsartenkatalog angewendet. Daher sind die Ergebnisse ab 2016 nur eingeschränkt mit den Vorjahren vergleichbar.<br><br>Die Bevölkerungsdaten stammen aus den interzensualen Bevölkerungsfortschreibungen, deren Grundlage der letzte Zensus aus dem Jahr 2011 ist. Die Bevölkerungsdaten werden anhand der statistischen Ergebnisse der natürlichen Bevölkerungsentwicklung (Geburten, Sterbefälle) und der Wanderungen fortgeschrieben. Für das Jahr 2010 wurde die Bevölkerung anhand der Volkszählung 2011 und der Wanderungs-, Geburten- und Sterbestatistiken rückwärts berechnet.<br><br>Durch die Berechnungsweise ergeben sich z.T. starke Ausreißer in den Daten, wenn beispielsweise der Divisor Werte nahe Null annimmt. Diese Werte werden hier nicht dargestellt. Um jährliche Schwankungen in den Daten zu glätten wird die Zeitreihe zusätzlich als gleitender Vierjahresdurchschnitt dargestellt. Dieser berechnet sich dabei aus den jeweiligen Durchschnittswerten von Dividend und Divisor und nicht als Durchschnittswert des Quotienten.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Bevölkerungsfortschreibung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Bevölkerungsfortschreibung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Siedlungs- und Verkehrsfläche: t + 11 Monate; <br>Bevölkerung: t + 8 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>24. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Siedlungs- und Verkehrsfläche: t + 11 Monate; <br>Bevölkerung: t + 8 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>24. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>2015 = 100</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>2015 = 100</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1128,101 +1152,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Flächennutzungssrate</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe misst die jährliche Rate, mit der Städte Flächen für die Siedlungsnutzung in Anspruch nehmen. Zu den Siedlungsflächen zählen in diesem Zusammenhang die Flächennutzungsarten Wohnen, Gewerbe- und Industrieflächen (außer Tagebaugebiete), Verkehrsflächen, Sport-, Freizeit-, Kultur- und Erholungsflächen sowie Friedhöfe. Diese Gebiete umfassen Gebäude und zugehörige Flächen sowie Freiflächen unter den genannten Nutzungen. Die Zeitreihe konzentriert sich nicht nur auf versiegelte Flächen, sondern umfasst auch unversiegelte und direkt mit den oben genannten Flächennutzungsarten verbundene Flächen. Sie enthält auch Gärten, Hofflächen, Parks und Grünanlagen, Kleingärten oder Campingplätze.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7. Juli 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Darstellung</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe misst die jährliche Rate, mit der Städte Flächen für die Siedlungsnutzung in Anspruch nehmen. Zu den Siedlungsflächen zählen in diesem Zusammenhang die Flächennutzungsarten Wohnen, Gewerbe- und Industrieflächen (außer Tagebaugebiete), Verkehrsflächen, Sport-, Freizeit-, Kultur- und Erholungsflächen sowie Friedhöfe. Diese Gebiete umfassen Gebäude und zugehörige Flächen sowie Freiflächen unter den genannten Nutzungen. Die Zeitreihe konzentriert sich nicht nur auf versiegelte Flächen, sondern umfasst auch unversiegelte und direkt mit den oben genannten Flächennutzungsarten verbundene Flächen. Sie enthält auch Gärten, Hofflächen, Parks und Grünanlagen, Kleingärten oder Campingplätze.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7. Juli 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Darstellung</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie stellt den Zähler für die Berechnung des Verhältnisses dar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie stellt den Zähler für die Berechnung des Verhältnisses dar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Siedlungs- und Verkehrsfläche ergibt sich aus der Flächenerhebung des Statistischen Bundesamtes, die die Fläche nach der Bodenbedeckung bzw. Bodennutzung kategorisiert. Die Hauptkategorien sind Siedlungs-, Verkehrs-, Vegetations- und Wasserflächen, die weiter in verschiedene Unterkategorien unterteilt werden. Die Flächenerhebung als Gesamtberechnung basiert auf Verwaltungsdaten des Amtlichen Liegenschaftskatasters der Länder.<br><br>Bis 2015 wurden die Daten aus den Automatisierten Liegenschaftsbüchern (ALB) abgeleitet. Seit 2016 wird das Amtliche Liegenschaftskataster-Informationssystem (ALKIS) bundesweit in allen Bundesländern eingesetzt. Mit dieser semantischen Umstellung wurde auch ein neuer Flächennutzungsartenkatalog angewendet. Daher sind die Ergebnisse ab 2016 nur eingeschränkt mit den Vorjahren vergleichbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Siedlungs- und Verkehrsfläche ergibt sich aus der Flächenerhebung des Statistischen Bundesamtes, die die Fläche nach der Bodenbedeckung bzw. Bodennutzung kategorisiert. Die Hauptkategorien sind Siedlungs-, Verkehrs-, Vegetations- und Wasserflächen, die weiter in verschiedene Unterkategorien unterteilt werden. Die Flächenerhebung als Gesamtberechnung basiert auf Verwaltungsdaten des Amtlichen Liegenschaftskatasters der Länder.<br><br>Bis 2015 wurden die Daten aus den Automatisierten Liegenschaftsbüchern (ALB) abgeleitet. Seit 2016 wird das Amtliche Liegenschaftskataster-Informationssystem (ALKIS) bundesweit in allen Bundesländern eingesetzt. Mit dieser semantischen Umstellung wurde auch ein neuer Flächennutzungsartenkatalog angewendet. Daher sind die Ergebnisse ab 2016 nur eingeschränkt mit den Vorjahren vergleichbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/flaechenerhebung.pdf" target="_blank">Qualitätsbericht: Flächenerhebung nach Art der tatsächlichen Nutzung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 11 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>3. November 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 11 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>3. November 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1232,101 +1268,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Bevölkerungsentwicklung</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe misst den jährlichen Bevölkerungszuwachs in einem Deutschland.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>7. Juli 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Darstellung</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe misst den jährlichen Bevölkerungszuwachs in einem Deutschland.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>7. Juli 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Darstellung</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie stellt den Zähler für die Berechnung des Verhältnisses dar.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie stellt den Zähler für die Berechnung des Verhältnisses dar.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Bevölkerungswachstumsrate ist die Zunahme der Bevölkerung eines Landes während eines Zeitraums, in der Regel eines Jahres, ausgedrückt in Prozent der Bevölkerung zu Beginn dieses Zeitraums.<br><br>Die Bevölkerungsdaten stammen aus den interzensualen Bevölkerungsfortschreibungen, deren Grundlage die letzte Volkszählung aus dem Jahr 2011 ist. Die Bevölkerungsdaten werden anhand von statistischen Ergebnissen über die natürliche Bevölkerungsentwicklung (Geburten, Sterbefälle) und Wanderungen fortgeschrieben. Für die Berechnung der Wachstumsrate 2010 und 2011 wurde die Bevölkerung anhand der Daten der Volkszählung 2011 sowie der Wanderungs-, Geburten- und Sterbestatistiken rückwärts berechnet.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Bevölkerungswachstumsrate ist die Zunahme der Bevölkerung eines Landes während eines Zeitraums, in der Regel eines Jahres, ausgedrückt in Prozent der Bevölkerung zu Beginn dieses Zeitraums.<br><br>Die Bevölkerungsdaten stammen aus den interzensualen Bevölkerungsfortschreibungen, deren Grundlage die letzte Volkszählung aus dem Jahr 2011 ist. Die Bevölkerungsdaten werden anhand von statistischen Ergebnissen über die natürliche Bevölkerungsentwicklung (Geburten, Sterbefälle) und Wanderungen fortgeschrieben. Für die Berechnung der Wachstumsrate 2010 und 2011 wurde die Bevölkerung anhand der Daten der Volkszählung 2011 sowie der Wanderungs-, Geburten- und Sterbestatistiken rückwärts berechnet.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Mikrozensus <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Mikrozensus <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 8 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>24. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 8 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>24. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1396,6 +1444,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2431,12 +2483,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

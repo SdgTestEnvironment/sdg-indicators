@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -699,103 +699,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Area</h3></summary>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the extent of the ecosystems "Lakes and rivers permanent water area", "Wetlands" and "Artificial lakes" based on the Ecosystem Extent Account. <br><br>For lakes, the ecosystem classes "large, natural lakes" (B01.21) and "other, small lakes" (B01.29) have been taken into account. For water courses, all ecosystem classes of the ecosystem group "water courses" (B01.1) are taken into account. These inlcude "large, natural water courses" (B01.11), "large, heavily modified water courses" (B01.12), "large, artificial water courses" (B01.13) and "other, small water courses" (B01.19).<br><br>For wetlands, the ecosystem classes "Marshes" (A04.21) , "Peatbogs with active cutting" (A04.22), "Natural or renaturalized peatbogs" (A04.23) and "Natural or renaturalized fens" (A04.24) are taken into account.<br><br>For Large artificial or heavily modified lakes, the ecosystem classes "large, heavily modified lakes" (B01.22) and "large, artificial lakes" (B01.23) are considered.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>5 July 2024</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Ecosystem</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the extent of the ecosystems "Lakes and rivers permanent water area", "Wetlands" and "Artificial lakes" based on the Ecosystem Extent Account. <br><br>For lakes, the ecosystem classes "large, natural lakes" (B01.21) and "other, small lakes" (B01.29) have been taken into account. For water courses, all ecosystem classes of the ecosystem group "water courses" (B01.1) are taken into account. These inlcude "large, natural water courses" (B01.11), "large, heavily modified water courses" (B01.12), "large, artificial water courses" (B01.13) and "other, small water courses" (B01.19).<br><br>For wetlands, the ecosystem classes "Marshes" (A04.21) , "Peatbogs with active cutting" (A04.22), "Natural or renaturalized peatbogs" (A04.23) and "Natural or renaturalized fens" (A04.24) are taken into account.<br><br>For Large artificial or heavily modified lakes, the ecosystem classes "large, heavily modified lakes" (B01.22) and "large, artificial lakes" (B01.23) are considered.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>5 July 2024</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Ecosystem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>June 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>June 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>Data stems from the Ecosystem Extent Account that is part of the Environmental-Economic accounting for Germany.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>Data stems from the Ecosystem Extent Account that is part of the Environmental-Economic accounting for Germany.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/methods-ecosystem-extent-account.pdf?__blob=publicationFile" target="_blank">Methods of the Ecosystem Extent Account <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/national-ecosystem-classification-5852206219004.pdf" target="_blank">National Ecosystem Classification for Germany <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/methods-ecosystem-extent-account.pdf?__blob=publicationFile" target="_blank">Methods of the Ecosystem Extent Account <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/national-ecosystem-classification-5852206219004.pdf" target="_blank">National Ecosystem Classification for Germany <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 14 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Every 3 years</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>21 November 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 14 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Every 3 years</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>21 November 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>km²</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>km²</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -805,103 +817,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Area as a proportion of total land area</h3></summary>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the extent of the ecosystems "Lakes and rivers permanent water area", "Wetlands" and "Artificial lakes" as a proportion of total land area based on the Ecosystem Extent Account. <br><br>For lakes, the ecosystem classes "large, natural lakes" (B01.21) and "other, small lakes" (B01.29) have been taken into account. For water courses, all ecosystem classes of the ecosystem group "water courses" (B01.1) are taken into account. These inlcude "large, natural water courses" (B01.11), "large, heavily modified water courses" (B01.12), "large, artificial water courses" (B01.13) and "other, small water courses" (B01.19).<br><br>For wetlands, the ecosystem classes "Marshes" (A04.21) , "Peatbogs with active cutting" (A04.22), "Natural or renaturalized peatbogs" (A04.23) and "Natural or renaturalized fens" (A04.24) are taken into account.<br><br>For Large artificial or heavily modified lakes, the ecosystem classes "large, heavily modified lakes" (B01.22) and "large, artificial lakes" (B01.23) are considered.<br><br>For the calculation of the total land area, all terrestrial areas (included in the ecosystem division A "Terrestrial areas") and the freshwater area (included in ecosystem group B01 "Freshwater") are taken into account.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>5 July 2024</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Ecosystem</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the extent of the ecosystems "Lakes and rivers permanent water area", "Wetlands" and "Artificial lakes" as a proportion of total land area based on the Ecosystem Extent Account. <br><br>For lakes, the ecosystem classes "large, natural lakes" (B01.21) and "other, small lakes" (B01.29) have been taken into account. For water courses, all ecosystem classes of the ecosystem group "water courses" (B01.1) are taken into account. These inlcude "large, natural water courses" (B01.11), "large, heavily modified water courses" (B01.12), "large, artificial water courses" (B01.13) and "other, small water courses" (B01.19).<br><br>For wetlands, the ecosystem classes "Marshes" (A04.21) , "Peatbogs with active cutting" (A04.22), "Natural or renaturalized peatbogs" (A04.23) and "Natural or renaturalized fens" (A04.24) are taken into account.<br><br>For Large artificial or heavily modified lakes, the ecosystem classes "large, heavily modified lakes" (B01.22) and "large, artificial lakes" (B01.23) are considered.<br><br>For the calculation of the total land area, all terrestrial areas (included in the ecosystem division A "Terrestrial areas") and the freshwater area (included in ecosystem group B01 "Freshwater") are taken into account.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>5 July 2024</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Ecosystem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>June 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>June 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>Data stems from the Ecosystem Extent Account that is part of the Environmental-Economic accounting for Germany.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>Data stems from the Ecosystem Extent Account that is part of the Environmental-Economic accounting for Germany.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/methods-ecosystem-extent-account.pdf?__blob=publicationFile" target="_blank">Methods of the Ecosystem Extent Account <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/national-ecosystem-classification-5852206219004.pdf" target="_blank">National Ecosystem Classification for Germany <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/methods-ecosystem-extent-account.pdf?__blob=publicationFile" target="_blank">Methods of the Ecosystem Extent Account <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/national-ecosystem-classification-5852206219004.pdf" target="_blank">National Ecosystem Classification for Germany <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 14 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Every 3 years</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>21 November 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 14 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Every 3 years</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>21 November 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -911,103 +935,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Area change in comparison to 2015</h3></summary>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the change in the extent of "lakes and rivers", "wetlands" and "artificial lakes" based on the Ecosystem Extent Account compared to 2015.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>5 July 2024</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Ecosystem</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the change in the extent of "lakes and rivers", "wetlands" and "artificial lakes" based on the Ecosystem Extent Account compared to 2015.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>5 July 2024</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Ecosystem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is partly compliant with the UN metadata. The baseline year against which the change is measured differs from the UN metadata.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>June 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is partly compliant with the UN metadata. The baseline year against which the change is measured differs from the UN metadata.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>June 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>Data stems from the Ecosystem Extent Account that is part of the Environmental-Economic Accounting for Germany.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>Data stems from the Ecosystem Extent Account that is part of the Environmental-Economic Accounting for Germany.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/methods-ecosystem-extent-account.pdf?__blob=publicationFile" target="_blank">Methods of the Ecosystem Extent Account <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/national-ecosystem-classification-5852206219004.pdf" target="_blank">National Ecosystem Classification for Germany <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/methods-ecosystem-extent-account.pdf?__blob=publicationFile" target="_blank">Methods of the Ecosystem Extent Account <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/EN/Themes/Society-Environment/Environment/Environmental-Economic-Accounting/ecosystem-account/Methods/national-ecosystem-classification-5852206219004.pdf" target="_blank">National Ecosystem Classification for Germany <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 14 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Every 3 years</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>21 November 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 14 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Every 3 years</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>21 November 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1077,6 +1113,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -1998,12 +2038,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

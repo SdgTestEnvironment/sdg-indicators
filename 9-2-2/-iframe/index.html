@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -709,103 +709,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Daten der VGR des Statistischen Bundesamtes</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe misst den Anteil der Beschäftigten im Verarbeitenden Gewerbe an den Beschäftigten insgesamt. Das Verarbeitende Gewerbe entspricht dem Abschnitt C des nationalen Wirtschaftszweigklassifikation, Ausgabe 2008 (WZ 2008). Das WZ 2008 ist konform mit der europäischen Klassifikation (NACE Rev. 2) und der internationalen Klassifikation (ISIC Rev. 4).</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>19. Mai 2022</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe misst den Anteil der Beschäftigten im Verarbeitenden Gewerbe an den Beschäftigten insgesamt. Das Verarbeitende Gewerbe entspricht dem Abschnitt C des nationalen Wirtschaftszweigklassifikation, Ausgabe 2008 (WZ 2008). Das WZ 2008 ist konform mit der europäischen Klassifikation (NACE Rev. 2) und der internationalen Klassifikation (ISIC Rev. 4).</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>19. Mai 2022</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Die Datenquelle ist jedoch nicht die Arbeitskräfteerhebung, sondern die Erwerbstätigenrechnung der Volkswirtschaftlichen Gesamtrechnung.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>März 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Die Datenquelle ist jedoch nicht die Arbeitskräfteerhebung, sondern die Erwerbstätigenrechnung der Volkswirtschaftlichen Gesamtrechnung.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>März 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten stammen aus den vom Statistischen Bundesamt berechneten Volkswirtschaftlichen Gesamtrechnungen. Erwerbstätige werden nach dem Arbeitskräftekonzept der Internationalen Arbeitsorganisation und nach dem Inlandskonzept definiert.<br><br>Die Daten für den Indikator beziehen sich auf die Beschäftigung zu Erwerbszwecken, d. h. auf die gegen Entgelt geleistete Arbeit, während Tätigkeiten, die nicht in erster Linie gegen Entgelt ausgeübt werden (d. h. Eigenproduktion, ehrenamtliche Arbeit und unbezahlte Praktika), nicht berücksichtigt werden.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten stammen aus den vom Statistischen Bundesamt berechneten Volkswirtschaftlichen Gesamtrechnungen. Erwerbstätige werden nach dem Arbeitskräftekonzept der Internationalen Arbeitsorganisation und nach dem Inlandskonzept definiert.<br><br>Die Daten für den Indikator beziehen sich auf die Beschäftigung zu Erwerbszwecken, d. h. auf die gegen Entgelt geleistete Arbeit, während Tätigkeiten, die nicht in erster Linie gegen Entgelt ausgeübt werden (d. h. Eigenproduktion, ehrenamtliche Arbeit und unbezahlte Praktika), nicht berücksichtigt werden.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Volkswirtschaftliche-Gesamtrechnungen/volkswirtschafliche-gesamtrechnungen.pdf" target="_blank">Qualitätsbericht: Volkswirtschaftliche Gesamtrechnungen (VGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Arbeitsmarkt/erwerbstrechnung-vgr.pdf" target="_blank">Qualitätsbericht: Erwerbstätigenrechnung (ETR) im Rahmen der Volkswirtschaftlichen Gesamtrechnung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Volkswirtschaftliche-Gesamtrechnungen/volkswirtschafliche-gesamtrechnungen.pdf" target="_blank">Qualitätsbericht: Volkswirtschaftliche Gesamtrechnungen (VGR) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Arbeitsmarkt/erwerbstrechnung-vgr.pdf" target="_blank">Qualitätsbericht: Erwerbstätigenrechnung (ETR) im Rahmen der Volkswirtschaftlichen Gesamtrechnung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 8 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>10. März 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 8 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>10. März 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -815,103 +827,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Daten der AKE des Statistischen Bundesamtes</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe misst den Anteil der Erwerbstätigen im Verarbeitenden Gewerbe an den Gesamtbeschäftigten. Das Verarbeitende Gewerbe entspricht dem Abschnitt C des nationalen Wirtschaftszweigklassifikation, Ausgabe 2008 (WZ 2008). Das WZ 2008 ist konform mit der europäischen Klassifikation (NACE Rev. 2) und der internationalen Klassifikation (ISIC Rev. 4).</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>20. März 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Geschlecht</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe misst den Anteil der Erwerbstätigen im Verarbeitenden Gewerbe an den Gesamtbeschäftigten. Das Verarbeitende Gewerbe entspricht dem Abschnitt C des nationalen Wirtschaftszweigklassifikation, Ausgabe 2008 (WZ 2008). Das WZ 2008 ist konform mit der europäischen Klassifikation (NACE Rev. 2) und der internationalen Klassifikation (ISIC Rev. 4).</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>20. März 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Geschlecht</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>März 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-09-02-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>März 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten stammen aus der Europäischen Arbeitskräfteerhebung (EU-AKE) des Statistischen Bundesamtes. Die Statistik ist in den Mikrozensus integriert und in allen EU-Mitgliedstaaten harmonisiert. Der Mikrozensus ist eine an die Haushalte gerichtete Befragung, die darauf abzielt, mit einer Stichprobe von 1 % Informationen über Bevölkerung, Arbeitsmarkt, Wohnsituation, Bildung, Gesundheit und verschiedenen Themen zur wirtschaftlichen und sozialen Lage der Haushalte umfasst. <br><br>Zur Erhebungspopulation gehören: Personen in Privathaushalten und Kollektivhaushalten am Haupt- und Nebenwohnsitz. <br><br>Nicht zur Erhebungspopulation gehören: Angehörige ausländischer Streitkräfte sowie ausländische diplomatische Vertretungen mit ihren Familienangehörigen. Personen ohne Wohnort (Obdachlose) haben keine Chance, im Mikrozensus erfasst zu werden. <br><br>Der Mikrozensus wurde 2020 neu konzipiert. Neben der bereits integrierten europäischen Arbeitskräfteerhebung (EU-AKE) sind seit 2020 auch die Statistiken der Europäischen Union über Einkommen und Lebensbedingungen (EU-SILC) in die Erhebung integriert bringt mehrere Änderungen mit sich. Diese Änderungen betreffen Anpassungen im Umfragedesign, der Reihenfolge der Fragen sowie die Einführung eines Online-Fragebogens als zusätzliches Erhebungsverfahren. Darüber hinaus wurde die entsprechende IT-Infrastruktur komplett verändert, was bei der Durchführung der Befragung zu weiteren Problemen führte. Diese Situation wurde durch die Pandemie im Jahr 2020 und die damit verbundenen sozialen Einschränkungen verschärft. Während der Corona-Krise wurden computergestützte Personeninterviews, die bisher die Haupterhebungsmethode im Mikrozensus darstellten, nahezu unmöglich. Darüber hinaus wurden Mahnschreiben weitgehend ausgesetzt. Insgesamt führen diese Faktoren zu deutlich geringeren Rücklaufquoten. Diese Probleme wurden durch statistische Modellrechnungen adressiert. Dadurch ist die Vergleichbarkeit mit den Vorjahren eingeschränkt und der übliche Detaillierungsgrad für weiterführende Analysen oder detaillierte Datenverarbeitungen eingeschränkt. Im Jahr 2021 waren die Auswirkungen jedoch bereits viel weniger stark als im Jahr 2020.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten stammen aus der Europäischen Arbeitskräfteerhebung (EU-AKE) des Statistischen Bundesamtes. Die Statistik ist in den Mikrozensus integriert und in allen EU-Mitgliedstaaten harmonisiert. Der Mikrozensus ist eine an die Haushalte gerichtete Befragung, die darauf abzielt, mit einer Stichprobe von 1 % Informationen über Bevölkerung, Arbeitsmarkt, Wohnsituation, Bildung, Gesundheit und verschiedenen Themen zur wirtschaftlichen und sozialen Lage der Haushalte umfasst. <br><br>Zur Erhebungspopulation gehören: Personen in Privathaushalten und Kollektivhaushalten am Haupt- und Nebenwohnsitz. <br><br>Nicht zur Erhebungspopulation gehören: Angehörige ausländischer Streitkräfte sowie ausländische diplomatische Vertretungen mit ihren Familienangehörigen. Personen ohne Wohnort (Obdachlose) haben keine Chance, im Mikrozensus erfasst zu werden. <br><br>Der Mikrozensus wurde 2020 neu konzipiert. Neben der bereits integrierten europäischen Arbeitskräfteerhebung (EU-AKE) sind seit 2020 auch die Statistiken der Europäischen Union über Einkommen und Lebensbedingungen (EU-SILC) in die Erhebung integriert bringt mehrere Änderungen mit sich. Diese Änderungen betreffen Anpassungen im Umfragedesign, der Reihenfolge der Fragen sowie die Einführung eines Online-Fragebogens als zusätzliches Erhebungsverfahren. Darüber hinaus wurde die entsprechende IT-Infrastruktur komplett verändert, was bei der Durchführung der Befragung zu weiteren Problemen führte. Diese Situation wurde durch die Pandemie im Jahr 2020 und die damit verbundenen sozialen Einschränkungen verschärft. Während der Corona-Krise wurden computergestützte Personeninterviews, die bisher die Haupterhebungsmethode im Mikrozensus darstellten, nahezu unmöglich. Darüber hinaus wurden Mahnschreiben weitgehend ausgesetzt. Insgesamt führen diese Faktoren zu deutlich geringeren Rücklaufquoten. Diese Probleme wurden durch statistische Modellrechnungen adressiert. Dadurch ist die Vergleichbarkeit mit den Vorjahren eingeschränkt und der übliche Detaillierungsgrad für weiterführende Analysen oder detaillierte Datenverarbeitungen eingeschränkt. Im Jahr 2021 waren die Auswirkungen jedoch bereits viel weniger stark als im Jahr 2020.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Arbeitsmarkt/arbeitsmarkt-ilo.pdf" target="_blank">Qualitätsbericht: Monatliche Erwerbslosenstatistik nach dem ILO-Konzept <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Erwerbstaetigkeit/Methoden/Erlaeuterungen/2025-erlaeuterungen-etr-zum-mz.html" target="_blank">Abweichungen zwischen Erwerbstätigenrechnung und Mikrozensus bei der Zahl der Erwerbstätigen <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Arbeitsmarkt/arbeitsmarkt-ilo.pdf" target="_blank">Qualitätsbericht: Monatliche Erwerbslosenstatistik nach dem ILO-Konzept <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Erwerbstaetigkeit/Methoden/Erlaeuterungen/2025-erlaeuterungen-etr-zum-mz.html" target="_blank">Abweichungen zwischen Erwerbstätigenrechnung und Mikrozensus bei der Zahl der Erwerbstätigen <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 4 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>22. Juli 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 4 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>22. Juli 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -981,6 +1005,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2248,12 +2276,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -793,111 +793,123 @@ data-event-label="Change to Sources tab"
     <h3>Alcohol consumption</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series shows per capita alcohol consumption among the population aged 15 and over, expressed in litres of pure alcohol per capita. Total consumption comprises the consumption of beer, sparkling wine, wine, intermediate products, spirits and alcopops.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>23 January 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series shows per capita alcohol consumption among the population aged 15 and over, expressed in litres of pure alcohol per capita. Total consumption comprises the consumption of beer, sparkling wine, wine, intermediate products, spirits and alcopops.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>23 January 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-05-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-05-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>March 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-05-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-05-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>March 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data for the indicator is calculated by the Deutsche Hauptstelle für Suchtfragen (DHS). Information on the consumption of beer, sparkling wine, spirits, intermediate products and alcopops is based on tax statistics from the Federal Statistical Office. The data on wine consumption comes from the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH) and is based on foreign trade statistics and agricultural statistics on wine from the Federal Statistical Office.<br><br><br>Regarding the individual types of beverages:<br>● Beer: Beer consumption also includes beer provided free of charge to brewery employees. Non-alcoholic beer and malt beverages are not included. An average alcohol content of 5 % vol. is assumed for the calculation of alcohol consumption.<br>● Sparkling wine: No data from the sparkling wine and intermediate product tax statistics are available for the 2010 reporting year. Therefore, the average value from 2009 and 2011 is used for 2010. An average alcohol content of 12 % vol. is assumed for the calculation of alcohol consumption.<br>● Wine: Wines intended for distilleries or vinegar production are excluded from wine consumption. Consumption is recorded over the so-called wine year (August to July). The larger part of the wine year is used as a basis for the respective reporting year (1 January to 31 July = 7 months). Example: The wine year 2023/2024 corresponds to consumption for the year 2024. An average alcohol content of 12 % vol. is assumed for the calculation of alcohol consumption.<br>● Intermediate products: The intermediate product statistics distinguish between products with an average alcohol content of less than 15 % vol. and more than 15 % vol. As no more precise data is available, an alcohol content of 10 % vol. is assumed for products below 15 % and an alcohol content of 20 % vol. for products above 15 %.<br>● Spirits: Alcohol consumption for spirits is taken directly from alcohol tax statistics.<br>● Alcopops: No quantity data is available for alcopops in the tax statistics. Consumption is calculated on the basis of the taxes paid on the quantity of alcohol consumed (5,550 euro per hectolitre of pure alcohol).<br><br>Total alcohol consumption is also adjusted for so-called unregistered consumption. This includes alcohol that is not taxed and is consumed outside the state control system, including, for example, home-brewed or informally produced alcohol (legal or illegal), smuggled alcohol, substitute alcohol (not intended for human consumption) and alcohol purchased across borders, which is recorded in another jurisdiction. For Germany, the share of unregistered consumption in 2021 was estimated at 3.8 % in an international survey.<br><br><br>In addition, alcohol consumption is adjusted for the amount of alcohol consumed by German tourists abroad and the amount consumed by foreign tourists in Germany. These so-called tourism factors are estimated annually by the World Health Organisation (WHO). For Germany, the factor is usually slightly net positive, as German tourists consume more alcohol abroad than foreign tourists consume in Germany.<br><br><br>The population data is based on the population update, which is based on the 2022 census. It is updated taking into account statistical results on natural population change (births, deaths) and migration.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data for the indicator is calculated by the Deutsche Hauptstelle für Suchtfragen (DHS). Information on the consumption of beer, sparkling wine, spirits, intermediate products and alcopops is based on tax statistics from the Federal Statistical Office. The data on wine consumption comes from the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH) and is based on foreign trade statistics and agricultural statistics on wine from the Federal Statistical Office.<br><br><br>Regarding the individual types of beverages:<br>● Beer: Beer consumption also includes beer provided free of charge to brewery employees. Non-alcoholic beer and malt beverages are not included. An average alcohol content of 5 % vol. is assumed for the calculation of alcohol consumption.<br>● Sparkling wine: No data from the sparkling wine and intermediate product tax statistics are available for the 2010 reporting year. Therefore, the average value from 2009 and 2011 is used for 2010. An average alcohol content of 12 % vol. is assumed for the calculation of alcohol consumption.<br>● Wine: Wines intended for distilleries or vinegar production are excluded from wine consumption. Consumption is recorded over the so-called wine year (August to July). The larger part of the wine year is used as a basis for the respective reporting year (1 January to 31 July = 7 months). Example: The wine year 2023/2024 corresponds to consumption for the year 2024. An average alcohol content of 12 % vol. is assumed for the calculation of alcohol consumption.<br>● Intermediate products: The intermediate product statistics distinguish between products with an average alcohol content of less than 15 % vol. and more than 15 % vol. As no more precise data is available, an alcohol content of 10 % vol. is assumed for products below 15 % and an alcohol content of 20 % vol. for products above 15 %.<br>● Spirits: Alcohol consumption for spirits is taken directly from alcohol tax statistics.<br>● Alcopops: No quantity data is available for alcopops in the tax statistics. Consumption is calculated on the basis of the taxes paid on the quantity of alcohol consumed (5,550 euro per hectolitre of pure alcohol).<br><br>Total alcohol consumption is also adjusted for so-called unregistered consumption. This includes alcohol that is not taxed and is consumed outside the state control system, including, for example, home-brewed or informally produced alcohol (legal or illegal), smuggled alcohol, substitute alcohol (not intended for human consumption) and alcohol purchased across borders, which is recorded in another jurisdiction. For Germany, the share of unregistered consumption in 2021 was estimated at 3.8 % in an international survey.<br><br><br>In addition, alcohol consumption is adjusted for the amount of alcohol consumed by German tourists abroad and the amount consumed by foreign tourists in Germany. These so-called tourism factors are estimated annually by the World Health Organisation (WHO). For Germany, the factor is usually slightly net positive, as German tourists consume more alcohol abroad than foreign tourists consume in Germany.<br><br><br>The population data is based on the population update, which is based on the 2022 census. It is updated taking into account statistical results on natural population change (births, deaths) and migration.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://osf.io/xkv4h/files/p83x9" target="_blank">Calculation of per capita alcohol consumption (PKA): Basis for reporting by the Deutschen Hauptstelle für Suchtfragen <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Staat/Steuern/Verbrauchsteuern/_inhalt.html#sprg383062" target="_blank">Quality reports: Excise duties statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Steuern/biersteuer.pdf?" target="_blank">Quality report: Survey on beer tax / brewery industry (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Steuern/schaumweinsteuer.pdf?" target="_blank">Quality report: Sparkling wines tax and survey on provisional product tax (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Population/einfuehrung.html" target="_blank">Quality Report: Intercensal population updates <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.sciencedirect.com/science/article/pii/S0955395923000774?via%3Dihub" target="_blank">Unrecorded alcohol use <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://osf.io/xkv4h/files/p83x9" target="_blank">Calculation of per capita alcohol consumption (PKA): Basis for reporting by the Deutschen Hauptstelle für Suchtfragen <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Staat/Steuern/Verbrauchsteuern/_inhalt.html#sprg383062" target="_blank">Quality reports: Excise duties statistics (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Steuern/biersteuer.pdf?" target="_blank">Quality report: Survey on beer tax / brewery industry (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Steuern/schaumweinsteuer.pdf?" target="_blank">Quality report: Sparkling wines tax and survey on provisional product tax (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/EN/Methods/Quality/QualityReports/Population/einfuehrung.html" target="_blank">Quality Report: Intercensal population updates <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.sciencedirect.com/science/article/pii/S0955395923000774?via%3Dihub" target="_blank">Unrecorded alcohol use <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>Beer: t + 13 months; Spirits: t + 4 months; Sparkling wine and intermediate product: t + 5 months; Wine: t + max. 12 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>18 August 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>Beer: t + 13 months; Spirits: t + 4 months; Sparkling wine and intermediate product: t + 5 months; Wine: t + max. 12 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>18 August 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Litres of pure alcohol per capita</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Litres of pure alcohol per capita</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -967,6 +979,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2677,12 +2693,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

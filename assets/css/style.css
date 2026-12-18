@@ -3377,7 +3377,7 @@ h3.h3bold {
   margin-bottom: 0; }
 .national-metadata details {
   margin-bottom: 3px; }
-  .national-metadata details > h4, .national-metadata details > table {
+  .national-metadata details > .metadata-block {
     margin-left: 18px;
     width: calc(100% - 36px); }
 .national-metadata summary {
@@ -3468,7 +3468,17 @@ h3.h3bold {
       font-size: 12pt;
       margin-top: 15pt;
       margin-bottom: 5pt;
-      break-after: avoid; }
+      break-after: avoid;
+      break-inside: avoid; }
+      html.print-national-metadata #national-metadata-print h4:after {
+        content: '';
+        display: block;
+        height: 80px;
+        margin-bottom: -80px; }
+    html.print-national-metadata #national-metadata-print .metadata-block {
+      break-inside: avoid; }
+    html.print-national-metadata #national-metadata-print .metadata-block-long {
+      break-inside: auto; }
     html.print-national-metadata #national-metadata-print .metadata-content {
       width: 100%;
       margin-bottom: 0; }

@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -709,103 +709,115 @@ data-event-label="Change to Sources tab"
     <h3>(a) Branches of payment service providers and (b) ATMs of national payment service providers</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series shows the number of branch offices of institutions offering payment services to non-payment service providers (total) and the number of automated teller machines of national payment service providers, expressed per 100,000 adult population, which comprises persons aged 15 years and older (population as of 31 December of the reference year).</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>20 December 2021</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Physical access to banking services</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series shows the number of branch offices of institutions offering payment services to non-payment service providers (total) and the number of automated teller machines of national payment service providers, expressed per 100,000 adult population, which comprises persons aged 15 years and older (population as of 31 December of the reference year).</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>20 December 2021</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Physical access to banking services</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-10-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-10-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>March 2023</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-10-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-10-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>March 2023</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is derived from the payments statistics of the Deutsche Bundesbank, the central bank of Germany. The collection of payments statistics data focuses on payments by the non-payment service providers as customers of domestic payment service providers (PSP). These reports inform the analysis of payment habits and of Germany's financial structure and, in addition, are an important data source for establishing, managing and monitoring payment and securities settlement systems. The payment statistics were harmonised within the European monetary union beginning with the reporting year 2007 and are collected in Germany using a census survey of all monetary financial institutions (MFIs) with the exception of money market funds. Since reference period 2014 the reporting population has been extended by payment institutions and covers all domestic PSPs: MFIs and payments institutions. Money market funds are exempt from the requirement to report. In addition new reporting positions and a geographical break down were introduced. Owing to methodical differences with respect to the contents of reports, the results for 2014 are comparable only to a limited extent with those from previous years.<br><br>The population data comes from the intercensal population updates, the basis of which is the last census conducted in 2011. The population data is rolled forward using statistical results on natural population change (births, deaths) and migrations. For 2010, the population was calculated backwards using the 2011 census and migration, birth and death statistics.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is derived from the payments statistics of the Deutsche Bundesbank, the central bank of Germany. The collection of payments statistics data focuses on payments by the non-payment service providers as customers of domestic payment service providers (PSP). These reports inform the analysis of payment habits and of Germany's financial structure and, in addition, are an important data source for establishing, managing and monitoring payment and securities settlement systems. The payment statistics were harmonised within the European monetary union beginning with the reporting year 2007 and are collected in Germany using a census survey of all monetary financial institutions (MFIs) with the exception of money market funds. Since reference period 2014 the reporting population has been extended by payment institutions and covers all domestic PSPs: MFIs and payments institutions. Money market funds are exempt from the requirement to report. In addition new reporting positions and a geographical break down were introduced. Owing to methodical differences with respect to the contents of reports, the results for 2014 are comparable only to a limited extent with those from previous years.<br><br>The population data comes from the intercensal population updates, the basis of which is the last census conducted in 2011. The population data is rolled forward using statistical results on natural population change (births, deaths) and migrations. For 2010, the population was calculated backwards using the 2011 census and migration, birth and death statistics.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.bundesbank.de/en/statistics/banks-and-other-financial-corporations/payments-statistics" target="_blank">General guidelines on payment statistics <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Quality Report: Microcensus (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.bundesbank.de/en/statistics/banks-and-other-financial-corporations/payments-statistics" target="_blank">General guidelines on payment statistics <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Quality Report: Microcensus (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 9 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>25 September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 9 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>25 September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Per 100,000 adults</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Per 100,000 adults</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -875,6 +887,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2223,12 +2239,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

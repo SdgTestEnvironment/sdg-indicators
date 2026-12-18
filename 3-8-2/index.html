@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -901,101 +901,113 @@ data-event-label="Change to Sources tab"
     <h3>GKV-Haushalte mit hohen Ausgaben für Gesundheit im Verhältnis zu den gesamten Haushaltsausgaben</h3>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe misst den Anteil der GKV-Haushalte (GKV: Gesetzliche Krankenversicherung) deren Ausgaben für Gesundheit größer als 10 bzw. größer als 25 % der gesamten Haushaltsausgaben sind.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>18. August 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Anteil der Haushaltsausgaben für Gesundheit</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe misst den Anteil der GKV-Haushalte (GKV: Gesetzliche Krankenversicherung) deren Ausgaben für Gesundheit größer als 10 bzw. größer als 25 % der gesamten Haushaltsausgaben sind.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>18. August 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Anteil der Haushaltsausgaben für Gesundheit</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. In Deutschland werden rund 90 % der Bevölkerung von einer gesetzlichen Krankenversicherung (GKV) und rund 10 % von einer privaten Krankenversicherung (PKV) versorgt. In den nachfolgenden Berechnungen werden ausschließlich Aussagen zu GKV-Haushalten getroffen. Alle Haushalte mit Personen mit privater Krankenvollversicherung wurden ausgeschlossen.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>März 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. In Deutschland werden rund 90 % der Bevölkerung von einer gesetzlichen Krankenversicherung (GKV) und rund 10 % von einer privaten Krankenversicherung (PKV) versorgt. In den nachfolgenden Berechnungen werden ausschließlich Aussagen zu GKV-Haushalten getroffen. Alle Haushalte mit Personen mit privater Krankenvollversicherung wurden ausgeschlossen.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>März 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten stammen aus der Einkommens- und Verbrauchsstichprobe (EVS) des Statistischen Bundesamtes, die alle fünf Jahre in rund 40.000 Privathaushalten erhoben wird. Die Berechnung der Daten erfolgt durch die Technische Universität Berlin (Fachgebiet Empirische Gesundheitsökonomie).<br><br>GKV-Haushalte mit hohen Ausgaben für Gesundheit sind definiert als Haushalte, deren Ausgaben für Gesundheit größer als 10 bzw. größer als 25 % ihrer finanziellen Ressourcen (gemessen als Gesamtkonsumausgaben) abzüglich eines standardisierten Betrages zur Deckung der Grundbedürfnisse sind. Der standardisierte Betrag zur Deckung der Grundbedürfnisse enthält Ausgaben für Lebensmittel, Miete und Energie und ist an die jeweilige Haushaltsgröße angepasst. Ebenfalls eingeschlossen sind jene Haushalte mit Gesundheitsausgaben, deren finanzielle Ressourcen nicht ausreichen, um dieses Existenzminimum zu erreichen. Es werden nur privat getätigte Selbstzahlungen („Out-of-pocket“) berücksichtigt, das heißt Zahlungen zum Zeitpunkt der Inanspruchnahme der Leistung, die nicht von der gesetzlichen Krankenkasse übernommen werden (z. B. Zuzahlungen). Ebenfalls ausgeschlossen ist die langzeitpflegerische Versorgung. Daneben bezieht sich die EVS lediglich auf Privathaushalte, sodass in Gemeinschaftseinrichtungen lebende oder wohnungslose Menschen nicht berücksichtigt werden. Dadurch entsteht vermutlich eine Unterschätzung der Gesundheitsausgaben in den hohen Altersgruppen.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten stammen aus der Einkommens- und Verbrauchsstichprobe (EVS) des Statistischen Bundesamtes, die alle fünf Jahre in rund 40.000 Privathaushalten erhoben wird. Die Berechnung der Daten erfolgt durch die Technische Universität Berlin (Fachgebiet Empirische Gesundheitsökonomie).<br><br>GKV-Haushalte mit hohen Ausgaben für Gesundheit sind definiert als Haushalte, deren Ausgaben für Gesundheit größer als 10 bzw. größer als 25 % ihrer finanziellen Ressourcen (gemessen als Gesamtkonsumausgaben) abzüglich eines standardisierten Betrages zur Deckung der Grundbedürfnisse sind. Der standardisierte Betrag zur Deckung der Grundbedürfnisse enthält Ausgaben für Lebensmittel, Miete und Energie und ist an die jeweilige Haushaltsgröße angepasst. Ebenfalls eingeschlossen sind jene Haushalte mit Gesundheitsausgaben, deren finanzielle Ressourcen nicht ausreichen, um dieses Existenzminimum zu erreichen. Es werden nur privat getätigte Selbstzahlungen („Out-of-pocket“) berücksichtigt, das heißt Zahlungen zum Zeitpunkt der Inanspruchnahme der Leistung, die nicht von der gesetzlichen Krankenkasse übernommen werden (z. B. Zuzahlungen). Ebenfalls ausgeschlossen ist die langzeitpflegerische Versorgung. Daneben bezieht sich die EVS lediglich auf Privathaushalte, sodass in Gemeinschaftseinrichtungen lebende oder wohnungslose Menschen nicht berücksichtigt werden. Dadurch entsteht vermutlich eine Unterschätzung der Gesundheitsausgaben in den hohen Altersgruppen.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p>Nicht verfügbar.</p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p>Nicht verfügbar.</p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>Nicht zutreffend.</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Fünfjährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>19. Juli 2023</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>Nicht zutreffend.</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Fünfjährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>19. Juli 2023</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1065,6 +1077,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2334,12 +2350,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

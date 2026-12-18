@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -891,103 +891,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Fläche</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe berechnet die Ausdehnung der Ökosysteme "Permanente Wasserflächen der Seen und Flüsse", "Feuchtgebiete" sowie "Künstliche oder erheblich veränderte große Seen" auf der Grundlage der Flächenbilanzierung der Ökosysteme.<br><br>Für Seen wurden die Ökosystemklassen "große, natürliche Seen" (B01.21) und "sonstige, kleine Seen" (B01.29) berücksichtigt. Für Fließgewässer werden alle Ökosystemklassen der Ökosystemgruppe "Fließgewässer" (B01.1) berücksichtigt. Dazu gehören "große, natürliche Wasserläufe" (B01.11), "große, stark veränderte Wasserläufe" (B01.12), "große, künstliche Wasserläufe" (B01.13) und "sonstige, kleine Wasserläufe" (B01.19).<br><br>Für Feuchtgebiete werden die Ökosystemklassen "Sümpfe" (A04.21) , "Torfmoore mit aktivem Abbau" (A04.22), "Natürliche oder renaturierte Torfmoore" (A04.23) und "Natürliche oder renaturierte Niedermoore" (A04.24) berücksichtigt. <br><br>Für künstliche oder erheblich veränderte große Seen werden die Ökosystemklassen B01.22 und "große, künstliche Seen" (B01.23) berücksichtigt.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>5. Juli 2024</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Ökosystem</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe berechnet die Ausdehnung der Ökosysteme "Permanente Wasserflächen der Seen und Flüsse", "Feuchtgebiete" sowie "Künstliche oder erheblich veränderte große Seen" auf der Grundlage der Flächenbilanzierung der Ökosysteme.<br><br>Für Seen wurden die Ökosystemklassen "große, natürliche Seen" (B01.21) und "sonstige, kleine Seen" (B01.29) berücksichtigt. Für Fließgewässer werden alle Ökosystemklassen der Ökosystemgruppe "Fließgewässer" (B01.1) berücksichtigt. Dazu gehören "große, natürliche Wasserläufe" (B01.11), "große, stark veränderte Wasserläufe" (B01.12), "große, künstliche Wasserläufe" (B01.13) und "sonstige, kleine Wasserläufe" (B01.19).<br><br>Für Feuchtgebiete werden die Ökosystemklassen "Sümpfe" (A04.21) , "Torfmoore mit aktivem Abbau" (A04.22), "Natürliche oder renaturierte Torfmoore" (A04.23) und "Natürliche oder renaturierte Niedermoore" (A04.24) berücksichtigt. <br><br>Für künstliche oder erheblich veränderte große Seen werden die Ökosystemklassen B01.22 und "große, künstliche Seen" (B01.23) berücksichtigt.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>5. Juli 2024</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Ökosystem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>Juni 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>Juni 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Zeitreihe stammt aus der Flächenbilanzierung der Ökosysteme, das Teil der Umweltökonomischen Gesamtrechnung für Deutschland ist.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Zeitreihe stammt aus der Flächenbilanzierung der Ökosysteme, das Teil der Umweltökonomischen Gesamtrechnung für Deutschland ist.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/methode-flaechenbilanzierung-oekosysteme-5852201189004.pdf?__blob=publicationFile" target="_blank">Methode der Flächenbilazierung der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/methode-flaechenbilanzierung-oekosysteme-5852201189004.pdf?__blob=publicationFile" target="_blank">Methode der Flächenbilazierung der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 14 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Dreijährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>21. November 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 14 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Dreijährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>21. November 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>km²</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>km²</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -997,103 +1009,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Fläche im Verhältnis zur gesamten Landfläche</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe berechnet die Ausdehnung der Ökosysteme "Permanente Wasserflächen der Seen und Flüsse", "Feuchtgebiete" sowie "Künstliche oder erheblich veränderte große Seen" jeweils als Anteil an der gesamten Landfläche auf der Grundlage der Flächenbilanzierung der Ökosysteme.<br><br>Für Seen wurden die Ökosystemklassen "große, natürliche Seen" (B01.21) und "sonstige, kleine Seen" (B01.29) berücksichtigt. Für Fließgewässer werden alle Ökosystemklassen der Ökosystemgruppe "Fließgewässer" (B01.1) berücksichtigt. Dazu gehören "große, natürliche Wasserläufe" (B01.11), "große, stark veränderte Wasserläufe" (B01.12), "große, künstliche Wasserläufe" (B01.13) und "sonstige, kleine Wasserläufe" (B01.19).<br><br>Für Feuchtgebiete werden die Ökosystemklassen "Sümpfe" (A04.21) , "Torfmoore mit aktivem Abbau" (A04.22), "Natürliche oder renaturierte Torfmoore" (A04.23) und "Natürliche oder renaturierte Niedermoore" (A04.24) berücksichtigt. <br><br>Für künstliche oder erheblich veränderte große Seen werden die Ökosystemklassen B01.22 und "große, künstliche Seen" (B01.23) werden gemäß der Definition in den globalen Metadaten als Stauseen betrachtet und daher hier nicht berücksichtigt. <br><br>Bei der Berechnung der Gesamtfläche werden alle terrestrischen Flächen (die in der Ökosystemabteilung A "Terrestrische Flächen" enthalten sind) und die Süßwasserflächen (die in der Ökosystemgruppe B01 "Süßwasser" enthalten sind) berücksichtigt.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>5. Juli 2024</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Ökosystem</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe berechnet die Ausdehnung der Ökosysteme "Permanente Wasserflächen der Seen und Flüsse", "Feuchtgebiete" sowie "Künstliche oder erheblich veränderte große Seen" jeweils als Anteil an der gesamten Landfläche auf der Grundlage der Flächenbilanzierung der Ökosysteme.<br><br>Für Seen wurden die Ökosystemklassen "große, natürliche Seen" (B01.21) und "sonstige, kleine Seen" (B01.29) berücksichtigt. Für Fließgewässer werden alle Ökosystemklassen der Ökosystemgruppe "Fließgewässer" (B01.1) berücksichtigt. Dazu gehören "große, natürliche Wasserläufe" (B01.11), "große, stark veränderte Wasserläufe" (B01.12), "große, künstliche Wasserläufe" (B01.13) und "sonstige, kleine Wasserläufe" (B01.19).<br><br>Für Feuchtgebiete werden die Ökosystemklassen "Sümpfe" (A04.21) , "Torfmoore mit aktivem Abbau" (A04.22), "Natürliche oder renaturierte Torfmoore" (A04.23) und "Natürliche oder renaturierte Niedermoore" (A04.24) berücksichtigt. <br><br>Für künstliche oder erheblich veränderte große Seen werden die Ökosystemklassen B01.22 und "große, künstliche Seen" (B01.23) werden gemäß der Definition in den globalen Metadaten als Stauseen betrachtet und daher hier nicht berücksichtigt. <br><br>Bei der Berechnung der Gesamtfläche werden alle terrestrischen Flächen (die in der Ökosystemabteilung A "Terrestrische Flächen" enthalten sind) und die Süßwasserflächen (die in der Ökosystemgruppe B01 "Süßwasser" enthalten sind) berücksichtigt.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>5. Juli 2024</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Ökosystem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>Juni 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>Juni 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Zeitreihe stammt aus der Flächenbilanzierung der Ökosysteme, das Teil der Umweltökonomischen Gesamtrechnung für Deutschland ist.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Zeitreihe stammt aus der Flächenbilanzierung der Ökosysteme, das Teil der Umweltökonomischen Gesamtrechnung für Deutschland ist.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/methode-flaechenbilanzierung-oekosysteme-5852201189004.pdf?__blob=publicationFile" target="_blank">Methode der Flächenbilazierung der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/methode-flaechenbilanzierung-oekosysteme-5852201189004.pdf?__blob=publicationFile" target="_blank">Methode der Flächenbilazierung der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 14 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Dreijährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>21. November 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 14 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Dreijährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>21. November 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1103,103 +1127,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Veränderung der Fläche im Vergleich zu 2015</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe berechnet die Ausdehnung der Ökosysteme "Permanente Wasserflächen der Seen und Flüsse", "Feuchtgebiete" sowie "Künstliche oder erheblich veränderte große Seen" auf der Grundlage der Flächenbilanzierung der Ökosysteme jeweils gegenüber dem Berichtsjahr 2015.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>5. Juli 2024</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Ökosystem</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe berechnet die Ausdehnung der Ökosysteme "Permanente Wasserflächen der Seen und Flüsse", "Feuchtgebiete" sowie "Künstliche oder erheblich veränderte große Seen" auf der Grundlage der Flächenbilanzierung der Ökosysteme jeweils gegenüber dem Berichtsjahr 2015.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>5. Juli 2024</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Ökosystem</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht teilweise den UN-Metadaten. Das Basisjahr, an dem die Veränderung gemessen wird, unterscheidet sich zu den UN-Metadaten.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>Juni 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-06-01a.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht teilweise den UN-Metadaten. Das Basisjahr, an dem die Veränderung gemessen wird, unterscheidet sich zu den UN-Metadaten.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>Juni 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Zeitreihe stammt aus der Flächenbilanzierung der Ökosysteme, das Teil der Umweltökonomischen Gesamtrechnung für Deutschland ist.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Zeitreihe stammt aus der Flächenbilanzierung der Ökosysteme, das Teil der Umweltökonomischen Gesamtrechnung für Deutschland ist.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/methode-flaechenbilanzierung-oekosysteme-5852201189004.pdf?__blob=publicationFile" target="_blank">Methode der Flächenbilazierung der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/methode-flaechenbilanzierung-oekosysteme-5852201189004.pdf?__blob=publicationFile" target="_blank">Methode der Flächenbilazierung der Ökosysteme <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/UGR/oekosystemgesamtrechnungen/Publikationen/Downloads/nationale-oekosystemklassifikation-5852205219004.pdf" target="_blank">Nationale Ökosystemklassifikation für Deutschland <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 14 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Dreijährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>21. November 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 14 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Dreijährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>21. November 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Prozent</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Prozent</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1269,6 +1305,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2248,12 +2288,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

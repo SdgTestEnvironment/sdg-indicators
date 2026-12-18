@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1060,103 +1060,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Organically farmed agricultural area</h3></summary>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The indicator shows the organically farmed area of agricultural holdings subject to the control procedure of EU legislation on organic farming (Regulation [EC] No. 848/2018 and implementing provisions) as a proportion of the total farmed area in Germany (in %). This includes both areas that have been fully converted to organic farming and those that are still in the process of conversion.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>23 January 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Land</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The indicator shows the organically farmed area of agricultural holdings subject to the control procedure of EU legislation on organic farming (Regulation [EC] No. 848/2018 and implementing provisions) as a proportion of the total farmed area in Germany (in %). This includes both areas that have been fully converted to organic farming and those that are still in the process of conversion.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>23 January 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Land</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>July 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>July 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>● Data from the Federal Statistical Office:<br>The time series shows the proportion of agricultural land in Germany that is farmed organically. It is based on farms that are subject to the control system of EU legislation on organic farming (Regulation (EC) No 834/2007) and the associated implementing provisions. Both areas that have been completely converted to organic farming and those that are still in the process of conversion are included.<br><br><br>The reference value for the calculation is the agricultural area determined annually as part of the main land use survey, which includes all areas and sub-areas used for agriculture or horticulture. Building and farmyard areas of agricultural holdings are not taken into account. The data is taken from the agricultural structure survey conducted by the Federal Statistical Office.<br><br>● Data from the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH):<br>The time series is based on structural data on organic farming from the Federal Ministry of Food, Agriculture and Rural Affairs (BMLEH). The balance sheet date is 31 December of each year, on which all reports for the current year are cumulated.<br><br><br>The data covers the organically farmed area reported by the organic supervisory authorities of the federal states. Due to methodological differences, such as the reference to areas without a cut-off threshold for all areas with a cut-off threshold, the BMLEH values are slightly higher than those of the Federal Statistical Office.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>● Data from the Federal Statistical Office:<br>The time series shows the proportion of agricultural land in Germany that is farmed organically. It is based on farms that are subject to the control system of EU legislation on organic farming (Regulation (EC) No 834/2007) and the associated implementing provisions. Both areas that have been completely converted to organic farming and those that are still in the process of conversion are included.<br><br><br>The reference value for the calculation is the agricultural area determined annually as part of the main land use survey, which includes all areas and sub-areas used for agriculture or horticulture. Building and farmyard areas of agricultural holdings are not taken into account. The data is taken from the agricultural structure survey conducted by the Federal Statistical Office.<br><br>● Data from the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH):<br>The time series is based on structural data on organic farming from the Federal Ministry of Food, Agriculture and Rural Affairs (BMLEH). The balance sheet date is 31 December of each year, on which all reports for the current year are cumulated.<br><br><br>The data covers the organically farmed area reported by the organic supervisory authorities of the federal states. Due to methodological differences, such as the reference to areas without a cut-off threshold for all areas with a cut-off threshold, the BMLEH values are slightly higher than those of the Federal Statistical Office.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/bodennutzung.pdf?" target="_blank">Quality report: Land use survey (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/landwirtschaftszaehlung.pdf" target="_blank">Quality Report: Census of Agriculture 2020 (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/bodennutzung.pdf?" target="_blank">Quality report: Land use survey (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Land-Forstwirtschaft-Fischerei/landwirtschaftszaehlung.pdf" target="_blank">Quality Report: Census of Agriculture 2020 (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>Data from the Federal Statistical Office: t + 15 months; Data from the Federal Ministry of Agriculture, Food and Regional Identity: Not available.</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>2 December 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>Data from the Federal Statistical Office: t + 15 months; Data from the Federal Ministry of Agriculture, Food and Regional Identity: Not available.</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>2 December 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1166,101 +1178,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Progress toward productive and sustainable agriculture (proxy)</h3></summary>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The indicator (proxy) shows progress towards productive and sustainable agriculture and illustrates both the current status and the trend.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>28 March 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Score</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The indicator (proxy) shows progress towards productive and sustainable agriculture and illustrates both the current status and the trend.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>28 March 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Score</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01proxy.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01proxy.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01proxy.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-04-01proxy.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is derived from the Food and Agriculture Organization of the United Nations (FAO). The indicator (proxy) is composed of seven sub-indicators:<br>• Gross production value per hectare<br>• Gross output diversification<br>• Nitrogen use efficiency<br>• Agriculture component of water stress<br>• GHG emissions intensity in agriculture<br>• Agricultural value added per worker<br>• Informal employment in agriculture<br><br>(1) Current status<br>Progress toward productive and sustainable agriculture is assessed using the following score:<br>• >1 to <1.5: Very far<br>• >1.5 to <2.5: Far<br>• >2.5 to <3.5: At a moderate distance<br>• >3.5 to <4.5: Close<br>• >4.5 to 5: Productive and sustainable agriculture already achieved<br><br>(2) Trend<br>The trend is assessed using the following score:<br>• >1 to <1.5: Deterioration<br>• >1.5 to <2.5: Slight deterioration<br>• >2.5 to <3.5: No improvement<br>• >3.5 to <4.5: Slight improvement<br>• >4.5 to 5: Improvement</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is derived from the Food and Agriculture Organization of the United Nations (FAO). The indicator (proxy) is composed of seven sub-indicators:<br>• Gross production value per hectare<br>• Gross output diversification<br>• Nitrogen use efficiency<br>• Agriculture component of water stress<br>• GHG emissions intensity in agriculture<br>• Agricultural value added per worker<br>• Informal employment in agriculture<br><br>(1) Current status<br>Progress toward productive and sustainable agriculture is assessed using the following score:<br>• >1 to <1.5: Very far<br>• >1.5 to <2.5: Far<br>• >2.5 to <3.5: At a moderate distance<br>• >3.5 to <4.5: Close<br>• >4.5 to 5: Productive and sustainable agriculture already achieved<br><br>(2) Trend<br>The trend is assessed using the following score:<br>• >1 to <1.5: Deterioration<br>• >1.5 to <2.5: Slight deterioration<br>• >2.5 to <3.5: No improvement<br>• >3.5 to <4.5: Slight improvement<br>• >4.5 to 5: Improvement</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p>Not available.</p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p>Not available.</p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>Not available.</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>15 July 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>Not available.</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>15 July 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Not available.</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Not available.</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1330,6 +1354,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2968,12 +2996,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

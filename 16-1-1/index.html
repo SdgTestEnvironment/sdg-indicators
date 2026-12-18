@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1499,103 +1499,115 @@ data-event-label="Change to Sources tab"
     <h3>Opfer von vorsätzlicher Tötung</h3>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Opfer von vorsätzlicher Tötung absolut, je 100&nbsp;000 Einwohner/-innen (=Opfergefährdungszahl), sowie in Prozent dar.<br><br>Folgende Straftatenschlüssel werden gemäß dem nationalen Straftatenkatalog berücksichtigt:<br><br>• 010000: Mord § 211 StGB<br>• 020000: Totschlag und Tötung auf Verlangen §§ 212, 213, 216 StGB<br>• 221000: Körperverletzung mit Todesfolge §§ 227, 231 StGB<br><br>Es werden ausschließlich vollendete Straftaten erfasst.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>6. Februar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Altersklasse, Geschlecht, Art der Opfer-Tatverdächtigen-Beziehung</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Opfer von vorsätzlicher Tötung absolut, je 100&nbsp;000 Einwohner/-innen (=Opfergefährdungszahl), sowie in Prozent dar.<br><br>Folgende Straftatenschlüssel werden gemäß dem nationalen Straftatenkatalog berücksichtigt:<br><br>• 010000: Mord § 211 StGB<br>• 020000: Totschlag und Tötung auf Verlangen §§ 212, 213, 216 StGB<br>• 221000: Körperverletzung mit Todesfolge §§ 227, 231 StGB<br><br>Es werden ausschließlich vollendete Straftaten erfasst.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>6. Februar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Altersklasse, Geschlecht, Art der Opfer-Tatverdächtigen-Beziehung</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-01-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-01-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Sie umfasst ausschließlich polizeilich erfasste Fälle (sogenannte Hellfeldstatistik) und beruht nicht auf Erhebungen wie etwa Viktimisierungsbefragungen.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>Juli 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-16-01-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-16-01-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Sie umfasst ausschließlich polizeilich erfasste Fälle (sogenannte Hellfeldstatistik) und beruht nicht auf Erhebungen wie etwa Viktimisierungsbefragungen.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>Juli 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten zur Anzahl der Opfer basieren auf der Polizeilichen Kriminalstatistik (PKS) des Bundeskriminalamtes (BKA). Die PKS erfasst bekannt gewordene Straftaten, Opfer und Tatverdächtige und umfasst sowohl versuchte als auch vollendete Straftaten pro Jahr. Da nur angezeigte Fälle erfasst werden, bildet die Statistik das tatsächliche Kriminalitätsgeschehen möglicherweise nicht vollständig ab.<br><br>Die Bevölkerungsdaten stammen vom Statistischen Bundesamt. Die Opfergefährdungszahl (je 100&nbsp;000 Einwohnerinnen und Einwohner) wird auf Basis der Stichtagsbevölkerung zum 31. Dezember des jeweiligen Vorjahres berechnet. Bis einschließlich 2012 basieren die Daten auf der Volkszählung 1987 (Bundesrepublik Deutschland) sowie dem Bevölkerungsregister vom 3. Oktober 1990 (Deutsche Demokratische Republik), für die Jahre 2013 bis 2023 auf dem Zensus 2011 und ab 2024 auf dem Zensus 2022.<br><br>Für die Darstellung in Prozent wird die zurückgerechnete Durchschnittsbevölkerung zugrunde gelegt. Für das Jahr 2010 wurde sie auf Basis des Zensus 2011 sowie der Wanderungs-, Geburten- und Sterbestatistiken ermittelt; für die Jahre 2012 bis 2021 erfolgte die Berechnung entsprechend auf Grundlage des Zensus 2022.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten zur Anzahl der Opfer basieren auf der Polizeilichen Kriminalstatistik (PKS) des Bundeskriminalamtes (BKA). Die PKS erfasst bekannt gewordene Straftaten, Opfer und Tatverdächtige und umfasst sowohl versuchte als auch vollendete Straftaten pro Jahr. Da nur angezeigte Fälle erfasst werden, bildet die Statistik das tatsächliche Kriminalitätsgeschehen möglicherweise nicht vollständig ab.<br><br>Die Bevölkerungsdaten stammen vom Statistischen Bundesamt. Die Opfergefährdungszahl (je 100&nbsp;000 Einwohnerinnen und Einwohner) wird auf Basis der Stichtagsbevölkerung zum 31. Dezember des jeweiligen Vorjahres berechnet. Bis einschließlich 2012 basieren die Daten auf der Volkszählung 1987 (Bundesrepublik Deutschland) sowie dem Bevölkerungsregister vom 3. Oktober 1990 (Deutsche Demokratische Republik), für die Jahre 2013 bis 2023 auf dem Zensus 2011 und ab 2024 auf dem Zensus 2022.<br><br>Für die Darstellung in Prozent wird die zurückgerechnete Durchschnittsbevölkerung zugrunde gelegt. Für das Jahr 2010 wurde sie auf Basis des Zensus 2011 sowie der Wanderungs-, Geburten- und Sterbestatistiken ermittelt; für die Jahre 2012 bis 2021 erfolgte die Berechnung entsprechend auf Grundlage des Zensus 2022.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2019/Jahrbuch/pks2019Jahrbuch2Opfer.pdf" target="_blank">PKS 2019: Jahrbuch Band 2 – Opfer <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Bevölkerungsfortschreibung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2019/Jahrbuch/pks2019Jahrbuch2Opfer.pdf" target="_blank">PKS 2019: Jahrbuch Band 2 – Opfer <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Bevoelkerung/einfuehrung.html" target="_blank">Qualitätsbericht: Bevölkerungsfortschreibung <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 4 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>6. August 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 4 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>6. August 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Je 100&nbsp;000 Einwohner/-innen, Prozent, Anzahl</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Je 100&nbsp;000 Einwohner/-innen, Prozent, Anzahl</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1665,6 +1677,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -3071,12 +3087,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

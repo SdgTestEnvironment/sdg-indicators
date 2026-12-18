@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -709,103 +709,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Erwerbstätige</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Anzahl der Erwerbstätigen (tätige Personen) in der Tourismuswirtschaft dar. Zu den Erwerbstätigen zählen tätige Inhaberinnen und Inhaber, unbezahlt mithelfende Familienangehörige sowie abhängig Beschäftigte. Grundlage bildet die Klassifikation der Wirtschaftszweige, Ausgabe 2008 (WZ 2008). Berücksichtigt werden folgende Wirtschaftszweige: Verkehr und Transport (4910, 4932, 4939, 5010, 5030, 5110), Beherbergung und Gastronomie (5510, 5520, 5530, 5590, 5610, 5629, 5630), Immobilienwirtschaft (6810, 6820, 6831, 6832), Vermietung und Verleih (7711, 7712, 7721), Reiseveranstaltung und -vermittlung (7911, 7912, 7990) sowie Kultur, Unterhaltung und Erholung (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321 und 9329).</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>31. Oktober 2025</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Wirtschaftszweig</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Anzahl der Erwerbstätigen (tätige Personen) in der Tourismuswirtschaft dar. Zu den Erwerbstätigen zählen tätige Inhaberinnen und Inhaber, unbezahlt mithelfende Familienangehörige sowie abhängig Beschäftigte. Grundlage bildet die Klassifikation der Wirtschaftszweige, Ausgabe 2008 (WZ 2008). Berücksichtigt werden folgende Wirtschaftszweige: Verkehr und Transport (4910, 4932, 4939, 5010, 5030, 5110), Beherbergung und Gastronomie (5510, 5520, 5530, 5590, 5610, 5629, 5630), Immobilienwirtschaft (6810, 6820, 6831, 6832), Vermietung und Verleih (7711, 7712, 7721), Reiseveranstaltung und -vermittlung (7911, 7912, 7990) sowie Kultur, Unterhaltung und Erholung (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321 und 9329).</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>31. Oktober 2025</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Wirtschaftszweig</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht den UN-Metadaten. Die in den UN-Metadaten geforderten Positionen der vierten Revision der Internationalen Systematik der Wirtschaftszweige (International Standard Industrial Classification, ISIC Rev. 4) wurden den Wirtschaftszweigen der WZ 2008 zugeordnet.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>März 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht den UN-Metadaten. Die in den UN-Metadaten geforderten Positionen der vierten Revision der Internationalen Systematik der Wirtschaftszweige (International Standard Industrial Classification, ISIC Rev. 4) wurden den Wirtschaftszweigen der WZ 2008 zugeordnet.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>März 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten stammen aus der bereichsübergreifenden Unternehmensstatistik des Statistischen Bundesamtes. Diese Statistik umfasst alle Unternehmen in den Wirtschaftszweigen B bis N sowie P bis R und den Abteilungen S95 und S96 gemäß der WZ 2008 mit Sitz in Deutschland. Dazu zählen neben dem Verarbeitenden Gewerbe auch das übrige Produzierende Gewerbe, der Handel, das Gastgewerbe und die Dienstleistungsbereiche.<br><br>Die bereichsübergreifende Unternehmensstatistik liefert Informationen zur Struktur und wirtschaftlichen Tätigkeit der Unternehmen in Deutschland für die gesamte Volkswirtschaft. Auf dieser Grundlage lassen sich Aussagen über die Bedeutung und wirtschaftliche Leistungsfähigkeit der Unternehmen nach Wirtschaftsabschnitten treffen. Wesentliche Merkmale sind: Anzahl der Unternehmen, Umsatz, tätige Personen, Investitionen, Bruttowertschöpfung, Personalaufwendungen sowie Waren- und Dienstleistungseinkäufe.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten stammen aus der bereichsübergreifenden Unternehmensstatistik des Statistischen Bundesamtes. Diese Statistik umfasst alle Unternehmen in den Wirtschaftszweigen B bis N sowie P bis R und den Abteilungen S95 und S96 gemäß der WZ 2008 mit Sitz in Deutschland. Dazu zählen neben dem Verarbeitenden Gewerbe auch das übrige Produzierende Gewerbe, der Handel, das Gastgewerbe und die Dienstleistungsbereiche.<br><br>Die bereichsübergreifende Unternehmensstatistik liefert Informationen zur Struktur und wirtschaftlichen Tätigkeit der Unternehmen in Deutschland für die gesamte Volkswirtschaft. Auf dieser Grundlage lassen sich Aussagen über die Bedeutung und wirtschaftliche Leistungsfähigkeit der Unternehmen nach Wirtschaftsabschnitten treffen. Wesentliche Merkmale sind: Anzahl der Unternehmen, Umsatz, tätige Personen, Investitionen, Bruttowertschöpfung, Personalaufwendungen sowie Waren- und Dienstleistungseinkäufe.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Qualitätsbericht: Strukturstatistik im Handels- und Dienstleistungsbereich <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Qualitätsbericht: Bereichsübergreifende Unternehmensstatistik <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Qualitätsbericht: Strukturstatistik im Handels- und Dienstleistungsbereich <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Qualitätsbericht: Bereichsübergreifende Unternehmensstatistik <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 18 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>7. September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 18 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>7. September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Anzahl</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Anzahl</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -815,103 +827,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Beschäftigte</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Anzahl der Beschäftigten (Lohn- und Gehaltsempfänger bzw. abhängig Beschäftigte) in der Tourismuswirtschaft dar. Zu den Beschäftigten zählen alle Personen, die nach dem Stand vom 30. September des Berichtsjahres in einem Arbeits- bzw. vergleichbaren Dienstverhältnis mit der Erhebungseinheit standen und von dieser ein Entgelt in Form von Lohn, Gehalt, Gratifikation, Provision, Ausbildungsleistungen oder Sachbezügen/-leistungen erhielten. Grundlage bildet die Klassifikation der Wirtschaftszweige, Ausgabe 2008 (WZ 2008). Berücksichtigt werden folgende Wirtschaftszweige: Verkehr und Transport (4910, 4932, 4939, 5010, 5030, 5110), Beherbergung und Gastronomie (5510, 5520, 5530, 5590, 5610, 5629, 5630), Immobilienwirtschaft (6810, 6820, 6831, 6832), Vermietung und Verleih (7711, 7712, 7721), Reiseveranstaltung und -vermittlung (7911, 7912, 7990) sowie Kultur, Unterhaltung und Erholung (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321 und 9329).</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>31. Oktober 2025</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Wirtschaftszweig</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Anzahl der Beschäftigten (Lohn- und Gehaltsempfänger bzw. abhängig Beschäftigte) in der Tourismuswirtschaft dar. Zu den Beschäftigten zählen alle Personen, die nach dem Stand vom 30. September des Berichtsjahres in einem Arbeits- bzw. vergleichbaren Dienstverhältnis mit der Erhebungseinheit standen und von dieser ein Entgelt in Form von Lohn, Gehalt, Gratifikation, Provision, Ausbildungsleistungen oder Sachbezügen/-leistungen erhielten. Grundlage bildet die Klassifikation der Wirtschaftszweige, Ausgabe 2008 (WZ 2008). Berücksichtigt werden folgende Wirtschaftszweige: Verkehr und Transport (4910, 4932, 4939, 5010, 5030, 5110), Beherbergung und Gastronomie (5510, 5520, 5530, 5590, 5610, 5629, 5630), Immobilienwirtschaft (6810, 6820, 6831, 6832), Vermietung und Verleih (7711, 7712, 7721), Reiseveranstaltung und -vermittlung (7911, 7912, 7990) sowie Kultur, Unterhaltung und Erholung (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321 und 9329).</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>31. Oktober 2025</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Wirtschaftszweig</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Die in den UN-Metadaten geforderten Positionen der vierten Revision der Internationalen Systematik der Wirtschaftszweige (International Standard Industrial Classification, ISIC Rev. 4) wurden den Wirtschaftszweigen der WZ 2008 zugeordnet.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Die in den UN-Metadaten geforderten Positionen der vierten Revision der Internationalen Systematik der Wirtschaftszweige (International Standard Industrial Classification, ISIC Rev. 4) wurden den Wirtschaftszweigen der WZ 2008 zugeordnet.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten stammen aus der bereichsübergreifenden Unternehmensstatistik des Statistischen Bundesamtes. Diese Statistik umfasst alle Unternehmen in den Wirtschaftszweigen B bis N sowie P bis R und den Abteilungen S95 und S96 gemäß der WZ 2008 mit Sitz in Deutschland. Dazu zählen neben dem Verarbeitenden Gewerbe auch das übrige Produzierende Gewerbe, der Handel, das Gastgewerbe und die Dienstleistungsbereiche.<br><br>Die bereichsübergreifende Unternehmensstatistik liefert Informationen zur Struktur und wirtschaftlichen Tätigkeit der Unternehmen in Deutschland für die gesamte Volkswirtschaft. Auf dieser Grundlage lassen sich Aussagen über die Bedeutung und wirtschaftliche Leistungsfähigkeit der Unternehmen nach Wirtschaftsabschnitten treffen. Wesentliche Merkmale sind: Anzahl der Unternehmen, Umsatz, tätige Personen, Investitionen, Bruttowertschöpfung, Personalaufwendungen sowie Waren- und Dienstleistungseinkäufe.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten stammen aus der bereichsübergreifenden Unternehmensstatistik des Statistischen Bundesamtes. Diese Statistik umfasst alle Unternehmen in den Wirtschaftszweigen B bis N sowie P bis R und den Abteilungen S95 und S96 gemäß der WZ 2008 mit Sitz in Deutschland. Dazu zählen neben dem Verarbeitenden Gewerbe auch das übrige Produzierende Gewerbe, der Handel, das Gastgewerbe und die Dienstleistungsbereiche.<br><br>Die bereichsübergreifende Unternehmensstatistik liefert Informationen zur Struktur und wirtschaftlichen Tätigkeit der Unternehmen in Deutschland für die gesamte Volkswirtschaft. Auf dieser Grundlage lassen sich Aussagen über die Bedeutung und wirtschaftliche Leistungsfähigkeit der Unternehmen nach Wirtschaftsabschnitten treffen. Wesentliche Merkmale sind: Anzahl der Unternehmen, Umsatz, tätige Personen, Investitionen, Bruttowertschöpfung, Personalaufwendungen sowie Waren- und Dienstleistungseinkäufe.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Qualitätsbericht: Strukturstatistik im Handels- und Dienstleistungsbereich <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Qualitätsbericht: Bereichsübergreifende Unternehmensstatistik <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Qualitätsbericht: Strukturstatistik im Handels- und Dienstleistungsbereich <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Qualitätsbericht: Bereichsübergreifende Unternehmensstatistik <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 18 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>7. September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 18 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>7. September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Anzahl</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Anzahl</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -921,103 +945,115 @@ data-event-label="Change to Sources tab"
     <summary><h3>Vollzeitäquivalente</h3></summary>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe stellt die Vollzeitäquivalente in der Tourismuswirtschaft dar. Vollzeitäquivalente sind die Summe der vertraglich vereinbarten Wochenarbeitsstunden aller abhängig Beschäftigten geteilt durch die in der Erhebungseinheit bzw. für die jeweilige Berufsgruppe geltende reguläre Wochenarbeitszeit eines Vollzeitbeschäftigten. Grundlage bildet die Klassifikation der Wirtschaftszweige, Ausgabe 2008 (WZ 2008). Berücksichtigt werden folgende Wirtschaftszweige: Verkehr und Transport (4910, 4932, 4939, 5010, 5030, 5110), Beherbergung und Gastronomie (5510, 5520, 5530, 5590, 5610, 5629, 5630), Immobilienwirtschaft (6810, 6820, 6831, 6832), Vermietung und Verleih (7711, 7712, 7721), Reiseveranstaltung und -vermittlung (7911, 7912, 7990) sowie Kultur, Unterhaltung und Erholung (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321 und 9329).</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>31. Oktober 2025</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Wirtschaftszweig</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe stellt die Vollzeitäquivalente in der Tourismuswirtschaft dar. Vollzeitäquivalente sind die Summe der vertraglich vereinbarten Wochenarbeitsstunden aller abhängig Beschäftigten geteilt durch die in der Erhebungseinheit bzw. für die jeweilige Berufsgruppe geltende reguläre Wochenarbeitszeit eines Vollzeitbeschäftigten. Grundlage bildet die Klassifikation der Wirtschaftszweige, Ausgabe 2008 (WZ 2008). Berücksichtigt werden folgende Wirtschaftszweige: Verkehr und Transport (4910, 4932, 4939, 5010, 5030, 5110), Beherbergung und Gastronomie (5510, 5520, 5530, 5590, 5610, 5629, 5630), Immobilienwirtschaft (6810, 6820, 6831, 6832), Vermietung und Verleih (7711, 7712, 7721), Reiseveranstaltung und -vermittlung (7911, 7912, 7990) sowie Kultur, Unterhaltung und Erholung (9001, 9002, 9003, 9004, 9102, 9103, 9104, 9200, 9311, 9313, 9319, 9321 und 9329).</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>31. Oktober 2025</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Wirtschaftszweig</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Die in den UN-Metadaten geforderten Positionen der vierten Revision der Internationalen Systematik der Wirtschaftszweige (International Standard Industrial Classification, ISIC Rev. 4) wurden den Wirtschaftszweigen der WZ 2008 zugeordnet.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-08-09-02.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Die in den UN-Metadaten geforderten Positionen der vierten Revision der Internationalen Systematik der Wirtschaftszweige (International Standard Industrial Classification, ISIC Rev. 4) wurden den Wirtschaftszweigen der WZ 2008 zugeordnet.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>Die Daten stammen aus der bereichsübergreifenden Unternehmensstatistik des Statistischen Bundesamtes. Diese Statistik umfasst alle Unternehmen in den Wirtschaftszweigen B bis N sowie P bis R und den Abteilungen S95 und S96 gemäß der WZ 2008 mit Sitz in Deutschland. Dazu zählen neben dem Verarbeitenden Gewerbe auch das übrige Produzierende Gewerbe, der Handel, das Gastgewerbe und die Dienstleistungsbereiche.<br><br>Die bereichsübergreifende Unternehmensstatistik liefert Informationen zur Struktur und wirtschaftlichen Tätigkeit der Unternehmen in Deutschland für die gesamte Volkswirtschaft. Auf dieser Grundlage lassen sich Aussagen über die Bedeutung und wirtschaftliche Leistungsfähigkeit der Unternehmen nach Wirtschaftsabschnitten treffen. Wesentliche Merkmale sind: Anzahl der Unternehmen, Umsatz, tätige Personen, Investitionen, Bruttowertschöpfung, Personalaufwendungen sowie Waren- und Dienstleistungseinkäufe.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>Die Daten stammen aus der bereichsübergreifenden Unternehmensstatistik des Statistischen Bundesamtes. Diese Statistik umfasst alle Unternehmen in den Wirtschaftszweigen B bis N sowie P bis R und den Abteilungen S95 und S96 gemäß der WZ 2008 mit Sitz in Deutschland. Dazu zählen neben dem Verarbeitenden Gewerbe auch das übrige Produzierende Gewerbe, der Handel, das Gastgewerbe und die Dienstleistungsbereiche.<br><br>Die bereichsübergreifende Unternehmensstatistik liefert Informationen zur Struktur und wirtschaftlichen Tätigkeit der Unternehmen in Deutschland für die gesamte Volkswirtschaft. Auf dieser Grundlage lassen sich Aussagen über die Bedeutung und wirtschaftliche Leistungsfähigkeit der Unternehmen nach Wirtschaftsabschnitten treffen. Wesentliche Merkmale sind: Anzahl der Unternehmen, Umsatz, tätige Personen, Investitionen, Bruttowertschöpfung, Personalaufwendungen sowie Waren- und Dienstleistungseinkäufe.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Qualitätsbericht: Strukturstatistik im Handels- und Dienstleistungsbereich <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Qualitätsbericht: Bereichsübergreifende Unternehmensstatistik <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Gross-Einzelhandel/strukturstatistik-handel-dienstleistung-2023.pdf?" target="_blank">Qualitätsbericht: Strukturstatistik im Handels- und Dienstleistungsbereich <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Unternehmen/bereichsuebergreifende-unternehmensstatistik.pdf?__blob=publicationFile&v=14" target="_blank">Qualitätsbericht: Bereichsübergreifende Unternehmensstatistik <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 18 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>7. September 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 18 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>7. September 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Anzahl</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Anzahl</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1087,6 +1123,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -1927,12 +1967,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

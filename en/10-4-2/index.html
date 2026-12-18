@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1068,101 +1068,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Redistributive impact of fiscal policy</h3></summary>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series represents the Gini coefficient of the equivalised market income minus the Gini coefficient of the equivalised disposable income including social benefits. The Gini coefficient is a statistical measure of unequal distribution. It assumes a value between 0 and 1. If every person has exactly the same income, the coefficient is 0. If, on the other hand, a single person receives the entire income, the Gini coefficient is 1 and thus indicates the situation with maximum unequal distribution. The smaller the Gini coefficient, the more evenly the income is distributed.<br><br>The equivalised income is a value that results from the total income of a household and the number and age of the people living on this income. <br><br>With the help of an equivalence scale, incomes are weighted according to household size and composition, as the shared use of living space and household appliances results in savings effects. This makes it possible to compare incomes regardless of household size or the age of the household members, as the equivalised income is assigned to each household member in the same amount. <br><br>The equivalised disposable income is the income (including social transfers) of a household after taxes and other deductions and therefore the income that is available for spending and saving. <br>The equivalised market income is the income before taxes, social security contributions and social benefits.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>1 October 2025</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series represents the Gini coefficient of the equivalised market income minus the Gini coefficient of the equivalised disposable income including social benefits. The Gini coefficient is a statistical measure of unequal distribution. It assumes a value between 0 and 1. If every person has exactly the same income, the coefficient is 0. If, on the other hand, a single person receives the entire income, the Gini coefficient is 1 and thus indicates the situation with maximum unequal distribution. The smaller the Gini coefficient, the more evenly the income is distributed.<br><br>The equivalised income is a value that results from the total income of a household and the number and age of the people living on this income. <br><br>With the help of an equivalence scale, incomes are weighted according to household size and composition, as the shared use of living space and household appliances results in savings effects. This makes it possible to compare incomes regardless of household size or the age of the household members, as the equivalised income is assigned to each household member in the same amount. <br><br>The equivalised disposable income is the income (including social transfers) of a household after taxes and other deductions and therefore the income that is available for spending and saving. <br>The equivalised market income is the income before taxes, social security contributions and social benefits.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>1 October 2025</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata. However, the income<br>  - does not include the imputed rent for owner's occupied housing,<br>  - employer contributions to social insurance are not included and<br>  - the pension contributions of employees have not been deducted.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata. However, the income<br>  - does not include the imputed rent for owner's occupied housing,<br>  - employer contributions to social insurance are not included and<br>  - the pension contributions of employees have not been deducted.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. <br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020. The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. <br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020. The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p>Not available.</p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p>Not available.</p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 10 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>27 July 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 10 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>27 July 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Gini coefficient index points</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Gini coefficient index points</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1172,101 +1184,113 @@ data-event-label="Change to Sources tab"
     <summary><h3>Gini coefficients</h3></summary>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series represent the Gini coefficients of the equivalised market income and the equivalised disposable income including social benefits. The Gini coefficient is a statistical measure of unequal distribution. It assumes a value between 0 and 1. If every person has exactly the same income, the coefficient is 0. If, on the other hand, a single person receives the entire income, the Gini coefficient is 1 and thus indicates the situation with maximum unequal distribution. The smaller the Gini coefficient, the more evenly the income is distributed.<br><br>The equivalised income is a value that results from the total income of a household and the number and age of the people living on this income. <br><br>With the help of an equivalence scale, incomes are weighted according to household size and composition, as the shared use of living space and household appliances results in savings effects. This makes it possible to compare incomes regardless of household size or the age of the household members, as the equivalised income is assigned to each household member in the same amount. <br><br>The equivalised disposable income is the income (including social transfers) of a household after taxes and other deductions and therefore the income that is available for spending and saving. <br>The equivalised market income is the income before taxes, social security contributions and social benefits.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>1 October 2025</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Income considered</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series represent the Gini coefficients of the equivalised market income and the equivalised disposable income including social benefits. The Gini coefficient is a statistical measure of unequal distribution. It assumes a value between 0 and 1. If every person has exactly the same income, the coefficient is 0. If, on the other hand, a single person receives the entire income, the Gini coefficient is 1 and thus indicates the situation with maximum unequal distribution. The smaller the Gini coefficient, the more evenly the income is distributed.<br><br>The equivalised income is a value that results from the total income of a household and the number and age of the people living on this income. <br><br>With the help of an equivalence scale, incomes are weighted according to household size and composition, as the shared use of living space and household appliances results in savings effects. This makes it possible to compare incomes regardless of household size or the age of the household members, as the equivalised income is assigned to each household member in the same amount. <br><br>The equivalised disposable income is the income (including social transfers) of a household after taxes and other deductions and therefore the income that is available for spending and saving. <br>The equivalised market income is the income before taxes, social security contributions and social benefits.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>1 October 2025</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Income considered</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata. However, the income<br>  - does not include the imputed rent for owner's occupied housing,<br>  - employer contributions to social insurance are not included and<br>  - the pension contributions of employees have not been deducted.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata. However, the income<br>  - does not include the imputed rent for owner's occupied housing,<br>  - employer contributions to social insurance are not included and<br>  - the pension contributions of employees have not been deducted.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. <br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020. The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is derived from the European Union Statistics on Income and Living Conditions (EU-SILC) conducted by the Federal Statistical Office in cooperation with the statistical offices of the Länder. <br><br>Due to the increasing demands on EU-SILC-data in terms of timeliness and provision of in-depth regional data, EU-SILC was integrated into the microcensus in the survey year 2020. The microcensus is an inquiry directed to households, designed to obtain information with a sample of 1 % on the population, labor market, housing situation, education, health and various topics related to the economic and social situation of households.<br>The survey population includes: persons in private households and collective households at their main and secondary place of residence.<br>The survey population does not include: members of foreign armed forces as well as foreign diplomatic representations with their family members. Persons without a place of residence (homeless people) have no chance of being covered in the microcensus.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p>Not available.</p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p>Not available.</p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 10 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>27 July 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 10 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>27 July 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Gini coefficient</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Gini coefficient</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </details>
   
@@ -1336,6 +1360,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2632,12 +2660,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

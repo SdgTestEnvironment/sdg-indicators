@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -755,105 +755,117 @@ data-event-label="Change to Sources tab"
     <h3>Average share of the built-up area of cities that is open space for public use</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the average share of the built-up area of cities that is potentially open space for public use.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>26 January 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the average share of the built-up area of cities that is potentially open space for public use.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>26 January 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>April 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-11-07-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>April 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is based on a special evaluation by the Federal Statistical Office. Information on land cover and land use categories is taken from the digital land cover model for Germany (LBM-DE). Since the time series is based on remote sensing data, only potential open public spaces can be identified, and it cannot be determined which of the areas are accessible to the public and are free of charge.<br><br>The time series is based on a special evaluation. To determine the build-up area, the method to define cities described in the Degree of Urbanisation (DEGURBA) manual is applied.<br><br>For the derivation of the time series it is necessary to determine the "total surface of open public space" as well as the "total surface of land allocated to streets", to then calculate the total area. By using the LBM-DE, the two areas can be surveyed together in one step. This is done by selecting the objects according to land use, which also includes streets.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is based on a special evaluation by the Federal Statistical Office. Information on land cover and land use categories is taken from the digital land cover model for Germany (LBM-DE). Since the time series is based on remote sensing data, only potential open public spaces can be identified, and it cannot be determined which of the areas are accessible to the public and are free of charge.<br><br>The time series is based on a special evaluation. To determine the build-up area, the method to define cities described in the Degree of Urbanisation (DEGURBA) manual is applied.<br><br>For the derivation of the time series it is necessary to determine the "total surface of open public space" as well as the "total surface of land allocated to streets", to then calculate the total area. By using the LBM-DE, the two areas can be surveyed together in one step. This is done by selecting the objects according to land use, which also includes streets.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2015-wms-lbm-2015.html" target="_blank">Digital Land Cover Model for Germany, state 2015 (LBM-DE2015) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2018-wms-lbm-2018.html" target="_blank">Digital Land Cover Model for Germany, state 2018 (LBM-DE2018) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://gdz.bkg.bund.de/index.php/default/digitales-landbedeckungsmodell-deutschland-stand-2021-lbm-de.html" target="_blank">Digital Land Cover Model for Germany, state 2021 (LBM-DE2021) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2015-wms-lbm-2015.html" target="_blank">Digital Land Cover Model for Germany, state 2015 (LBM-DE2015) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://gdz.bkg.bund.de/index.php/default/wms-landbedeckungsmodell-fur-deutschland-2018-wms-lbm-2018.html" target="_blank">Digital Land Cover Model for Germany, state 2018 (LBM-DE2018) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://gdz.bkg.bund.de/index.php/default/digitales-landbedeckungsmodell-deutschland-stand-2021-lbm-de.html" target="_blank">Digital Land Cover Model for Germany, state 2021 (LBM-DE2021) (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 24 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Every 3 years</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>18 June 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 24 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Every 3 years</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>18 June 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -923,6 +935,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2134,12 +2150,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

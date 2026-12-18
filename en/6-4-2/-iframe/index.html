@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1007,101 +1007,113 @@ data-event-label="Change to Sources tab"
     <h3>Water withdrawl</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series shows the amount of fresh water abstracted in relation to total renewable water resources. Both fresh water and renewable water resources refer to the sum of groundwater and surface water.<br>Renewable water resources are included in the calculation as a long-term average for the years 1991 to the respective reporting year.<br><br>As additional information, the shares in total water withdrawl of the sectors “agriculture, forestry, and fishing” “mining and quarrying; manufacturing; electricity, gas, steam and air conditioning supply; constructions” and all other service sectors are also shown.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>7 June 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Economic activity</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series shows the amount of fresh water abstracted in relation to total renewable water resources. Both fresh water and renewable water resources refer to the sum of groundwater and surface water.<br>Renewable water resources are included in the calculation as a long-term average for the years 1991 to the respective reporting year.<br><br>As additional information, the shares in total water withdrawl of the sectors “agriculture, forestry, and fishing” “mining and quarrying; manufacturing; electricity, gas, steam and air conditioning supply; constructions” and all other service sectors are also shown.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>7 June 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Economic activity</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is not compliant with the UN metadata, but provides additional information. The total renewable freshwater resources are used as denominator - without subtracting the environmental water requirements.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>July 2024</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-06-04-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is not compliant with the UN metadata, but provides additional information. The total renewable freshwater resources are used as denominator - without subtracting the environmental water requirements.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>July 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data on groundwater and surface water extracted from the environment are taken from the Federal Statistical Office's water accounts.<br>The water accounts, as part of the environmental economic accounts (UGR), serve primarily to clearly map and balance the water flows between the environment and the domestic economy (including private households) as well as the foreign economy.<br>The conceptual framework of the water accounts is based on internationally and Europe-wide uniform recommendations, in particular the System of Environmental-Economic Accounting Central Framework (SEEA-CF) as the international statistical standard of the United Nations. <br>To close definitional gaps, additional recommendations from the previously published SEEA-Water and the Handbook on Physical Water Flow Accounts (PWFA) published by the Statistical Office of the European Union (Eurostat) are used.<br>The values for the reporting years 2011/12, 2014/15, 2017/18, and 2020/21 are less accurate because they are based on additional estimates. The reason for this is that no official water statistics are available for these reporting years.<br><br><br>The data on total renewable water resources (water availability) come from the Federal Institute of Hydrology (BfG). Water availability indicates the quantities of groundwater and surface water that can potentially be used. It is based, on the one hand, on the area's native (internal) water resources, which are derived from the water balance, i.e., the difference between precipitation and evapotranspiration (evaporation from the soil and vegetation cover). On the other hand, inflows from neighboring countries, which are determined from the outflows at gauges close to the border, are added to the internal water resources.<br><br>The ratio of fresh water withdrawn to renewable water resources is used to assess the degree of water stress. A ratio of less than 20 to 25 % is considered “no stress.”</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data on groundwater and surface water extracted from the environment are taken from the Federal Statistical Office's water accounts.<br>The water accounts, as part of the environmental economic accounts (UGR), serve primarily to clearly map and balance the water flows between the environment and the domestic economy (including private households) as well as the foreign economy.<br>The conceptual framework of the water accounts is based on internationally and Europe-wide uniform recommendations, in particular the System of Environmental-Economic Accounting Central Framework (SEEA-CF) as the international statistical standard of the United Nations. <br>To close definitional gaps, additional recommendations from the previously published SEEA-Water and the Handbook on Physical Water Flow Accounts (PWFA) published by the Statistical Office of the European Union (Eurostat) are used.<br>The values for the reporting years 2011/12, 2014/15, 2017/18, and 2020/21 are less accurate because they are based on additional estimates. The reason for this is that no official water statistics are available for these reporting years.<br><br><br>The data on total renewable water resources (water availability) come from the Federal Institute of Hydrology (BfG). Water availability indicates the quantities of groundwater and surface water that can potentially be used. It is based, on the one hand, on the area's native (internal) water resources, which are derived from the water balance, i.e., the difference between precipitation and evapotranspiration (evaporation from the soil and vegetation cover). On the other hand, inflows from neighboring countries, which are determined from the outflows at gauges close to the border, are added to the internal water resources.<br><br>The ratio of fresh water withdrawn to renewable water resources is used to assess the degree of water stress. A ratio of less than 20 to 25 % is considered “no stress.”</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr_wassergesamtrechnung.html" target="_blank">Quality Report: Economic Accounts: Water Accounts (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.destatis.de/DE/Methoden/Qualitaet/Qualitaetsberichte/Umwelt/ugr_wassergesamtrechnung.html" target="_blank">Quality Report: Economic Accounts: Water Accounts (only available in German) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 18 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>9 March 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 18 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>9 March 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1171,6 +1183,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2746,12 +2762,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

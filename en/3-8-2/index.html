@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -901,101 +901,113 @@ data-event-label="Change to Sources tab"
     <h3>GKV-households with large expenditures on health in relation to total household expenditure</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the proportion of private households whose expenditures on health are larger than 10 or larger than 25 % of total household expenditures.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>18 August 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Proportion of household expenditures on health</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the proportion of private households whose expenditures on health are larger than 10 or larger than 25 % of total household expenditures.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>18 August 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Proportion of household expenditures on health</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata. In Germany, around 90 % of the population is covered by statutory health insurance (GKV) and around 10 % by private health insurance (PKV). In the following calculations, statements are made exclusively for GKV households. All households with persons with private health insurance were excluded.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>March 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata. In Germany, around 90 % of the population is covered by statutory health insurance (GKV) and around 10 % by private health insurance (PKV). In the following calculations, statements are made exclusively for GKV households. All households with persons with private health insurance were excluded.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>March 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is derived from the Income and Consumption Survey (EVS) of the Federal Statistical Office, which is surveyed every five years in around 40,000 private households. The data is calculated by the Technical University of Berlin (Department of Empirical Health Economics).<br><br>GKV households with high expenditures on health are defined as households whose expenditures on health are larger than 10 or larger than 25 % of their financial resources (measured as total consumption expenditures) minus a standardized amount to cover basic needs. The standardized amount to cover basic needs includes expenditures on food, rent, and energy and is adjusted for household size. Also included are those households with health care expenditures whose financial resources are insufficient to meet this subsistence level. Only privately made self-payments ("out-of-pocket") are taken into account, i.e. payments at the time of claiming the benefit that are not covered by the statutory health insurance (e.g. co-payments). Long-term care is also excluded. In addition, the EVS refers only to private households, so that people living in communal facilities or homeless people are not included. This probably results in an underestimation of health care expenditure in the older age groups.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is derived from the Income and Consumption Survey (EVS) of the Federal Statistical Office, which is surveyed every five years in around 40,000 private households. The data is calculated by the Technical University of Berlin (Department of Empirical Health Economics).<br><br>GKV households with high expenditures on health are defined as households whose expenditures on health are larger than 10 or larger than 25 % of their financial resources (measured as total consumption expenditures) minus a standardized amount to cover basic needs. The standardized amount to cover basic needs includes expenditures on food, rent, and energy and is adjusted for household size. Also included are those households with health care expenditures whose financial resources are insufficient to meet this subsistence level. Only privately made self-payments ("out-of-pocket") are taken into account, i.e. payments at the time of claiming the benefit that are not covered by the statutory health insurance (e.g. co-payments). Long-term care is also excluded. In addition, the EVS refers only to private households, so that people living in communal facilities or homeless people are not included. This probably results in an underestimation of health care expenditure in the older age groups.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p>Not available.</p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p>Not available.</p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>Not applicable.</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Every 5 years</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>19 July 2023</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>Not applicable.</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Every 5 years</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>19 July 2023</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1065,6 +1077,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -2334,12 +2350,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

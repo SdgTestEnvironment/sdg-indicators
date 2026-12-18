@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -901,105 +901,117 @@ data-event-label="Change to Sources tab"
     <h3>Zusagen und Bruttoauszahlungen öffentlicher Entwicklungsleistungen für Stipendien und kalkulatorische Studienplatzkosten</h3>
   
 
-    <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>Die Zeitreihe zeigt die Summe der Bruttoausgaben der öffentlichen Entwicklungszusammenarbeit (Official Development Assistance, ODA) Deutschlands für Stipendien. Dazu zählen Studienbeihilfen für einzelne Studierende und Zuwendungen an Auszubildende aus ODA-Empfängerländern in Deutschland. ODA für Stipendien sind mit dem Code E01 gekennzeichnet.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der nationalen Metadaten</th>
-          <td>20. Februar 2026</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Förderbereich, Art der öffentlichen Entwicklungsleistung</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>Die Zeitreihe zeigt die Summe der Bruttoausgaben der öffentlichen Entwicklungszusammenarbeit (Official Development Assistance, ODA) Deutschlands für Stipendien. Dazu zählen Studienbeihilfen für einzelne Studierende und Zuwendungen an Auszubildende aus ODA-Empfängerländern in Deutschland. ODA für Stipendien sind mit dem Code E01 gekennzeichnet.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der nationalen Metadaten</th>
+            <td>20. Februar 2026</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Förderbereich, Art der öffentlichen Entwicklungsleistung</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN-Metadaten</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-0B-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-04-0B-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Vergleichbarkeit</th>
-          <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie zeigt die Summe der Bruttoausgaben der öffentlichen Entwicklungszusammenarbeit (Official Development Assistance, ODA) Deutschlands für Stipendien, während die UN-Metadaten die empfangenen Bruttoentwicklungsausgaben aus Sicht der Entwicklungsländer vorsehen. Der Indikator bezieht sich auf Entwicklungsländer, zu denen Deutschland nicht zählt.<br>Außerdem ist zu beachten, dass die UN-Metadaten nicht die erforderlichen Förderbereichsschlüssel und/oder Arten von Hilfen benennen.</td>
-        </tr>
-        <tr>
-          <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
-          <td>Juli 2017</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN-Metadaten</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-04-0B-01.pdf" target="_blank" onclick="return confirm_alert('der Statistischen Division der Vereinten Nationen','De');">https://unstats.un.org/sdgs/metadata/files/Metadata-04-0B-01.pdf <span class="visuallyhidden">in neuem Fenster öffnen</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Vergleichbarkeit</th>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie zeigt die Summe der Bruttoausgaben der öffentlichen Entwicklungszusammenarbeit (Official Development Assistance, ODA) Deutschlands für Stipendien, während die UN-Metadaten die empfangenen Bruttoentwicklungsausgaben aus Sicht der Entwicklungsländer vorsehen. Der Indikator bezieht sich auf Entwicklungsländer, zu denen Deutschland nicht zählt.<br>Außerdem ist zu beachten, dass die UN-Metadaten nicht die erforderlichen Förderbereichsschlüssel und/oder Arten von Hilfen benennen.</td>
+          </tr>
+          <tr>
+            <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
+            <td>Juli 2017</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Beschreibung der Daten</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Beschreibung</th>
-          <td>ODA wird definiert als Finanzströme an Länder und Gebiete in der Liste des OECD-Entwicklungsausschusses (DAC) sowie an multilaterale internationale Organisationen, die: <br><br>i) von öffentlichen Stellen, einschließlich bundesstaatlicher und lokaler Regierungen, oder von deren Exekutivorganen bereitgestellt werden und <br>ii) konzessionär (d.h. Zuschüsse und zinsgünstige Kredite) und mit dem Hauptziel der Förderung der wirtschaftlichen und sozialen Entwicklung von Entwicklungsländern vergeben werden.<br><br>Die DAC-Liste der ODA-berechtigten Länder wird in der Regel alle drei Jahre vom DAC auf Basis der Einkommenskategorien der Weltbank aktualisiert.<br><br>Seit den 1960er-Jahren meldet Deutschland jährlich die öffentlichen und privaten Leistungen für Entwicklungszusammenarbeit an den DAC. Seit Oktober 2005 werden die Daten der Statistik der öffentlichen Entwicklungszusammenarbeit und sonstiger öffentlicher und privater Leistungen an Entwicklungsländer durch das Statistische Bundesamt erhoben und aufbereitet.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Beschreibung der Daten</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Beschreibung</th>
+            <td>ODA wird definiert als Finanzströme an Länder und Gebiete in der Liste des OECD-Entwicklungsausschusses (DAC) sowie an multilaterale internationale Organisationen, die: <br><br>i) von öffentlichen Stellen, einschließlich bundesstaatlicher und lokaler Regierungen, oder von deren Exekutivorganen bereitgestellt werden und <br>ii) konzessionär (d.h. Zuschüsse und zinsgünstige Kredite) und mit dem Hauptziel der Förderung der wirtschaftlichen und sozialen Entwicklung von Entwicklungsländern vergeben werden.<br><br>Die DAC-Liste der ODA-berechtigten Länder wird in der Regel alle drei Jahre vom DAC auf Basis der Einkommenskategorien der Weltbank aktualisiert.<br><br>Seit den 1960er-Jahren meldet Deutschland jährlich die öffentlichen und privaten Leistungen für Entwicklungszusammenarbeit an den DAC. Seit Oktober 2005 werden die Daten der Statistik der öffentlichen Entwicklungszusammenarbeit und sonstiger öffentlicher und privater Leistungen an Entwicklungsländer durch das Statistische Bundesamt erhoben und aufbereitet.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadaten zur Datenquelle</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadaten</th>
-          <td>
-            
-            <p><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">Allgemeine Informationen zu ODA sowie zu jüngsten und zukünftigen Änderungen in der Methodik (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">Liste der OECD-DAC-Förderbereichsschlüssel (purpose codes) und Zusammenarbeitstypen (channel codes) (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-            <p><a href="http://oe.cd/dac-list" target="_blank">Liste der ODA-Empfängerländer (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadaten zur Datenquelle</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadaten</th>
+            <td>
+              
+              <p><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">Allgemeine Informationen zu ODA sowie zu jüngsten und zukünftigen Änderungen in der Methodik (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">Liste der OECD-DAC-Förderbereichsschlüssel (purpose codes) und Zusammenarbeitstypen (channel codes) (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+              <p><a href="http://oe.cd/dac-list" target="_blank">Liste der ODA-Empfängerländer (nicht auf Deutsch verfügbar) <span class="visuallyhidden">in neuem Fenster öffnen</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Aktualität und Periodizität</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Aktualität</th>
-          <td>t + 11 Monate</td>
-        </tr>
-        <tr>
-          <th scope="row">Periodizität</th>
-          <td>Jährlich</td>
-        </tr>
-        <tr>
-          <th scope="row">Letzte Datenaktualisierung</th>
-          <td>5. Juni 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Aktualität und Periodizität</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Aktualität</th>
+            <td>t + 11 Monate</td>
+          </tr>
+          <tr>
+            <th scope="row">Periodizität</th>
+            <td>Jährlich</td>
+          </tr>
+          <tr>
+            <th scope="row">Letzte Datenaktualisierung</th>
+            <td>5. Juni 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Berechnungsmethode</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Maßeinheit</th>
-          <td>Millionen USD, konstante Preise (2024), Millionen EUR</td>
-        </tr>
-        <tr>
-          <th scope="row">Berechnung</th>
-          <td>Nicht verfügbar.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Berechnungsmethode</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Maßeinheit</th>
+            <td>Millionen USD, konstante Preise (2024), Millionen EUR</td>
+          </tr>
+          <tr>
+            <th scope="row">Berechnung</th>
+            <td>Nicht verfügbar.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1069,6 +1081,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -1967,12 +1983,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

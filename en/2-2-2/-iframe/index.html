@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -709,101 +709,113 @@ data-event-label="Change to Sources tab"
     <h3>Wasting and Overweight</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures the age-standardised prevalence of malnutrition among children aged 3-4 years (population status: 31.12.2015). Overweight is defined as weight-for-height (weight in relation to height) above plus two standard deviation from the median of the World Health Organization (WHO) Child Growth Standards.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>7 June 2023</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Type of malnutrition, Sex</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures the age-standardised prevalence of malnutrition among children aged 3-4 years (population status: 31.12.2015). Overweight is defined as weight-for-height (weight in relation to height) above plus two standard deviation from the median of the World Health Organization (WHO) Child Growth Standards.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>7 June 2023</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Type of malnutrition, Sex</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-02a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-02a.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is partly compliant with the UN metadata. It covers only the range of 3- and 4-year-old children instead of 0- to 4- year olds.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>March 2025</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-02a.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-02-02-02a.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is partly compliant with the UN metadata. It covers only the range of 3- and 4-year-old children instead of 0- to 4- year olds.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>March 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>The data is derived on the “German Health Interview and Examination Survey for Children and Adolescents” (KiGGS). KiGGS is part of the health monitoring system at the Robert Koch Institute (RKI) and includes cross-sectional surveys of children and adolescents. KiGGS repeatedly supplies data, representative of the country as a whole, on the health of under 18-year-olds.<br><br>The first KiGGS baseline study took place between 2003 and 2006 in the form of an interview and examination survey. The first follow-up study called KiGGS Wave 1 began in 2009 and ended in 2012. In this wave, the data was obtained by telephone interviews. KiGGS Wave 2 started in September 2014 and ended in August 2017. In addition to the interviews, the study program also included physical examinations, laboratory analysis of blood and urine samples as well as physical tests.<br><br>The data of the first KiGGS baseline study (2003-2006) is based on a special evaluation.<br>In the examination part of KiGGS Wave 2 (2014-2017) children aged 3-17 years were included. Therefore, data on height and weight for the age group under 5 years is only available for 3- and 4-year-old children (n=215 girls and n=221 boys).</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>The data is derived on the “German Health Interview and Examination Survey for Children and Adolescents” (KiGGS). KiGGS is part of the health monitoring system at the Robert Koch Institute (RKI) and includes cross-sectional surveys of children and adolescents. KiGGS repeatedly supplies data, representative of the country as a whole, on the health of under 18-year-olds.<br><br>The first KiGGS baseline study took place between 2003 and 2006 in the form of an interview and examination survey. The first follow-up study called KiGGS Wave 1 began in 2009 and ended in 2012. In this wave, the data was obtained by telephone interviews. KiGGS Wave 2 started in September 2014 and ended in August 2017. In addition to the interviews, the study program also included physical examinations, laboratory analysis of blood and urine samples as well as physical tests.<br><br>The data of the first KiGGS baseline study (2003-2006) is based on a special evaluation.<br>In the examination part of KiGGS Wave 2 (2014-2017) children aged 3-17 years were included. Therefore, data on height and weight for the age group under 5 years is only available for 3- and 4-year-old children (n=215 girls and n=221 boys).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="https://www.rki.de/EN/Topics/Noncommunicable-diseases/Health-surveys/Studies/KiGGS/kiggs_english_start.html" target="_blank">German Health Interview and Examination Survey for Children and Adolescents (KiGGS) <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="https://www.rki.de/EN/Topics/Noncommunicable-diseases/Health-surveys/Studies/KiGGS/kiggs_english_start.html" target="_blank">German Health Interview and Examination Survey for Children and Adolescents (KiGGS) <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 12 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Irregular</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>6 October 2021</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 12 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Irregular</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>6 October 2021</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Percentage</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Percentage</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -873,6 +885,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -1740,12 +1756,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

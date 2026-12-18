@@ -149,7 +149,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218082148">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218084716">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -901,103 +901,115 @@ data-event-label="Change to Sources tab"
     <h3>Commitments and gross disbursements of Official Development Assistance to Public-Private Partnerships (PPP) for infrastructure</h3>
   
 
-    <h4>1. General information on the time series</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Definition</th>
-          <td>The time series measures German official development assistance (ODA) to public-private partnerships (PPP) for infrastructure. It is measured in commitments of the resources to the partner country (versus disbursements of resources). ODA is defined as aid provided by official agencies that promotes and specifically targets the economic development and welfare of developing countries. For ODA flows, data on the sector of destination are recorded using 5-digit codes so called purpose codes. Infrastructure is defined using the following purpose codes:<br>   - Water supply and sanitation - large systems (CRS code 14020)<br>   - Water supply - large systems (CRS code 14021)<br>   - Sanitation - large systems (CRS code 14022)<br>   - Basic drinking water supply and basic sanitation (CRS code 14030)<br>   - Basic drinking water supply (CRS code 14031)<br>   - Basic sanitation (CRS code 14032)<br>   - Waste management/disposal (CRS code 14050) <br>   - Public transport services (CRS code 21012)<br>   - Road transport (CRS code 2102x)<br>   - Rail transport (CRS code 21030)<br>   - Water transport (CRS code 21040)<br>   - Air transport (CRS code 21050)<br>   - Telecommunications (CRS code 22020)<br>   - Information and communication technology (ICT) (CRS code 22040)<br>   - Energy generation, renewable sources (CRS codes 232xx)<br>   - Energy generation, non-renewable sources (CRS codes 233xx)<br>   - Hybrid energy plants (CRS codes 234xx)<br>   - Heat plants (CRS code 23610)<br>   - Electric power transmission and distribution (centralised grids) (CRS code 23630)<br>   - Electric power transmission and distribution (isolated mini-grids) (CRS code 23631)<br>   - Electric mobility infrastructures (CRS code 23642).<br>The differentiation of PPP is done via the channel codes (here PPP without networks).</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of national metadata</th>
-          <td>22 December 2021</td>
-        </tr>
-        <tr>
-          <th scope="row">Disaggregation</th>
-          <td>Type of Official Development Assistance</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>1. General information on the time series</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Definition</th>
+            <td>The time series measures German official development assistance (ODA) to public-private partnerships (PPP) for infrastructure. It is measured in commitments of the resources to the partner country (versus disbursements of resources). ODA is defined as aid provided by official agencies that promotes and specifically targets the economic development and welfare of developing countries. For ODA flows, data on the sector of destination are recorded using 5-digit codes so called purpose codes. Infrastructure is defined using the following purpose codes:<br>   - Water supply and sanitation - large systems (CRS code 14020)<br>   - Water supply - large systems (CRS code 14021)<br>   - Sanitation - large systems (CRS code 14022)<br>   - Basic drinking water supply and basic sanitation (CRS code 14030)<br>   - Basic drinking water supply (CRS code 14031)<br>   - Basic sanitation (CRS code 14032)<br>   - Waste management/disposal (CRS code 14050) <br>   - Public transport services (CRS code 21012)<br>   - Road transport (CRS code 2102x)<br>   - Rail transport (CRS code 21030)<br>   - Water transport (CRS code 21040)<br>   - Air transport (CRS code 21050)<br>   - Telecommunications (CRS code 22020)<br>   - Information and communication technology (ICT) (CRS code 22040)<br>   - Energy generation, renewable sources (CRS codes 232xx)<br>   - Energy generation, non-renewable sources (CRS codes 233xx)<br>   - Hybrid energy plants (CRS codes 234xx)<br>   - Heat plants (CRS code 23610)<br>   - Electric power transmission and distribution (centralised grids) (CRS code 23630)<br>   - Electric power transmission and distribution (isolated mini-grids) (CRS code 23631)<br>   - Electric mobility infrastructures (CRS code 23642).<br>The differentiation of PPP is done via the channel codes (here PPP without networks).</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of national metadata</th>
+            <td>22 December 2021</td>
+          </tr>
+          <tr>
+            <th scope="row">Disaggregation</th>
+            <td>Type of Official Development Assistance</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>2. Comparability with the UN metadata</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">UN metadata</th>
-          <td>
-            
-            <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
-            
-          </td>
-        </tr>
-        <tr>
-          <th scope="row">Comparability</th>
-          <td>The time series is compliant with the UN metadata.</td>
-        </tr>
-        <tr>
-          <th scope="row">Date of UN metadata at date of comparison</th>
-          <td>September 2020</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>2. Comparability with the UN metadata</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">UN metadata</th>
+            <td>
+              
+              <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf" target="_blank" onclick="return confirm_alert('the Statistical Division of the UN','En');">https://unstats.un.org/sdgs/metadata/files/Metadata-17-17-01.pdf <span class="visuallyhidden">opens in a new window</span></a>
+              
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Comparability</th>
+            <td>The time series is compliant with the UN metadata.</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of UN metadata at date of comparison</th>
+            <td>September 2020</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>3. Data description</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Description</th>
-          <td>ODA is the resource flows to countries and territories on the OECD Development Assistance Committee (DAC) List of ODA Recipients and to multilateral development institutions that are:<br><br>i) Provided by official agencies, including state and local governments, or by their executive agencies; and<br>ii) Concessional (i.e. grants and soft loans) and administered with the promotion of the economic development and welfare of developing countries as the main objective.<br><br>The DAC list of countries eligible to receive ODA is updated every three years and is based on per capita income.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>3. Data description</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Description</th>
+            <td>ODA is the resource flows to countries and territories on the OECD Development Assistance Committee (DAC) List of ODA Recipients and to multilateral development institutions that are:<br><br>i) Provided by official agencies, including state and local governments, or by their executive agencies; and<br>ii) Concessional (i.e. grants and soft loans) and administered with the promotion of the economic development and welfare of developing countries as the main objective.<br><br>The DAC list of countries eligible to receive ODA is updated every three years and is based on per capita income.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>4. Metadata on the data source</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Metadata</th>
-          <td>
-            
-            <p><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">General information on ODA as well as recent and future changes in methodology <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-            <p><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">List of the OECD DAC purpose codes and channel codes <span class="visuallyhidden">opens in a new window</span></a></p>
-            
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>4. Metadata on the data source</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Metadata</th>
+            <td>
+              
+              <p><a href="http://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/What-is-ODA.pdf" target="_blank">General information on ODA as well as recent and future changes in methodology <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+              <p><a href="https://www.oecd.org/dac/financing-sustainable-development/development-finance-standards/dacandcrscodelists.htm" target="_blank">List of the OECD DAC purpose codes and channel codes <span class="visuallyhidden">opens in a new window</span></a></p>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>5. Timeliness and frequency</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Timeliness</th>
-          <td>t + 11 months</td>
-        </tr>
-        <tr>
-          <th scope="row">Frequency</th>
-          <td>Annual</td>
-        </tr>
-        <tr>
-          <th scope="row">Last data update</th>
-          <td>22 July 2026</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>5. Timeliness and frequency</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Timeliness</th>
+            <td>t + 11 months</td>
+          </tr>
+          <tr>
+            <th scope="row">Frequency</th>
+            <td>Annual</td>
+          </tr>
+          <tr>
+            <th scope="row">Last data update</th>
+            <td>22 July 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h4>6. Calculation method</h4>
-    <table class="table metadata-content">
-      <tbody>
-        <tr>
-          <th scope="row">Unit of measurement</th>
-          <td>Million EUR, Million USD, constant prices (2024)</td>
-        </tr>
-        <tr>
-          <th scope="row">Calculation</th>
-          <td>Not available.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="metadata-block">
+      <h4>6. Calculation method</h4>
+      <table class="table metadata-content">
+        <tbody>
+          <tr>
+            <th scope="row">Unit of measurement</th>
+            <td>Million EUR, Million USD, constant prices (2024)</td>
+          </tr>
+          <tr>
+            <th scope="row">Calculation</th>
+            <td>Not available.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   
   </section>
   
@@ -1067,6 +1079,10 @@ data-event-label="Change to Sources tab"
       page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
       (copy.querySelector('summary') || copy.querySelector('h3')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
+      // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
+      page.querySelectorAll('.metadata-block').forEach(function (block) {
+        block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
+      });
       page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
       print.appendChild(page);
     });
@@ -1965,12 +1981,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218082148'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261218084716'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218082148"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261218084716"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
