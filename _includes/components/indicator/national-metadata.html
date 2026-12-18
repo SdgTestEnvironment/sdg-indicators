@@ -27,12 +27,12 @@
     <table class="table metadata-content">
       <tbody>
         <tr>
-          <th scope="row">{{ labels.title_1_1 }}</th>
-          <td>{{ item.national_metadata_date | default: na }}</td>
-        </tr>
-        <tr>
           <th scope="row">{{ labels.title_1_2 }}</th>
           <td>{{ item.definition | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_1_1 }}</th>
+          <td>{{ item.national_metadata_date | default: na }}</td>
         </tr>
         <tr>
           <th scope="row">{{ labels.title_1_3 }}</th>
@@ -44,10 +44,6 @@
     <h4>2. {{ labels.title_2 }}</h4>
     <table class="table metadata-content">
       <tbody>
-        <tr>
-          <th scope="row">{{ labels.title_2_1 }}</th>
-          <td>{{ item.un_metadata_date | default: na }}</td>
-        </tr>
         <tr>
           <th scope="row">{{ labels.title_2_2 }}</th>
           <td>
@@ -61,6 +57,10 @@
         <tr>
           <th scope="row">{{ labels.title_2_3 }}</th>
           <td>{{ item.comparability | default: na }}</td>
+        </tr>
+        <tr>
+          <th scope="row">{{ labels.title_2_1 }}</th>
+          <td>{{ item.un_metadata_date | default: na }}</td>
         </tr>
       </tbody>
     </table>

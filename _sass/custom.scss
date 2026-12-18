@@ -337,14 +337,19 @@ h3.h3bold {
 // national metadata tab on indicator pages (_includes/components/indicator/national-metadata.html)
 .national-metadata {
   h4 {
+    font-size: 20px;
     font-weight: bold;
-    margin-top: 25px;
-    margin-bottom: 5px;
+    margin-top: 45px;
+    margin-bottom: 20px;
   }
 
   // same column widths in all six tables of a time series
   table {
     table-layout: fixed;
+  }
+  // line between heading and first row
+  table tr:first-child > * {
+    border-top-width: 1px;
   }
   th {
     width: 25%;
@@ -352,6 +357,13 @@ h3.h3bold {
   th, td {
     overflow-wrap: anywhere;
     hyphens: auto;
+  }
+  // hyphenate long words only: minimum length of word, part before and part after hyphen
+  th {
+    hyphenate-limit-chars: 14 6 5;
+  }
+  td {
+    hyphenate-limit-chars: 20 7 7;
   }
   td p:last-child {
     margin-bottom: 0;
