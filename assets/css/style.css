@@ -3356,16 +3356,23 @@ h3.h3bold {
   font-weight: bold; }
 
 .national-metadata h4 {
+  font-size: 20px;
   font-weight: bold;
-  margin-top: 25px;
-  margin-bottom: 5px; }
+  margin-top: 45px;
+  margin-bottom: 20px; }
 .national-metadata table {
   table-layout: fixed; }
+.national-metadata table tr:first-child > * {
+  border-top-width: 1px; }
 .national-metadata th {
   width: 25%; }
 .national-metadata th, .national-metadata td {
   overflow-wrap: anywhere;
   hyphens: auto; }
+.national-metadata th {
+  hyphenate-limit-chars: 14 6 5; }
+.national-metadata td {
+  hyphenate-limit-chars: 20 7 7; }
 .national-metadata td p:last-child {
   margin-bottom: 0; }
 .national-metadata details {
