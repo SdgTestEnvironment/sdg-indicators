@@ -162,7 +162,7 @@
           <td>
             <div class="print-header">
               <img src="{{ page.logo.src }}" alt="{{ page.logo.alt | escape }}" />
-              <div>SDG {{ page.t.general.indicator }} {{ page.indicator.number }}<br>{{ site.email_contacts.questions }}</div>
+              <div>SDG {{ page.t.general.indicator }} {{ page.indicator.number }}<br><a href="mailto:{{ site.email_contacts.questions }}">{{ site.email_contacts.questions }}</a></div>
             </div>
           </td>
         </tr>
@@ -179,7 +179,7 @@
               </tbody>
             </table>
             <div class="national-metadata"></div>
-            <p class="print-source"></p>
+            <p class="print-source"><a></a>, <span></span></p>
           </td>
         </tr>
       </tbody>
@@ -221,7 +221,21 @@
       page.querySelectorAll('.metadata-block').forEach(function (block) {
         block.classList.toggle('metadata-block-long', block.textContent.length > 1200);
       });
-      page.querySelector('.print-source').textContent = window.location.href.split('#')[0] + ', ' + date;
+      // Links: Text, Doppelpunkt, neue Zeile, anklickbare Adresse (Links, die nur aus der Adresse bestehen, bleiben)
+      page.querySelectorAll('.metadata-content a').forEach(function (link) {
+        link.querySelectorAll('.visuallyhidden').forEach(function (hidden) { hidden.remove(); });
+        var label = link.textContent.trim();
+        var url = link.getAttribute('href');
+        link.textContent = url;
+        if (label !== url) {
+          link.before(label.replace(/:$/, '') + ':', document.createElement('br'));
+        }
+      });
+      var address = window.location.href.split('#')[0];
+      var source = page.querySelector('.print-source a');
+      source.href = address;
+      source.textContent = address;
+      page.querySelector('.print-source span').textContent = date;
       print.appendChild(page);
     });
     document.body.appendChild(print);

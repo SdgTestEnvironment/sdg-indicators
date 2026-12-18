@@ -413,10 +413,10 @@ map_layers:
     label: indicator.map
 
 progressive_web_app:
-  enabled: true
+  enabled: false
   name: SDG Indikatoren für Deutschland
   short_name: SDGs Deutschland
-  precaching: true
+  precaching: false
 
 proxy_indicators:
   label: Proxy

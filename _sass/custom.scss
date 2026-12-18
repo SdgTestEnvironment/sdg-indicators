@@ -441,14 +441,8 @@ h3.h3bold {
       background: transparent !important;
     }
     a {
+      color: #0563c1 !important;
       text-decoration: underline;
-    }
-    // the address of a link is lost on paper
-    td p a:after {
-      content: ' (' attr(href) ')';
-    }
-    .visuallyhidden {
-      display: none;
     }
 
     // every time series starts on a new page
@@ -504,7 +498,7 @@ h3.h3bold {
 
     h4 {
       font-size: 12pt;
-      margin-top: 15pt;
+      margin-top: 26pt;
       margin-bottom: 5pt;
       break-after: avoid;
       break-inside: avoid;
@@ -526,15 +520,31 @@ h3.h3bold {
     .metadata-block-long {
       break-inside: auto;
     }
+    // blocks instead of table cells: browsers may repeat table borders after a page break
     .metadata-content {
+      display: block;
       width: 100%;
       margin-bottom: 0;
+      border-top: 1px solid #dee2e6;
 
+      tbody {
+        display: block;
+      }
+      tr {
+        display: flow-root;
+        border-bottom: 1px solid #dee2e6;
+      }
+      th, td {
+        display: block;
+        border: none !important;
+      }
       th {
+        float: left;
         width: 28%;
       }
       // long texts may continue on the next page, but not with single lines
       td {
+        margin-left: 28%;
         orphans: 3;
         widows: 3;
       }
