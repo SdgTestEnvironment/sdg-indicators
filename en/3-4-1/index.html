@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218104310">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261221063429">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1117,16 +1117,16 @@ data-event-label="Change to Sources tab"
 
   
   <section class="national-metadata-series">
-    <h3>Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease</h3>
+    <h4 style="margin-top: 20px; margin-bottom: 5px;">Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease</h4>
   
 
     <div class="metadata-block">
-      <h4>1. General information on the time series</h4>
+      <h5 style= "margin-top: 20px;"1. General information on the time series</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>The time series measures the number of deaths of persons aged 30-70 years, expressed per 1,000 classified with the following ICD-10-diagnosis codes:<br><br>a) Cardiovascular disease: I00-I99<br>b) Cancer: COO-C97<br>c) Diabetes mellitus: E10-E14<br>d) Chronic respiratory disease: J30-J98<br><br>ICD-10 is the International Statistical Classification of Diseases and Related Health Problems 10th Revision (German Modification).</td>
+            <td>The time series shows the probability of dying from (a) diseases of the circulatory system, (b) malignant neoplasms, (c) diabetes mellitus, or (d) chronic respiratory diseases between the ages of 30 and just under 70.<br><br>Classification is based on ICD-10 codes. ICD-10 is the 10th Revision of the International Statistical Classification of Diseases and Related Health Problems. In its German Modification (ICD-10-GM), it serves as the official classification system for coding diagnoses in outpatient and inpatient care in Germany.<br><br>The following ICD-10 codes are included:<br><br><strong>I00-I99:</strong> (a) Diseases of the circulatory system<br><br><strong>COO-C97:</strong> (b) Malignant neoplasms<br><br><strong>E10-E14:</strong> (c) Diabetes mellitus<br><br><strong>J30-J98:</strong> (d) Chronic respiratory disease</td>
           </tr>
           <tr>
             <th scope="row">Date of national metadata</th>
@@ -1141,7 +1141,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Comparability with the UN metadata</h4>
+      <h5 style= "margin-top: 20px;"2. Comparability with the UN metadata</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1154,7 +1154,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Comparability</th>
-            <td>The time series is not compliant with the UN metadata, but provides additional information. It only contains the number of persons having died from the above listed diseases in a given age class whereas the UN metadata requesst the probability of dying between the ages of 30 and 70 years (by using life table methods). The probability is defined as the percentage of 30-year-old-people who would die before their 70th birthday from the mentioned diseases.</td>
+            <td>The time series is compliant with the UN metadata.</td>
           </tr>
           <tr>
             <th scope="row">Date of UN metadata at date of comparison</th>
@@ -1165,19 +1165,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Data description</h4>
+      <h5 style= "margin-top: 20px;"3. Data description</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Description</th>
-            <td>The data is derived from the causes of death statistics conducted by the Federal Statistical Office (analysis of the official death certificates).</td>
+            <td>The number of deaths is taken from the Federal Statistical Office’s statistics on causes of death and is based on an analysis of death certificates issued by medical doctors.<br><br>The calculation uses the retroactively calculated average population figures from the Federal Statistical Office. For the year 2010, these figures are based on the 2011 Census as well as migration, birth, and death statistics; for the years 2012 through 2021, the calculation was performed accordingly based on the 2022 Census.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadata on the data source</h4>
+      <h5 style= "margin-top: 20px;"4. Metadata on the data source</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1193,7 +1193,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Timeliness and frequency</h4>
+      <h5 style= "margin-top: 20px;"5. Timeliness and frequency</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1213,7 +1213,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Calculation method</h4>
+      <h5 style= "margin-top: 20px;"6. Calculation method</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -2266,12 +2266,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218104310'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261221063429'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218104310"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261221063429"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

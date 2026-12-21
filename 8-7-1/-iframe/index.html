@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218104310">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261221063429">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -343,7 +343,7 @@ layout-indicator-iframe
   data-dataschema="{&quot;fields&quot;:[{&quot;name&quot;:&quot;Year&quot;,&quot;type&quot;:&quot;integer&quot;,&quot;title&quot;:&quot;Jahr&quot;},{&quot;name&quot;:&quot;Units&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;Anzahl&quot;,&quot;Je 100 000 Einwohner/-innen&quot;,&quot;Prozent&quot;,&quot;&quot;]},&quot;title&quot;:&quot;Units&quot;},{&quot;name&quot;:&quot;age group&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;13 Jahre und jünger&quot;,&quot;14 bis unter 18 Jahre&quot;,&quot;&quot;]},&quot;title&quot;:&quot;Altersklasse&quot;},{&quot;name&quot;:&quot;sex&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;Weiblich&quot;,&quot;Männlich&quot;,&quot;&quot;]},&quot;title&quot;:&quot;Geschlecht&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_0&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;|&quot;,&quot;0&quot;,&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_0&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_1&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;0.0&quot;,&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_1&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_2&quot;,&quot;type&quot;:&quot;number&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_2&quot;},{&quot;name&quot;:&quot;Value&quot;,&quot;type&quot;:&quot;number&quot;,&quot;title&quot;:&quot;Wert&quot;}]}"
   data-compositebreakdownlabel=""
   data-precision="[{&quot;unit&quot;:&quot;Anzahl&quot;,&quot;decimals&quot;:0},{&quot;unit&quot;:&quot;Je 100 000 Einwohner/-innen&quot;,&quot;decimals&quot;:1},{&quot;unit&quot;:&quot;Prozent&quot;,&quot;decimals&quot;:3}]"
-  data-graphstepsize="[{&quot;unit&quot;:&quot;Anzahl&quot;,&quot;step&quot;:10.0},{&quot;unit&quot;:&quot;Je 100 000 Einwohner/-innen&quot;,&quot;step&quot;:2.0},{&quot;unit&quot;:&quot;Prozent&quot;,&quot;step&quot;:0.001}]"
+  data-graphstepsize="[{&quot;unit&quot;:&quot;Anzahl&quot;,&quot;step&quot;:10.0},{&quot;unit&quot;:&quot;Je 100 000 Einwohner/-innen&quot;,&quot;step&quot;:0.5},{&quot;unit&quot;:&quot;Prozent&quot;,&quot;step&quot;:0.001}]"
   data-proxy=""
   data-proxyseries="null"
 >
@@ -1510,16 +1510,16 @@ data-event-label="Change to Sources tab"
 
   
   <section class="national-metadata-series">
-    <h3>Opfer von Kinderarbeit</h3>
+    <h4 style="margin-top: 20px; margin-bottom: 5px;">Opfer von Kinderarbeit</h4>
   
 
     <div class="metadata-block">
-      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <h5 style= "margin-top: 20px;"1. Allgemeine Angaben zur Zeitreihe</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>Die Zeitreihe stellt die Opfer von Kinderarbeit absolut, je 100&nbsp;000 Einwohner/-innen (=Opfergefährdungszahl), sowie in Prozent dar.<br><br>Folgende Straftatenschlüssel werden gemäß dem nationalen Straftatenkatalog berücksichtigt:<br><br>Bis zum Berichtsjahr 2016:<br>• 231300: Kinderhandel § 236 StGB<br>• 236000: Menschenhandel zum Zweck der sexuellen Ausbeutung gemäß § 232 StGB<br>• 237000: Menschenhandel zum Zweck der Ausbeutung der Arbeitskraft gemäß § 233 StGB<br><br>Ab dem Berichtsjahr 2017:<br>• 231300: Kinderhandel § 236 StGB<br>• 239100: Menschenhandel § 232 StGB<br>• 239210: Veranlassen zur Aufnahme oder Fortsetzung der Prostitution oder zu sexuellen Handlungen, durch die eine Person ausgebeutet wird § 232a Abs. 1 bis 5 StGB<br>• 239300: Zwangsarbeit § 232b StGB<br>• 239400: Ausbeutung der Arbeitskraft § 233 StGB<br>• 239500: Ausbeutung unter Ausnutzung einer Freiheitsberaubung § 233a StGB<br><br>Es werden sowohl vollendete als auch versuchte Straftaten erfasst.</td>
+            <td>Die Zeitreihe stellt die Opfer von Kinderarbeit absolut, je 100&nbsp;000 Einwohner/-innen (=Opfergefährdungszahl), sowie in Prozent dar.<br><br>Folgende Straftatenschlüssel werden gemäß dem nationalen Straftatenkatalog berücksichtigt:<br><br>Bis zum Berichtsjahr 2016:<br><br><strong>231300:</strong> Kinderhandel § 236 StGB<br><br><strong>236000:</strong> Menschenhandel zum Zweck der sexuellen Ausbeutung gemäß § 232 StGB<br><br><strong>237000:</strong> Menschenhandel zum Zweck der Ausbeutung der Arbeitskraft gemäß § 233 StGB<br><br><u>Ab dem Berichtsjahr 2017:</u><br><br><strong>231300:</strong> Kinderhandel § 236 StGB<br><br><strong>239100:</strong> Menschenhandel § 232 StGB<br><br><strong>239210:</strong> Veranlassen zur Aufnahme oder Fortsetzung der Prostitution oder zu sexuellen Handlungen, durch die eine Person ausgebeutet wird § 232a Abs. 1 bis 5 StGB<br><br><strong>239300:</strong> Zwangsarbeit § 232b StGB<br><br><strong>239400:</strong> Ausbeutung der Arbeitskraft § 233 StGB<br><br><strong>239500:</strong> Ausbeutung unter Ausnutzung einer Freiheitsberaubung § 233a StGB<br><br>Es werden sowohl vollendete als auch versuchte Straftaten erfasst.</td>
           </tr>
           <tr>
             <th scope="row">Stand der nationalen Metadaten</th>
@@ -1534,7 +1534,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <h5 style= "margin-top: 20px;"2. Vergleichbarkeit mit den UN-Metadaten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1547,7 +1547,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Vergleichbarkeit</th>
-            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie fasst die Daten der Polizeilichen Kriminalstatistik (PKS) zum Straftatbestand des Menschenhandels sowie der Ausbeutung ihrer Arbeitskraft auf verschiedene Weise zusammen. Sie umfasst ausschließlich polizeilich erfasste Fälle (sogenannte Hellfeldstatistik) und beruht nicht auf Erhebungen wie etwa Viktimisierungsbefragungen.</td>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie fasst die Daten der Polizeilichen Kriminalstatistik (PKS) zum Straftatbestand des Menschenhandels sowie der Ausbeutung ihrer Arbeitskraft auf verschiedene Weise zu</td>
           </tr>
           <tr>
             <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
@@ -1558,7 +1558,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Beschreibung der Daten</h4>
+      <h5 style= "margin-top: 20px;"3. Beschreibung der Daten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1570,7 +1570,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadaten zur Datenquelle</h4>
+      <h5 style= "margin-top: 20px;"4. Metadaten zur Datenquelle</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1586,7 +1586,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Aktualität und Periodizität</h4>
+      <h5 style= "margin-top: 20px;"5. Aktualität und Periodizität</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1606,7 +1606,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Berechnungsmethode</h4>
+      <h5 style= "margin-top: 20px;"6. Berechnungsmethode</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -3055,12 +3055,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218104310'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261221063429'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218104310"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261221063429"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

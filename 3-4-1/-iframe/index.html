@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218104310">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261221063429">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -916,16 +916,16 @@ data-event-label="Change to Sources tab"
 
   
   <section class="national-metadata-series">
-    <h3>Sterblichkeitsrate infolge von Krankheiten des Kreislaufsystems, bösartigen Neubildungen, Diabetes mellitus oder chronischen Atemwegserkrankungen</h3>
+    <h4 style="margin-top: 20px; margin-bottom: 5px;">Sterblichkeitsrate infolge von Krankheiten des Kreislaufsystems, bösartigen Neubildungen, Diabetes mellitus oder chronischen Atemwegserkrankungen</h4>
   
 
     <div class="metadata-block">
-      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <h5 style= "margin-top: 20px;"1. Allgemeine Angaben zur Zeitreihe</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>Die Zeitreihe misst die Zahl der Todesfälle von Personen im Alter von 30-70 Jahren, ausgedrückt pro 1&nbsp;000 klassifiziert mit den folgenden ICD-10-Diagnosecodes:<br><br>a) Herz-Kreislauferkrankungen: I00-I99<br>b) Bösartige Neubildungen: COO-C97<br>c) Diabetes mellitus: E10-E14<br>d) Chronische Atemwegserkrankungen: J30-J98<br><br>ICD-10 ist die 10. Version der internationalen statistischen Klassifikation der Krankheiten und verwandter Gesundheitsprobleme (deutsche Modifikation).</td>
+            <td>Die Zeitreihe stellt die Wahrscheinlichkeit dar, im Alter von 30 bis unter 70 Jahren an a) Krankheiten des Kreislaufsystems, b) bösartigen Neubildungen, c) Diabetes mellitus oder d) chronischen Atemwegserkrankungen zu sterben.<br><br>Die Zuordnung erfolgt auf Grundlage der ICD-10-Codes. Die ICD-10 ist die 10. Revision der Internationalen statistischen Klassifikation der Krankheiten und verwandter Gesundheitsprobleme. In ihrer deutschen Modifikation (ICD-10-GM) dient sie als amtliche Klassifikation zur Verschlüsselung von Diagnosen in der ambulanten und stationären Versorgung in Deutschland.<br><br>Folgende ICD-10-Codes werden berücksichtigt:<br><br><strong>I00-I99:</strong> a) Krankheiten des Kreislaufsystems<br><br><strong>C00-C97:</strong> b) Bösartige Neubildungen<br><br><strong>E10-E14:</strong> c) Diabetes mellitus<br><br><strong>J30-J98:</strong> d) Chronische Atemwegserkrankungen</td>
           </tr>
           <tr>
             <th scope="row">Stand der nationalen Metadaten</th>
@@ -940,7 +940,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <h5 style= "margin-top: 20px;"2. Vergleichbarkeit mit den UN-Metadaten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -953,7 +953,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Vergleichbarkeit</th>
-            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen. Sie enthält nur die Anzahl der an den oben aufgeführten Erkrankungen verstorbenen Personen in einer bestimmten Altersklasse, während die UN-Metadaten die Sterbewahrscheinlichkeit im Alter zwischen 30 und 70 Jahren (mittels Sterbetafelverfahren) erfragen. Die Wahrscheinlichkeit ist definiert als der Prozentsatz der 30-jährigen Menschen, die vor ihrem 70. Geburtstag an den genannten Krankheiten sterben würden.</td>
+            <td>Die Zeitreihe entspricht den UN-Metadaten.</td>
           </tr>
           <tr>
             <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
@@ -964,19 +964,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Beschreibung der Daten</h4>
+      <h5 style= "margin-top: 20px;"3. Beschreibung der Daten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Beschreibung</th>
-            <td>Die Daten stammen aus der Todesursachenstatistik des Statistischen Bundesamtes (Auswertung der amtlichen Sterbeurkunden).</td>
+            <td>Die Anzahl der Sterbefälle stammt aus der Todesursachenstatistik des Statistischen Bundesamtes und basiert auf der Auswertung der von Ärztinnen und Ärzten ausgestellten Todesbescheinigungen.<br><br>Für die Berechnung werden die Daten der zurückgerechneten Durchschnittsbevölkerung des Statistischen Bundesamtes verwendet. Für das Jahr 2010 basiert sie auf dem Zensus 2011 sowie den Wanderungs-, Geburten- und Sterbestatistiken; für die Jahre 2012 bis 2021 erfolgte die Berechnung entsprechend auf Grundlage des Zensus 2022.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadaten zur Datenquelle</h4>
+      <h5 style= "margin-top: 20px;"4. Metadaten zur Datenquelle</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -992,7 +992,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Aktualität und Periodizität</h4>
+      <h5 style= "margin-top: 20px;"5. Aktualität und Periodizität</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1012,7 +1012,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Berechnungsmethode</h4>
+      <h5 style= "margin-top: 20px;"6. Berechnungsmethode</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -2007,12 +2007,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218104310'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261221063429'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218104310"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261221063429"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218104310">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261221063429">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -531,7 +531,7 @@ data-event-label="high"
   data-dataschema="{&quot;fields&quot;:[{&quot;name&quot;:&quot;Year&quot;,&quot;type&quot;:&quot;integer&quot;,&quot;title&quot;:&quot;Jahr&quot;},{&quot;name&quot;:&quot;function of government&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;Arten- und Landschaftsschutz&quot;,&quot;Kultur&quot;,&quot;&quot;]},&quot;title&quot;:&quot;Aufgabenbereich des Staates&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_0&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;r&quot;,&quot;p&quot;,&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_0&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_1&quot;,&quot;type&quot;:&quot;number&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_1&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_2&quot;,&quot;type&quot;:&quot;number&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_2&quot;},{&quot;name&quot;:&quot;Value&quot;,&quot;type&quot;:&quot;number&quot;,&quot;title&quot;:&quot;Wert&quot;}]}"
   data-compositebreakdownlabel=""
   data-precision="[{&quot;decimals&quot;:1}]"
-  data-graphstepsize="null"
+  data-graphstepsize="[{&quot;step&quot;:10.0}]"
   data-proxy=""
   data-proxyseries="null"
 >
@@ -896,16 +896,16 @@ data-event-label="Change to Sources tab"
 
   
   <section class="national-metadata-series">
-    <h3>Staatsausgaben für Arten- und Landschaftsschutz sowie Kultur</h3>
+    <h4 style="margin-top: 20px; margin-bottom: 5px;">Staatsausgaben für Arten- und Landschaftsschutz sowie für Kultur</h4>
   
 
     <div class="metadata-block">
-      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <h5 style= "margin-top: 20px;"1. Allgemeine Angaben zur Zeitreihe</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>Die Zeitreihe misst die Staatsausgaben für den Arten- und Landschaftsschutz. <br>Die staatlichen Ausgaben umfassen Ausgaben für Dienstleistungen, die für Einzelpersonen erbracht werden, und für Dienstleistungen, die auf kollektiver Basis erbracht werden (für weitere Informationen siehe COFOG-Code 5.4).</td>
+            <td>Die Zeitreihe stellt die Staatsausgaben für Arten- und Landschaftsschutz (COFOG-054) sowie für Kultur (COFOG-082) pro Kopf dar. Diese umfassen sowohl Ausgaben für Dienstleistungen, die einzelnen Personen zugutekommen, als auch solche, die auf kollektiver Basis erbracht werden.<br><br>Die Zuordnung der Staatsausgaben erfolgt auf Grundlage der UN-Klassifikation der Aufgabenbereiche des Staates (Classification of the Functions of Government, COFOG).<br><br>Folgende Aufgabenbereiche des Staates werden berücksichtigt:<br><br><strong>COFOG-054:</strong> Arten- und Landschaftsschutz<br><br><strong>COFOG-082:</strong> Kultur</td>
           </tr>
           <tr>
             <th scope="row">Stand der nationalen Metadaten</th>
@@ -920,7 +920,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <h5 style= "margin-top: 20px;"2. Vergleichbarkeit mit den UN-Metadaten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -933,7 +933,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Vergleichbarkeit</th>
-            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.</td>
+            <td>Die Zeitreihe entspricht nicht den UN-Metadaten, bietet aber zusätzliche Informationen.<br><br>Die Zeitreihe bildet nicht die Gesamtausgaben für die Erhaltung und den Schutz des Kultur- und Naturerbes ab, sondern ausschließlich die staatlichen Ausgaben. Private</td>
           </tr>
           <tr>
             <th scope="row">Stand der UN-Metadaten bei Vergleich</th>
@@ -944,19 +944,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Beschreibung der Daten</h4>
+      <h5 style= "margin-top: 20px;"3. Beschreibung der Daten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Beschreibung</th>
-            <td>Die Daten sind Bestandteil der Volkswirtschaftlichen Gesamtrechnungen des Statistischen Bundesamtes. Die Daten zu den Ausgaben des Staates sind nach der UN-Klassifikation der Aufgabenbereiche des Staates (Classification of the Functions of Government – COFOG) klassifiziert.</td>
+            <td>Die Daten sind Bestandteil der Volkswirtschaftlichen Gesamtrechnungen (VGR) des Statistischen Bundesamtes. Die Staatsausgaben werden auf Grundlage der UN-Klassifikation der Aufgabenbereiche des Staates (Classification of the Functions of Government, COFOG) zugeordnet.<br><br>Für die Berechnung der Bevölkerungsdaten wird die jahresdurchschnittliche Bevölkerung der VGR herangezogen. Diese basiert auf den Ergebnissen der Bevölkerungsfortschreibung des Mikrozensus. Für das Jahr 2010 liegen der Berechnung der Zensus 2011 sowie die Wanderungs-, Geburten- und Sterbestatistiken zugrunde. Für die Jahre 2012 bis 2021 erfolgte die Berechnung entsprechend auf Grundlage des Zensus 2022.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadaten zur Datenquelle</h4>
+      <h5 style= "margin-top: 20px;"4. Metadaten zur Datenquelle</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -972,7 +972,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Aktualität und Periodizität</h4>
+      <h5 style= "margin-top: 20px;"5. Aktualität und Periodizität</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -992,7 +992,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Berechnungsmethode</h4>
+      <h5 style= "margin-top: 20px;"6. Berechnungsmethode</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -2018,12 +2018,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218104310'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261221063429'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218104310"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261221063429"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

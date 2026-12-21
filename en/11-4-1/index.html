@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218104310">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261221063429">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -531,7 +531,7 @@ data-event-label="high"
   data-dataschema="{&quot;fields&quot;:[{&quot;name&quot;:&quot;Year&quot;,&quot;type&quot;:&quot;integer&quot;,&quot;title&quot;:&quot;Year&quot;},{&quot;name&quot;:&quot;function of government&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;Protection of biodiversity and landscape&quot;,&quot;Cultural services&quot;,&quot;&quot;]},&quot;title&quot;:&quot;Function of government&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_0&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;r&quot;,&quot;p&quot;,&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_0&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_1&quot;,&quot;type&quot;:&quot;number&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_1&quot;},{&quot;name&quot;:&quot;COMMENT_OBS_2&quot;,&quot;type&quot;:&quot;number&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;&quot;]},&quot;title&quot;:&quot;COMMENT_OBS_2&quot;},{&quot;name&quot;:&quot;Value&quot;,&quot;type&quot;:&quot;number&quot;,&quot;title&quot;:&quot;Value&quot;}]}"
   data-compositebreakdownlabel=""
   data-precision="[{&quot;decimals&quot;:1}]"
-  data-graphstepsize="null"
+  data-graphstepsize="[{&quot;step&quot;:10.0}]"
   data-proxy=""
   data-proxyseries="null"
 >
@@ -896,16 +896,16 @@ data-event-label="Change to Sources tab"
 
   
   <section class="national-metadata-series">
-    <h3>Government expenditure on protection of biodiversity and landscape and cultural services</h3>
+    <h4 style="margin-top: 20px; margin-bottom: 5px;">Government expenditure on protection of biodiversity and landscape and cultural services</h4>
   
 
     <div class="metadata-block">
-      <h4>1. General information on the time series</h4>
+      <h5 style= "margin-top: 20px;"1. General information on the time series</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>The time series measures the government expenditure on protection of biodiversity and landscape. <br>Government outlays include expenditures on services provided to individual persons and services provided on a collective basis (for further information see COFOG code 5.4).</td>
+            <td>The time series shows government expenditure on the protection of biodiversity and landscape (COFOG-054) and cultural services (COFOG-082) per capita. This includes expenditure on services provided to individuals as well as on services provided on a collective basis.<br><br>The classification of government expenditure is based on the United Nations’ Classification of the Functions of Government (COFOG).<br><br>The following functions of government are covered:<br><br><strong>COFOG-054:</strong> Protection of biodiversity and landscape<br><br><strong>COFOG-082:</strong> Cultural services</td>
           </tr>
           <tr>
             <th scope="row">Date of national metadata</th>
@@ -920,7 +920,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Comparability with the UN metadata</h4>
+      <h5 style= "margin-top: 20px;"2. Comparability with the UN metadata</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -933,7 +933,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Comparability</th>
-            <td>The time series is not compliant with the UN metadata, but provides additional information.</td>
+            <td>The time series is not compliant with the UN metadata, but provides additional information.<br><br>The time series does not cover total expenditure on the preservation and protection of cultural and natural heritage, but only government expenditure. Private exp</td>
           </tr>
           <tr>
             <th scope="row">Date of UN metadata at date of comparison</th>
@@ -944,19 +944,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Data description</h4>
+      <h5 style= "margin-top: 20px;"3. Data description</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Description</th>
-            <td>The data is part of the national accounts of the Federal Statistical Office. The data on government spending is classified based on the UN Classification of the Functions of Government (COFOG).</td>
+            <td>The data form part of the National Accounts compiled by the Federal Statistical Office of Germany. Government expenditure is classified in accordance with the United Nations’ Classification of the Functions of Government (COFOG).<br><br>The population data are based on the annual average population figures from the National Accounts. These are derived from the population estimates based on the results of the Microcensus. For 2010, the calculations are based on the 2011 Census, as well as migration, birth and death statistics. For the period from 2012 to 2021, the calculations were carried out on the same basis, using the 2022 Census.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadata on the data source</h4>
+      <h5 style= "margin-top: 20px;"4. Metadata on the data source</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -972,7 +972,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Timeliness and frequency</h4>
+      <h5 style= "margin-top: 20px;"5. Timeliness and frequency</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -992,7 +992,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Calculation method</h4>
+      <h5 style= "margin-top: 20px;"6. Calculation method</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -2018,12 +2018,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218104310'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261221063429'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218104310"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261221063429"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

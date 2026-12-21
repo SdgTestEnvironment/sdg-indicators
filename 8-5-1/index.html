@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218104310">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261221063429">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1640,16 +1640,16 @@ data-event-label="Change to Sources tab"
 
   
   <details class="national-metadata-series">
-    <summary><h3>Durchschnittlicher Stundenverdienst von Beschäftigten</h3></summary>
+    <summary><h4 style="margin-top: 20px; margin-bottom: 5px;">Durchschnittlicher Stundenverdienst von Beschäftigten</h4></summary>
   
 
     <div class="metadata-block">
-      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <h5 style= "margin-top: 20px;"1. Allgemeine Angaben zur Zeitreihe</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>Die Zeitreihe stellt den durchschnittlichen Stundenlohn von Beschäftigten dar, d. h. den durchschnittlich bezahlten Bruttolohn pro geleisteter Arbeitsstunde. Die Daten sind Input für die Berechnung des Gender Pay Gap (GPG).</td>
+            <td>Die Zeitreihe stellt den durchschnittlichen Bruttostundenverdienst der Beschäftigten dar, der sich aus dem gezahlten Bruttolohn pro geleisteter Arbeitsstunde ergibt. Die Daten dienen als Grundlage für die Berechnung des Gender Pay Gap (GPG).</td>
           </tr>
           <tr>
             <th scope="row">Stand der nationalen Metadaten</th>
@@ -1664,7 +1664,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <h5 style= "margin-top: 20px;"2. Vergleichbarkeit mit den UN-Metadaten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1688,19 +1688,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Beschreibung der Daten</h4>
+      <h5 style= "margin-top: 20px;"3. Beschreibung der Daten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Beschreibung</th>
-            <td>Vor 2022: Die Daten stammen aus der vierjährlichen Verdienststrukturerhebung (VSE) des Statistischen Bundesamtes, die letztmalig für das Berichtsjahr 2018 durchgeführt und anschließend mit den Ergebnissen der Vierteljährlichen Verdiensterhebung fortgeschrieben wurde. In der Verdienststrukturerhebung werden Daten zu Verdiensten erfasst. Sie sind untergliedert nach Wirtschaftszweigen und persönlichen Angaben über die Arbeitnehmer wie Geschlecht, Geburtsjahr, die Dauer der Unternehmenszugehörigkeit, Beruf und Ausbildungsabschluss. Zudem werden Merkmale über das Beschäftigungsverhältnis erhoben: Anzahl der bezahlten Arbeitsstunden, Angaben zu Tarifvertrag, Leistungsgruppe, Art der Beschäftigung und den Umfang des Urlaubsanspruchs.<br><br>Die Verdienststrukturerhebung ermöglicht damit Aussagen über die Verteilung der Arbeitnehmerverdienste sowie über den Einfluss wichtiger Faktoren, die die individuelle Verdiensthöhe bestimmen. Da die Bruttomonatsverdienste gemeinsam mit den monatlichen Arbeitsstunden erfasst werden, können für alle Beschäftigten Bruttostundenverdienste berechnet werden. Die Bruttostundenverdienste werden für wichtige Statistiken ausgewertet, wie z. B. den Gender Pay Gap, also den Verdienstabstand zwischen Frauen und Männern.<br><br>Ab 2022: Die Vierteljährliche Verdiensterhebung und die bisher alle 4 Jahre durchgeführte Verdienststrukturerhebung (VSE) wurden zu einer neuen monatlichen Verdiensterhebung zusammengeführt. Bei dieser fällt beispielsweise der Anteil der Verdienststärksten höher aus als noch in der Verdienststrukturerhebung. Die Ergebnisse für das Jahr 2022 sind aufgrund eines Wechsels der Datenquelle und der Erhebungsmethodik nur eingeschränkt mit den Vorjahren vergleichbar.</td>
+            <td><strong>Vor 2022:</strong><br><br>Die Daten stammen aus der vierjährlichen Verdienststrukturerhebung (VSE) des Statistischen Bundesamtes, die letztmalig für das Berichtsjahr 2018 durchgeführt und anschließend anhand der Ergebnisse der Vierteljährlichen Verdiensterhebung fortgeschrieben wurde. In der Verdienststrukturerhebung werden Daten zu den Verdiensten erfasst. Diese sind nach Wirtschaftszweigen sowie nach persönlichen Angaben zu den Arbeitnehmern untergliedert, wie Geschlecht, Geburtsjahr, Dauer der Unternehmenszugehörigkeit, Beruf und Ausbildungsabschluss. Zudem werden Merkmale des Beschäftigungsverhältnisses erhoben, darunter die Anzahl der bezahlten Arbeitsstunden, Angaben zum Tarifvertrag, zur Leistungsgruppe, zur Art der Beschäftigung und zum Umfang des Urlaubsanspruchs.<br><br>Die Verdienststrukturerhebung ermöglicht damit Aussagen über die Verteilung der Arbeitnehmerverdienste sowie über den Einfluss wichtiger Faktoren, die die individuelle Verdiensthöhe bestimmen. Da die Bruttomonatsverdienste gemeinsam mit den monatlichen Arbeitsstunden erfasst werden, können für alle Beschäftigten Bruttostundenverdienste berechnet werden. Diese werden für wichtige Statistiken ausgewertet, wie z. B. den Gender Pay Gap, der den Verdienstabstand zwischen Frauen und Männern beschreibt.<br><br><strong>Ab 2022:</strong><br><br>Die Vierteljährliche Verdiensterhebung und die bisher alle vier Jahre durchgeführte Verdienststrukturerhebung (VSE) wurden zu einer neuen monatlichen Verdiensterhebung zusammengeführt. Bei dieser Erhebung ist beispielsweise der Anteil der Beschäftigten mit besonders hohen Verdiensten höher aus als bei der bisherigen Verdienststrukturerhebung. Aufgrund des Wechsels der Datenquelle und der Erhebungsmethodik sind die Ergebnisse für das Jahr 2022 nur eingeschränkt mit denen der Vorjahre vergleichbar.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadaten zur Datenquelle</h4>
+      <h5 style= "margin-top: 20px;"4. Metadaten zur Datenquelle</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1716,7 +1716,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Aktualität und Periodizität</h4>
+      <h5 style= "margin-top: 20px;"5. Aktualität und Periodizität</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1736,7 +1736,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Berechnungsmethode</h4>
+      <h5 style= "margin-top: 20px;"6. Berechnungsmethode</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1756,16 +1756,16 @@ data-event-label="Change to Sources tab"
 
   
   <details class="national-metadata-series">
-    <summary><h3>Unbereinigter Gender Pay Gap</h3></summary>
+    <summary><h4 style="margin-top: 20px; margin-bottom: 5px;">Unbereinigter Gender Pay Gap</h4></summary>
   
 
     <div class="metadata-block">
-      <h4>1. Allgemeine Angaben zur Zeitreihe</h4>
+      <h5 style= "margin-top: 20px;"1. Allgemeine Angaben zur Zeitreihe</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>Die Zeitreihe stellt den unbereingten Gender Pay Gap (GPG) dar, d. h. die prozentuale Differenz des durchschnittlichen Bruttostundenverdienstes zwischen Frauen und Männern. Beim unbereinigte Gender Pay Gap wird auch der Teil des Verdienstunterschieds zwischen Frauen und Männern erfasst, der beispielsweise auf unterschiedliche Qualifikation oder Berufe zurückzuführen ist.</td>
+            <td>Die Zeitreihe stellt den unbereinigten Gender Pay Gap (GPG) dar, d. h. die prozentuale Differenz zwischen den durchschnittlichen Bruttostundenverdiensten von Frauen und Männern. Der unbereinigte Gender Pay Gap umfasst dabei auch diejenigen Teile des Verdienstunterschieds, die beispielsweise auf unterschiedliche Qualifikationen oder Berufe zurückzuführen sind.</td>
           </tr>
           <tr>
             <th scope="row">Stand der nationalen Metadaten</th>
@@ -1780,7 +1780,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Vergleichbarkeit mit den UN-Metadaten</h4>
+      <h5 style= "margin-top: 20px;"2. Vergleichbarkeit mit den UN-Metadaten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1804,19 +1804,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Beschreibung der Daten</h4>
+      <h5 style= "margin-top: 20px;"3. Beschreibung der Daten</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Beschreibung</th>
-            <td>Vor 2022: Die Daten stammen aus der vierjährlichen Verdienststrukturerhebung (VSE) des Statistischen Bundesamtes, die letztmalig für das Berichtsjahr 2018 durchgeführt und anschließend mit den Ergebnissen der Vierteljährlichen Verdiensterhebung fortgeschrieben wurde. In der Verdienststrukturerhebung werden Daten zu Verdiensten erfasst. Sie sind untergliedert nach Wirtschaftszweigen und persönlichen Angaben über die Arbeitnehmer wie Geschlecht, Geburtsjahr, die Dauer der Unternehmenszugehörigkeit, Beruf und Ausbildungsabschluss. Zudem werden Merkmale über das Beschäftigungsverhältnis erhoben: Anzahl der bezahlten Arbeitsstunden, Angaben zu Tarifvertrag, Leistungsgruppe, Art der Beschäftigung und den Umfang des Urlaubsanspruchs.<br><br>Die Verdienststrukturerhebung ermöglicht damit Aussagen über die Verteilung der Arbeitnehmerverdienste sowie über den Einfluss wichtiger Faktoren, die die individuelle Verdiensthöhe bestimmen. Da die Bruttomonatsverdienste gemeinsam mit den monatlichen Arbeitsstunden erfasst werden, können für alle Beschäftigten Bruttostundenverdienste berechnet werden. Die Bruttostundenverdienste werden für wichtige Statistiken ausgewertet, wie z. B. den Gender Pay Gap, also den Verdienstabstand zwischen Frauen und Männern.<br><br>Ab 2022: Die Vierteljährliche Verdiensterhebung und die bisher alle 4 Jahre durchgeführte Verdienststrukturerhebung (VSE) wurden zu einer neuen monatlichen Verdiensterhebung zusammengeführt. Bei dieser fällt beispielsweise der Anteil der Verdienststärksten höher aus als noch in der Verdienststrukturerhebung. Da sich unter diesen Verdienststärksten mehr Männer als Frauen befinden, fällt die absolute Differenz zwischen den durchschnittlichen Bruttostundenverdiensten von Frauen und Männern im Berichtsjahr 2022 höher aus als noch im Vorjahr.<br><br>Aufgrund der Umstellung auf die neue Verdiensterhebung waren im Bereinigungsverfahren des Gender Pay Gap methodische Änderungen erforderlich. Dadurch wird die Vergleichbarkeit der aktuellen Ergebnisse mit den Vorjahresergebnissen weiter erschwert. Die wichtigsten Änderungen im Vergleich zum Berichtsjahr 2018 betreffen den Austausch des Merkmals „Leistungsgruppe“ durch „Anforderungsniveau“, die Verwendung der Wirtschaftszweigabteilungen (Zweisteller) anstatt der Wirtschaftszweiggruppen (Dreisteller) sowie den Verzicht auf das Merkmal „differenzierter Regionstyp“.<br>Die Ergebnisse zum Gender Pay Gap basieren auf den Erhebungen eines repräsentativen Monats. Im Berichtsjahr 2022 handelt es sich dabei um den April.</td>
+            <td><strong>Vor 2022:</strong><br><br>Die Daten stammen aus der vierjährlichen Verdienststrukturerhebung (VSE) des Statistischen Bundesamtes, die letztmalig für das Berichtsjahr 2018 durchgeführt und anschließend anhand der Ergebnisse der Vierteljährlichen Verdiensterhebung fortgeschrieben wurde. In der Verdienststrukturerhebung werden Daten zu den Verdiensten erfasst. Diese sind nach Wirtschaftszweigen sowie nach persönlichen Angaben zu den Arbeitnehmern untergliedert, wie Geschlecht, Geburtsjahr, Dauer der Unternehmenszugehörigkeit, Beruf und Ausbildungsabschluss. Zudem werden Merkmale des Beschäftigungsverhältnisses erhoben, darunter die Anzahl der bezahlten Arbeitsstunden, Angaben zum Tarifvertrag, zur Leistungsgruppe, zur Art der Beschäftigung und zum Umfang des Urlaubsanspruchs.<br><br>Die Verdienststrukturerhebung ermöglicht damit Aussagen über die Verteilung der Arbeitnehmerverdienste sowie über den Einfluss wichtiger Faktoren, die die individuelle Verdiensthöhe bestimmen. Da die Bruttomonatsverdienste gemeinsam mit den monatlichen Arbeitsstunden erfasst werden, können für alle Beschäftigten Bruttostundenverdienste berechnet werden. Diese werden für wichtige Statistiken ausgewertet, wie z. B. den Gender Pay Gap, der den Verdienstabstand zwischen Frauen und Männern beschreibt.<br><br><strong>Ab 2022:</strong><br><br>Die Vierteljährliche Verdiensterhebung und die bisher alle vier Jahre durchgeführte Verdienststrukturerhebung (VSE) wurden zu einer neuen monatlichen Verdiensterhebung zusammengeführt. Bei dieser Erhebung ist beispielsweise der Anteil der Beschäftigten mit besonders hohen Verdiensten höher aus als bei der bisherigen Verdienststrukturerhebung. Da sich unter den Verdienststärksten mehr Männer als Frauen befinden, fällt die absolute Differenz zwischen den durchschnittlichen Bruttostundenverdiensten von Frauen und Männern im Berichtsjahr 2022 höher aus als im Vorjahr.<br><br>Aufgrund der Umstellung auf die neue Verdiensterhebung waren auch im Bereinigungsverfahren des Gender Pay Gap methodische Anpassungen erforderlich. Dadurch wird die Vergleichbarkeit der aktuellen Ergebnisse mit denen der Vorjahre zusätzlich erschwert. Die wichtigsten Änderungen gegenüber dem Berichtsjahr 2018 betreffen den Austausch des Merkmals „Leistungsgruppe“ durch das Merkmal „Anforderungsniveau“, die Verwendung der Wirtschaftszweigabteilungen (Zweisteller) anstelle der Wirtschaftszweiggruppen (Dreisteller) sowie den Verzicht auf das Merkmal „differenzierter Regionstyp“.<br><br>Die Ergebnisse zum Gender Pay Gap basieren auf den Erhebungen eines repräsentativen Monats. Im Berichtsjahr 2022 handelt es sich dabei um den Monat April.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadaten zur Datenquelle</h4>
+      <h5 style= "margin-top: 20px;"4. Metadaten zur Datenquelle</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1832,7 +1832,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Aktualität und Periodizität</h4>
+      <h5 style= "margin-top: 20px;"5. Aktualität und Periodizität</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1845,14 +1845,14 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Letzte Datenaktualisierung</th>
-            <td>9. Dezember 2026</td>
+            <td>17. Dezember 2026</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>6. Berechnungsmethode</h4>
+      <h5 style= "margin-top: 20px;"6. Berechnungsmethode</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -3447,12 +3447,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218104310'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261221063429'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218104310"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261221063429"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

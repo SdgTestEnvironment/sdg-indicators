@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261218104310">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261221063429">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1049,16 +1049,16 @@ data-event-label="Change to Sources tab"
 
   
   <details class="national-metadata-series">
-    <summary><h3>Attributable deaths due to long-term exposure to fine particulate matter (PM₂.₅) in the population aged 25 years and older</h3></summary>
+    <summary><h4 style="margin-top: 20px; margin-bottom: 5px;">Attributable deaths due to long-term exposure to fine particulate matter (PM₂.₅) in the population aged 25 years and older</h4></summary>
   
 
     <div class="metadata-block">
-      <h4>1. General information on the time series</h4>
+      <h5 style= "margin-top: 20px;"1. General information on the time series</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>The time series presents the number of deaths as a result of a disease classified with the following ICD-10-codes, which are attributable to fine particulate matter (PM₂.₅):<br><br>- J40-J44.9; J47-J47.9: Chronic obstructive pulmonary disease (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lung cancer<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Stroke<br>- I20-I25: Ischemic heart diseases<br>- E11; Proportions of E13-E14: Diabetes mellitus type 2<br><br>ICD-10 is the International Statistical Classification of Diseases and Related Health Problems 10th Revision (German Modification).</td>
+            <td>The time series shows the number of deaths as a result of a disease, which are attributable to fine particulate matter (PM<sub>2.5</sub>):<br><br>Classification is based on ICD-10 codes. ICD-10 is the 10th Revision of the International Statistical Classification of Diseases and Related Health Problems. In its German Modification (ICD-10-GM), it serves as the official classification system for coding diagnoses in outpatient and inpatient care in Germany. The following ICD-10 codes are included:<br><br><table><tr><th><strong>Type of disease</strong></th><th><strong>ICD-10 codes</strong></th></tr><tr><td>Chronic obstructive pulmonary disease (COPD)</td><td>J40-J44.9; J47-J47.9</td></tr><tr><td>Lung cancer</td><td>C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1</td></tr><tr><td>Stroke</td><td>G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3</td></tr><tr><td>Ischemic heart diseases</td><td>I20-I25</td></tr><tr><td>Diabetes mellitus type 2</td><td>E11; Proportions of E13-E14</td></tr></table></td>
           </tr>
           <tr>
             <th scope="row">Date of national metadata</th>
@@ -1073,7 +1073,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Comparability with the UN metadata</h4>
+      <h5 style= "margin-top: 20px;"2. Comparability with the UN metadata</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1086,7 +1086,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Comparability</th>
-            <td>The time series is not compliant with the UN metadata, but provides additional information. It represents<br><br>1) the number of attributable deaths and not the mortality rate as required in the UN metadata and<br>2) the time series refers to ambient air pollution and here to urban and rural background pollution and not, as required in the UN metadata, to household and ambient air pollution.</td>
+            <td>The time series is not compliant with the UN metadata, but provides additional information. The reasons for this are:<br><br><ul><li>It shows the number of attributable deaths and not, as required by the UN metadata, the mortality rate.</li><li>It refers to amb</td>
           </tr>
           <tr>
             <th scope="row">Date of UN metadata at date of comparison</th>
@@ -1097,19 +1097,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Data description</h4>
+      <h5 style= "margin-top: 20px;"3. Data description</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Description</th>
-            <td>The data is derived from the German Environment Agency (UBA). Attributable deaths are the deaths that can be statistically attributed to exposure to a risk factor. In calculations of the environmental burden of disease, the number of attributable deaths is determined by multiplying the population attributable fraction estimated for a specific risk factor by the number of deaths from a particular disease, stratified by sex and age-groups. It is assumed that these deaths are due to the exposure to the risk factor. This means, in turn, that if the exposure to a risk factor was completely reduced, it would not lead to any disease burden. Thus, if the risk factor was no longer present, these persons would live longer.</td>
+            <td>The data is derived from the German Environment Agency (UBA). Attributable deaths refer to those deaths that can statistically be attributed to exposure to a specific risk factor.<br><br>When calculating the environmental burden of disease, the number of attributable deaths is determined by multiplying the total number of annual deaths from a specific disease – broken down by sex and age group – by the proportion attributable to a specific risk factor (e.g. particulate matter) as the cause of that disease. This proportion is referred to as the Population Attributable Fraction (PAF).<br><br>It is assumed that these deaths are attributable to exposure to the relevant risk factor. It follows that, if exposure to this risk factor were completely eliminated, there would be no corresponding disease burden. In other words, if the risk factor were not present, the individuals concerned would have a higher life expectancy.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadata on the data source</h4>
+      <h5 style= "margin-top: 20px;"4. Metadata on the data source</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1125,7 +1125,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Timeliness and frequency</h4>
+      <h5 style= "margin-top: 20px;"5. Timeliness and frequency</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1145,7 +1145,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Calculation method</h4>
+      <h5 style= "margin-top: 20px;"6. Calculation method</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1165,16 +1165,16 @@ data-event-label="Change to Sources tab"
 
   
   <details class="national-metadata-series">
-    <summary><h3>DALYs due to long-term exposure to fine particulate matter (PM₂.₅) in the population aged 25 years and older</h3></summary>
+    <summary><h4 style="margin-top: 20px; margin-bottom: 5px;">DALYs due to long-term exposure to fine particulate matter (PM₂.₅) in the population aged 25 years and older</h4></summary>
   
 
     <div class="metadata-block">
-      <h4>1. General information on the time series</h4>
+      <h5 style= "margin-top: 20px;"1. General information on the time series</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>The time series presents the total sum of healthy life years lost which are attributable to fine particulate matter. The following diseases are taken into account according to the health studies:<br><br>- J40-J44.9; J47-J47.9: Chronic obstructive pulmonary disease (COPD)<br>- C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1: Lung cancer<br>- G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3: Stroke<br>- I20-I25: Ischemic heart diseases<br>- E11; Proportions of E13-E14: Diabetes mellitus type 2</td>
+            <td>The time series shows the disease-specific years of healthy life lost attributable to particulate matter.<br><br>Classification is based on ICD-10 codes. ICD-10 is the 10th Revision of the International Statistical Classification of Diseases and Related Health Problems. In its German Modification (ICD-10-GM), it serves as the official classification system for coding diagnoses in outpatient and inpatient care in Germany.<br><br>The following ICD-10 codes are included:<br><br><table><tr><th><strong>Type of disease</strong></th><th><strong>ICD-10 codes</strong></th></tr><tr><td>Chronic obstructive pulmonary disease (COPD)</td><td>J40-J44.9; J47-J47.9</td></tr><tr><td>Lung cancer</td><td>C33-C34.9; D02.1-D02.3; D14.2-D14.3; D38.1</td></tr><tr><td>Stroke</td><td>G45-G46.8; I60-I62.9; I63-I63.9; I65-I66.9; I67.0-I67.3; I67.5-I67.6; I68.1-I68.2; I69.0-I69.3</td></tr><tr><td>Ischemic heart diseases</td><td>I20-I25</td></tr><tr><td>Diabetes mellitus type 2</td><td>E11; Proportions of E13-E14</td></tr></table></td>
           </tr>
           <tr>
             <th scope="row">Date of national metadata</th>
@@ -1189,7 +1189,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>2. Comparability with the UN metadata</h4>
+      <h5 style= "margin-top: 20px;"2. Comparability with the UN metadata</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1213,19 +1213,19 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>3. Data description</h4>
+      <h5 style= "margin-top: 20px;"3. Data description</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
             <th scope="row">Description</th>
-            <td>The data is derived from the German Environment Agency (UBA). Disability-adjusted life years (DALYs) are the healthy life years lost due to death and morbidity that can be statistically attributed to exposure to a risk factor. In calculations of the environmental burden of disease, the number of DALYs is determined by multiplying the population attributable fraction for a specific risk factor by the number of deaths from a particular disease, stratified by sex and age-groups. It is assumed that all these DALYs are attributable to exposure to the risk factor. This means, in turn, that if the exposure to a risk factor was completely reduced, it would not lead to any disease burden and thus no DALYs. Thus, if the risk factor was no longer present, the population’s life expectancy would rise.</td>
+            <td>The data is derived from the German Environment Agency (UBA). DALYs (Disability-Adjusted Life Years) refer to the healthy years of life lost due to mortality and morbidity that can be statistically attributed to exposure to a risk factor.<br><br>To calculate the environment-related disease burden, the total number of disease-specific DALYs – broken down by sex and age group – is multiplied by the Population Attributable Fraction (PAF) for a specific risk factor.<br><br>It is assumed that these DALYs are attributable to exposure to the respective risk factor. It follows that a complete reduction in exposure to this risk factor would reduce the corresponding disease burden. In other words: if the risk factor were not present, the life expectancy of the population would increase.</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <div class="metadata-block">
-      <h4>4. Metadata on the data source</h4>
+      <h5 style= "margin-top: 20px;"4. Metadata on the data source</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1241,7 +1241,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>5. Timeliness and frequency</h4>
+      <h5 style= "margin-top: 20px;"5. Timeliness and frequency</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -1261,7 +1261,7 @@ data-event-label="Change to Sources tab"
     </div>
 
     <div class="metadata-block">
-      <h4>6. Calculation method</h4>
+      <h5 style= "margin-top: 20px;"6. Calculation method</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -3074,12 +3074,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261218104310'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261221063429'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261218104310"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261221063429"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
