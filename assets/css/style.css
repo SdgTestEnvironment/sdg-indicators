@@ -3407,7 +3407,7 @@ h3.h3bold {
     content: '\2212'; }
 
 .national-metadata-print-button {
-  text-align: right; }
+  text-align: left; }
 
 #national-metadata-print {
   display: none; }
