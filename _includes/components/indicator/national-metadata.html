@@ -22,14 +22,14 @@
 {% for item in page.indicator.national_metadata_series %}
   {% if series_count > 1 %}
   <details class="national-metadata-series">
-    <summary><h4 style="margin-top: 20px; margin-bottom: 5px;">{{ item.series }}</h4></summary>
+    <summary><h4 style="margin-top: 10px; margin-bottom: 10px;">{{ item.series }}</h4></summary>
   {% else %}
   <section class="national-metadata-series">
-    <h4 style="margin-top: 20px; margin-bottom: 5px;">{{ item.series }}</h4>
+    <h4 style="margin-top: 10px; margin-bottom: 10px;">{{ item.series }}</h4>
   {% endif %}
 
     <div class="metadata-block">
-      <h5 style= "margin-top: 20px;"1. {{ labels.title_1 }}</h5>
+      <h5 style= "margin-top: 20px;">1. {{ labels.title_1 }}</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -49,7 +49,7 @@
     </div>
 
     <div class="metadata-block">
-      <h5 style= "margin-top: 20px;"2. {{ labels.title_2 }}</h5>
+      <h5 style= "margin-top: 20px;">2. {{ labels.title_2 }}</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -75,7 +75,7 @@
     </div>
 
     <div class="metadata-block">
-      <h5 style= "margin-top: 20px;"3. {{ labels.title_3 }}</h5>
+      <h5 style= "margin-top: 20px;">3. {{ labels.title_3 }}</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -87,7 +87,7 @@
     </div>
 
     <div class="metadata-block">
-      <h5 style= "margin-top: 20px;"4. {{ labels.title_4 }}</h5>
+      <h5 style= "margin-top: 20px;">4. {{ labels.title_4 }}</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -105,7 +105,7 @@
     </div>
 
     <div class="metadata-block">
-      <h5 style= "margin-top: 20px;"5. {{ labels.title_5 }}</h5>
+      <h5 style= "margin-top: 20px;">5. {{ labels.title_5 }}</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
@@ -125,7 +125,7 @@
     </div>
 
     <div class="metadata-block">
-      <h5 style= "margin-top: 20px;"6. {{ labels.title_6 }}</h5>
+      <h5 style= "margin-top: 20px;">6. {{ labels.title_6 }}</h5>
       <table class="table metadata-content">
         <tbody>
           <tr>
