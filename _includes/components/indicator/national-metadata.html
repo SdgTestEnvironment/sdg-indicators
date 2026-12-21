@@ -214,8 +214,8 @@
     document.querySelectorAll('.national-metadata-series').forEach(function (series) {
       var page = template.content.cloneNode(true);
       var copy = series.cloneNode(true);
-      page.querySelector('.print-series-name').textContent = copy.querySelector('h3').textContent;
-      (copy.querySelector('summary') || copy.querySelector('h3')).remove();
+      page.querySelector('.print-series-name').textContent = copy.querySelector('h4').textContent;
+      (copy.querySelector('summary') || copy.querySelector('h4')).remove();
       while (copy.firstChild) { page.querySelector('.national-metadata').appendChild(copy.firstChild); }
       // Blöcke bleiben zusammen, nur lange (ab etwa einer Drittelseite) dürfen geteilt werden
       page.querySelectorAll('.metadata-block').forEach(function (block) {
