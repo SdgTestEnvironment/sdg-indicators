@@ -22,10 +22,10 @@
 {% for item in page.indicator.national_metadata_series %}
   {% if series_count > 1 %}
   <details class="national-metadata-series">
-    <summary><h4 style="margin-top: 10px; margin-bottom: 10px;">{{ item.series }}</h4></summary>
+    <summary><h4 style="margin-top: 10px; margin-bottom: 10px; font-weight: normal;">{{ item.series }}</h4></summary>
   {% else %}
   <section class="national-metadata-series">
-    <h4 style="margin-top: 30px; margin-bottom: 10px;">{{ item.series }}</h4>
+    <h4 style="margin-top: 50px; margin-bottom: 10px; font-weight: normal;">{{ item.series }}</h4>
   {% endif %}
 
     <div class="metadata-block">

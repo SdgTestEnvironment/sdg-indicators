@@ -352,6 +352,9 @@ h3.h3bold {
     padding: 0.3em 0 1em 0;
     overflow-x: auto;
     overflow-y: hidden;
+    text-align: left;
+
+    > .katex { text-align: left; }
   }
   h4 {
     font-size: 20px;
@@ -568,8 +571,6 @@ h3.h3bold {
       }
     }
 
-    .katex-display,
-    .katex-display > .katex { text-align: left; }
     // formulas are scaled to the width of the page in national-metadata.html
     .katex-display {
       overflow: visible;
