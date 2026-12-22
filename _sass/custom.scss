@@ -336,6 +336,12 @@ h3.h3bold {
 
 // national metadata tab on indicator pages (_includes/components/indicator/national-metadata.html)
 .national-metadata {
+  // formulas (KaTeX): scroll sideways if too wide instead of overlapping
+  .katex-display {
+    margin: 0.5em 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
   h4 {
     font-size: 20px;
     font-weight: bold;
@@ -496,8 +502,9 @@ h3.h3bold {
       }
     }
 
-    h4 {
+    h5 {
       font-size: 12pt;
+      font-weight: bold;
       margin-top: 26pt;
       margin-bottom: 5pt;
       break-after: avoid;
@@ -548,6 +555,10 @@ h3.h3bold {
         orphans: 3;
         widows: 3;
       }
+    }
+    // formulas are scaled to the width of the page in national-metadata.html
+    .katex-display {
+      overflow: visible;
     }
     .print-source {
       margin-top: 20pt;

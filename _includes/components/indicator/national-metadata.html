@@ -151,6 +151,16 @@
 
 {% if series_count > 0 %}
 {%- comment -%}
+  Formeln (LaTeX zwischen $$ … $$ oder \( … \)) mit KaTeX darstellen, siehe Spickzettel
+{%- endcomment -%}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"
+  onload="renderMathInElement(document.querySelector('.national-metadata'), { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '\\(', right: '\\)', display: false }], throwOnError: false });"></script>
+{% endif %}
+
+{% if series_count > 0 %}
+{%- comment -%}
   Druckfassung: Diese Vorlage gilt für jede Zeitreihe aller Indikatoren.
   Inhalte (Logo, Kontakt, Titelblock, Fußzeile) stehen hier, die Gestaltung in _sass/custom.scss.
 {%- endcomment -%}
@@ -239,6 +249,22 @@
       print.appendChild(page);
     });
     document.body.appendChild(print);
+
+    // Zu breite Formeln für das Papier verkleinern (Platz in der rechten Spalte: etwa 450 Pixel)
+    var probe = document.createElement('div');
+    probe.style.cssText = 'position: absolute; left: -10000px; top: 0; font-size: 10.5pt; white-space: nowrap;';
+    document.body.appendChild(probe);
+    print.querySelectorAll('.katex-display > .katex').forEach(function (formula) {
+      var test = formula.cloneNode(true);
+      test.style.display = 'inline-block';
+      probe.appendChild(test);
+      var width = test.getBoundingClientRect().width;
+      probe.removeChild(test);
+      if (width > 450) {
+        formula.parentNode.style.fontSize = (450 / width).toFixed(3) + 'em';
+      }
+    });
+    probe.remove();
 
     function openDialog() {
       // Der Seitentitel wird als Dateiname des PDFs vorgeschlagen
