@@ -3355,8 +3355,14 @@ body {
 h3.h3bold {
   font-weight: bold; }
 
+.national-metadata .katex {
+  font-family: inherit;
+  font-size: 1em; }
+  .national-metadata .katex .mathnormal, .national-metadata .katex .mathit, .national-metadata .katex .textrm, .national-metadata .katex .mainrm, .national-metadata .katex .mathbf, .national-metadata .katex .boldsymbol {
+    font-family: inherit; }
 .national-metadata .katex-display {
   margin: 0.5em 0;
+  padding: 0.3em 0 1em 0;
   overflow-x: auto;
   overflow-y: hidden; }
 .national-metadata h4 {
