@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261222104229">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261222134516">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1081,7 +1081,7 @@ data-event-label="Change to Sources tab"
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>The time series shows the Agriculture Orientation Index for Government Expenditure (AOI). The AOI measures the extent to which government expenditure on the agricultural sector is aligned with the sector’s contribution to total economic value added.<br><br>It is calculated by dividing the share of agriculture in total government expenditure by the share of agriculture in gross domestic product (GDP). The agricultural sector comprises agriculture, forestry, fishing and hunting. The AOI is a dimensionless index.<br><br><strong>Interpretation of the index</strong><br><br><strong>AOI > 1:</strong> Government expenditure is disproportionately directed towards the agricultural sector. Its share of government expenditure is higher than its share of GDP.<br><br><strong>AOI &lt; 1:</strong> Government expenditure is disproportionately low in relation to the agricultural sector. Its share of government expenditure is lower than its share of GDP.<br><br><strong>AOI = 1:</strong> Government expenditure is neutrally oriented towards the agricultural sector. The sector’s share of government expenditure corresponds to its share of GDP.<br><br>To calculate the index, national governments should use government expenditure data classified according to the UN Classification of the Functions of Government (COFOG) and the share of agriculture in GDP in accordance with the System of National Accounts (SNA).<br><br>Government expenditure is classified in accordance with the UN Classification of the Functions of Government (COFOG).<br><br>The following function of government is covered:<br><br><strong>COFOG-042:</strong> Agriculture, forestry, fishing and hunting</td>
+            <td>The time series shows the Agriculture Orientation Index for Government Expenditure (AOI). The AOI measures the extent to which government expenditure on the agricultural sector is aligned with the sector’s contribution to total economic value added.<br><br>It is calculated by dividing the share of agriculture in total government expenditure by the share of agriculture in gross domestic product (GDP). The agricultural sector comprises agriculture, forestry, fishing and hunting. The AOI is a dimensionless index.<br><br><strong>Interpretation of the index</strong><br><strong>AOI > 1:</strong> Government expenditure is disproportionately directed towards the agricultural sector. Its share of government expenditure is higher than its share of GDP.<br><strong>AOI &lt; 1:</strong> Government expenditure is disproportionately low in relation to the agricultural sector. Its share of government expenditure is lower than its share of GDP.<br><strong>AOI = 1:</strong> Government expenditure is neutrally oriented towards the agricultural sector. The sector’s share of government expenditure corresponds to its share of GDP.<br><br>To calculate the index, national governments should use government expenditure data classified according to the UN Classification of the Functions of Government (COFOG) and the share of agriculture in GDP in accordance with the System of National Accounts (SNA).<br><br>Government expenditure is classified in accordance with the UN Classification of the Functions of Government (COFOG).<br><br>The following function of government is covered:<br><br><strong>COFOG-042:</strong> Agriculture, forestry, fishing and hunting</td>
           </tr>
           <tr>
             <th scope="row">Date of national metadata</th>
@@ -1177,7 +1177,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Calculation</th>
-            <td>$$\begin{array}{l}\displaystyle \begin{array}{c}\textbf{Agriculture orientation} \textbf{index} \\ \textbf{for government expenditures}\end{array} = \frac{\frac{\text{COFOG-042}}{\text{Total COFOG}}}{\frac{\text{Gross Value Added WZ A}}{\text{Total GDP}}} \\[1em] \text{With:} \\ \text{COFOG-042:}\quad \text{Agriculture, forestry, fishing and hunting} \\ \text{COFOG:}\quad \text{Classification of the Functions of Government} \\ \text{WZ A:}\quad \text{Economic activity ‘Agriculture, forestry, fishing and hunting sector’} \\ \text{GDP:}\quad \text{Gross Domestic Product}\end{array}$$</td>
+            <td>$$\begin{array}{l}\displaystyle \begin{array}{c}\textbf{Agriculture orientation} \textbf{index} \\ \textbf{for government expenditures}\end{array} = \frac{\frac{\text{COFOG-042}}{\text{Total COFOG}}}{\frac{\text{Gross Value Added WZ A}}{\text{Total GDP}}}</td>
           </tr>
         </tbody>
       </table>
@@ -2244,12 +2244,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Search';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261222104229'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261222134516'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261222104229"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261222134516"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

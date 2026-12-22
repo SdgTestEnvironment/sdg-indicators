@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261222104229">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261222134516">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1126,7 +1126,7 @@ data-event-label="Change to Sources tab"
         <tbody>
           <tr>
             <th scope="row">Definition</th>
-            <td>Die Zeitreihe stellt die Wahrscheinlichkeit dar, im Alter von 30 bis unter 70 Jahren an a) Krankheiten des Kreislaufsystems, b) bösartigen Neubildungen, c) Diabetes mellitus oder d) chronischen Atemwegserkrankungen zu sterben.<br><br>Die Zuordnung erfolgt auf Grundlage der ICD-10-Codes. Die ICD-10 ist die 10. Revision der Internationalen statistischen Klassifikation der Krankheiten und verwandter Gesundheitsprobleme. In ihrer deutschen Modifikation (ICD-10-GM) dient sie als amtliche Klassifikation zur Verschlüsselung von Diagnosen in der ambulanten und stationären Versorgung in Deutschland.<br><br>Folgende ICD-10-Codes werden berücksichtigt:<br><br><strong>I00-I99:</strong> a) Krankheiten des Kreislaufsystems<br><br><strong>C00-C97:</strong> b) Bösartige Neubildungen<br><br><strong>E10-E14:</strong> c) Diabetes mellitus<br><br><strong>J30-J98:</strong> d) Chronische Atemwegserkrankungen</td>
+            <td>Die Zeitreihe stellt die Wahrscheinlichkeit dar, im Alter von 30 bis unter 70 Jahren an a) Krankheiten des Kreislaufsystems, b) bösartigen Neubildungen, c) Diabetes mellitus oder d) chronischen Atemwegserkrankungen zu sterben.<br><br>Die Zuordnung erfolgt auf Grundlage der ICD-10-Codes. Die ICD-10 ist die 10. Revision der Internationalen statistischen Klassifikation der Krankheiten und verwandter Gesundheitsprobleme. In ihrer deutschen Modifikation (ICD-10-GM) dient sie als amtliche Klassifikation zur Verschlüsselung von Diagnosen in der ambulanten und stationären Versorgung in Deutschland.<br><br>Folgende ICD-10-Codes werden berücksichtigt:<br><br><strong>I00-I99:</strong> a) Krankheiten des Kreislaufsystems<br><strong>C00-C97:</strong> b) Bösartige Neubildungen<br><strong>E10-E14:</strong> c) Diabetes mellitus<br><strong>J30-J98:</strong> d) Chronische Atemwegserkrankungen</td>
           </tr>
           <tr>
             <th scope="row">Stand der nationalen Metadaten</th>
@@ -1222,7 +1222,7 @@ data-event-label="Change to Sources tab"
           </tr>
           <tr>
             <th scope="row">Berechnung</th>
-            <td>$$\begin{array}{l}\displaystyle \textbf{Sterblichkeitsrate} = 1-\prod_{\text{x} = \text{30;35;40;...65}} \left( 1 - {\text{q}}_{\text{x}} \right) \\[1em] \text{Mit:} \\ \text{Sterbewahrscheinlichkeit je Altersgruppe x} = \text{q}_{\text{x}}\end{array}\\[1em] \begin{array}{l}\displaystyle {\textbf{q}}_{\textbf{x}} = \frac{5 \cdot \frac{{\text{D}}_{\text{x}}}{{\text{N}}_{\text{x}}}}{1+2{,}5 \cdot \frac{{\text{D}}_{\text{x}}}{{\text{N}}_{\text{x}}}} \\[1em] \text{Mit:} \\ \text{D}_{\text{x}} = \text{Todesfälle Altersgruppe x} \\ \text{N}_{\text{x}} = \text{Bevölkerung Altersgruppe x}\end{array}$$</td>
+            <td>$$\begin{array}{l}\displaystyle \textbf{Sterblichkeitsrate} = 1-\prod_{\text{x} = \text{30;35;40;...65}} \left( 1 - {\text{q}}_{\text{x}} \right) \\[1em] \text{Mit:} \\ \text{Sterbewahrscheinlichkeit je Altersgruppe x} = \text{q}_{\text{x}}\end{array}\\[1</td>
           </tr>
         </tbody>
       </table>
@@ -2289,12 +2289,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261222104229'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261222134516'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261222104229"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261222134516"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
