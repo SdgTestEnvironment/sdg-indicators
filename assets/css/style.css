@@ -3355,6 +3355,10 @@ body {
 h3.h3bold {
   font-weight: bold; }
 
+.national-metadata .katex-display {
+  margin: 0.5em 0;
+  overflow-x: auto;
+  overflow-y: hidden; }
 .national-metadata h4 {
   font-size: 20px;
   font-weight: bold;
@@ -3461,13 +3465,14 @@ h3.h3bold {
         width: 28%; }
       html.print-national-metadata #national-metadata-print .print-title tr:first-child {
         font-size: 13pt; }
-    html.print-national-metadata #national-metadata-print h4 {
+    html.print-national-metadata #national-metadata-print h5 {
       font-size: 12pt;
+      font-weight: bold;
       margin-top: 26pt;
       margin-bottom: 5pt;
       break-after: avoid;
       break-inside: avoid; }
-      html.print-national-metadata #national-metadata-print h4:after {
+      html.print-national-metadata #national-metadata-print h5:after {
         content: '';
         display: block;
         height: 80px;
@@ -3496,6 +3501,8 @@ h3.h3bold {
         margin-left: 28%;
         orphans: 3;
         widows: 3; }
+    html.print-national-metadata #national-metadata-print .katex-display {
+      overflow: visible; }
     html.print-national-metadata #national-metadata-print .print-source {
       margin-top: 20pt;
       font-size: 9pt; } }

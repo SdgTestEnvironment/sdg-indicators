@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261222081240">
+        <link rel="stylesheet" href="/sdg-indicators/assets/css/style.css?v=20261222082958">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -1246,6 +1246,12 @@ data-event-label="Change to Sources tab"
 
 </div>
 
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"
+  onload="renderMathInElement(document.querySelector('.national-metadata'), { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '\\(', right: '\\)', display: false }], throwOnError: false });"></script>
+
+
 <template id="national-metadata-print-page">
   <section class="print-series">
     <table class="print-page">
@@ -1331,6 +1337,22 @@ data-event-label="Change to Sources tab"
       print.appendChild(page);
     });
     document.body.appendChild(print);
+
+    // Zu breite Formeln für das Papier verkleinern (Platz in der rechten Spalte: etwa 450 Pixel)
+    var probe = document.createElement('div');
+    probe.style.cssText = 'position: absolute; left: -10000px; top: 0; font-size: 10.5pt; white-space: nowrap;';
+    document.body.appendChild(probe);
+    print.querySelectorAll('.katex-display > .katex').forEach(function (formula) {
+      var test = formula.cloneNode(true);
+      test.style.display = 'inline-block';
+      probe.appendChild(test);
+      var width = test.getBoundingClientRect().width;
+      probe.removeChild(test);
+      if (width > 450) {
+        formula.parentNode.style.fontSize = (450 / width).toFixed(3) + 'em';
+      }
+    });
+    probe.remove();
 
     function openDialog() {
       // Der Seitentitel wird als Dateiname des PDFs vorgeschlagen
@@ -2252,12 +2274,12 @@ data-event-label="Change to Sources tab"
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = 'Suche';</script>
 
-<script src='/sdg-indicators/assets/js/sdg.js?v=20261222081240'></script>
+<script src='/sdg-indicators/assets/js/sdg.js?v=20261222082958'></script>
 
 
     
     
-    <script src="/sdg-indicators/assets/js/custom.js?v=20261222081240"></script><script>
+    <script src="/sdg-indicators/assets/js/custom.js?v=20261222082958"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
