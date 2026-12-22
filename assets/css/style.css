@@ -3364,7 +3364,10 @@ h3.h3bold {
   margin: 0.5em 0;
   padding: 0.3em 0 1em 0;
   overflow-x: auto;
-  overflow-y: hidden; }
+  overflow-y: hidden;
+  text-align: left; }
+  .national-metadata .katex-display > .katex {
+    text-align: left; }
 .national-metadata h4 {
   font-size: 20px;
   font-weight: bold;
@@ -3507,9 +3510,6 @@ h3.h3bold {
         margin-left: 28%;
         orphans: 3;
         widows: 3; }
-    html.print-national-metadata #national-metadata-print .katex-display,
-    html.print-national-metadata #national-metadata-print .katex-display > .katex {
-      text-align: left; }
     html.print-national-metadata #national-metadata-print .katex-display {
       overflow: visible; }
     html.print-national-metadata #national-metadata-print .print-source {
