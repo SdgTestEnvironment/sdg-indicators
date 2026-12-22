@@ -567,9 +567,13 @@ h3.h3bold {
         widows: 3;
       }
     }
+
+    .katex-display,
+    .katex-display > .katex { text-align: left; }
     // formulas are scaled to the width of the page in national-metadata.html
     .katex-display {
       overflow: visible;
+
     }
     .print-source {
       margin-top: 20pt;
