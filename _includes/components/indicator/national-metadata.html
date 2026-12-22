@@ -252,6 +252,7 @@
 
     // Zu breite Formeln für das Papier verkleinern (Platz in der rechten Spalte: etwa 450 Pixel)
     var probe = document.createElement('div');
+    probe.className = 'national-metadata';
     probe.style.cssText = 'position: absolute; left: -10000px; top: 0; font-size: 10.5pt; white-space: nowrap;';
     document.body.appendChild(probe);
     print.querySelectorAll('.katex-display > .katex').forEach(function (formula) {

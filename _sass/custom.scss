@@ -336,9 +336,20 @@ h3.h3bold {
 
 // national metadata tab on indicator pages (_includes/components/indicator/national-metadata.html)
 .national-metadata {
+  // formulas (KaTeX) in the font of the platform; large symbols (sums, brackets) keep the KaTeX font
+  .katex {
+    font-family: inherit;
+    font-size: 1em;
+
+    .mathnormal, .mathit, .textrm, .mainrm, .mathbf, .boldsymbol {
+      font-family: inherit;
+    }
+  }
   // formulas (KaTeX): scroll sideways if too wide instead of overlapping
   .katex-display {
     margin: 0.5em 0;
+    // room for the scrollbar below the formula, so it does not cover anything
+    padding: 0.3em 0 1em 0;
     overflow-x: auto;
     overflow-y: hidden;
   }
