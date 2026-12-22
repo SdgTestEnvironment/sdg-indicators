@@ -3420,7 +3420,8 @@ h3.h3bold {
     content: '\2212'; }
 
 .national-metadata-print-button {
-  text-align: left; }
+  text-align: left;
+  margin-bottom: 20px; }
 
 #national-metadata-print {
   display: none; }
