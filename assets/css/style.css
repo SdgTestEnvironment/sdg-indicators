@@ -3507,6 +3507,9 @@ h3.h3bold {
         margin-left: 28%;
         orphans: 3;
         widows: 3; }
+    html.print-national-metadata #national-metadata-print .katex-display,
+    html.print-national-metadata #national-metadata-print .katex-display > .katex {
+      text-align: left; }
     html.print-national-metadata #national-metadata-print .katex-display {
       overflow: visible; }
     html.print-national-metadata #national-metadata-print .print-source {
